@@ -32,3 +32,32 @@ Content-Type: application/json
 
 ### Thống kê (giờ Việt Nam)
 GET {{api}}/flashcards/stats?tzOffsetMinutes=420
+
+### Sửa câu sai: lấy danh sách câu sai của lượt làm
+GET {{api}}/attempts/1/mistakes
+
+### Ghi một từ mới trong lúc làm đề
+POST {{api}}/word-notes
+Content-Type: application/json
+
+{ "text": "慎重", "questionId": 1, "attemptId": 1 }
+
+### Danh sách từ mới đang chờ
+GET {{api}}/word-notes
+
+### Nhập từ vựng (Claude soạn) → thêm vào flashcard, đánh dấu ghi chú đã xử lý
+POST {{api}}/vocabularies/import
+Content-Type: application/json
+
+{
+  "items": [
+    { "noteId": 1, "term": "慎重", "reading": "しんちょう", "romaji": "shinchou", "hanViet": "THẬN TRỌNG",
+      "meaning": "thận trọng, cẩn thận", "wordType": "Tính từ đuôi な", "level": "N3" }
+  ]
+}
+
+### Nhập đề (mã đề Nx-xxxx được tự cấp)
+POST {{api}}/admin/exams/import
+Content-Type: application/json
+
+< ./Data/Seed/n5-sample-01.json

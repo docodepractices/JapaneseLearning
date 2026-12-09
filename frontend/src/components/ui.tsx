@@ -66,17 +66,6 @@ export function LevelBadge({ level }: { level: string | null }) {
   )
 }
 
-export function Badge({ tone = 'stone', children }: { tone?: 'stone' | 'shu' | 'emerald' | 'rose' | 'amber'; children: ReactNode }) {
-  const tones = {
-    stone: 'bg-stone-100 text-stone-700',
-    shu: 'bg-shu-100 text-shu-700',
-    emerald: 'bg-emerald-100 text-emerald-800',
-    rose: 'bg-rose-100 text-rose-800',
-    amber: 'bg-amber-100 text-amber-800',
-  }
-  return <span className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ${tones[tone]}`}>{children}</span>
-}
-
 export function ProgressBar({ value, tone = 'shu' }: { value: number; tone?: 'shu' | 'emerald' }) {
   return (
     <div className="h-2 w-full overflow-hidden rounded-full bg-stone-200">

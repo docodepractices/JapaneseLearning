@@ -1,0 +1,6 @@
+# Lưu mọi file text với xuống dòng LF trong repo (tránh cảnh báo LF/CRLF trên Windows).
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary

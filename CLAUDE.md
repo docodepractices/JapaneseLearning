@@ -83,6 +83,8 @@ Quy ước:
 - **Không** dùng extension `unaccent` của Postgres: nó bỏ dấu ゛ của kana (が→か). Bỏ dấu bằng `Common/TextNormalizer` trong C#.
 - EF: không lọc trên thuộc tính của record đã `Select` (không dịch được sang SQL) — lọc trước khi project.
 - Nội dung câu hỏi: phần gạch chân viết `__như thế này__`.
+- Gói EF Core: `Microsoft.EntityFrameworkCore.Relational` được ghim cùng bản với `EF Core Design` (10.0.16); khi nâng cấp EF thì nâng cả hai, nếu không project test sẽ cảnh báo xung đột phiên bản.
+- Repo lưu xuống dòng LF (`.gitattributes`). File migration do `dotnet ef` sinh ra có CRLF, nên sửa bằng Edit thay vì `perl`/`sed` theo nhiều dòng.
 
 ## Frontend (`frontend/`, Vite + React 19 + TS + Tailwind 4)
 - React Router 8 (`createBrowserRouter` từ `react-router`, `RouterProvider` từ `react-router/dom`), TanStack Query 5, oxlint.
