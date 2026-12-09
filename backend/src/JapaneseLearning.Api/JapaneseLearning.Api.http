@@ -1,0 +1,34 @@
+@api = http://localhost:5074/api
+
+### Danh sách đề N5
+GET {{api}}/exams?level=N5
+
+### Bắt đầu làm đề #1
+POST {{api}}/exams/1/attempts
+
+### Trả lời một câu (đổi id cho đúng với response ở trên)
+POST {{api}}/attempts/1/answers
+Content-Type: application/json
+
+{ "questionId": 1, "selectedOptionId": 1 }
+
+### Thêm từ vào flashcard
+POST {{api}}/flashcards
+Content-Type: application/json
+
+{ "vocabularyId": 1, "sourceQuestionId": 1 }
+
+### Nộp bài
+POST {{api}}/attempts/1/complete
+
+### Thẻ đến hạn ôn
+GET {{api}}/flashcards/due
+
+### Ôn thẻ
+POST {{api}}/flashcards/1/review
+Content-Type: application/json
+
+{ "rating": "Good" }
+
+### Thống kê (giờ Việt Nam)
+GET {{api}}/flashcards/stats?tzOffsetMinutes=420

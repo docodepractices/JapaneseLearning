@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JapaneseLearning.Api/JapaneseLearning.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JapaneseLearning.Tests/JapaneseLearning.Tests.csproj" />
+  </Folder>
+</Solution>

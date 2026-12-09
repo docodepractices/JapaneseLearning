@@ -1,0 +1,186 @@
+export type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
+export type QuestionSection = 'Kanji' | 'Vocabulary' | 'Grammar' | 'Reading'
+export type ReviewRating = 'Again' | 'Hard' | 'Good' | 'Easy'
+
+export interface PagedResult<T> {
+  items: T[]
+  total: number
+  page: number
+  pageSize: number
+}
+
+export interface Vocabulary {
+  id: number
+  term: string
+  reading: string
+  romaji: string | null
+  hanViet: string | null
+  meaning: string
+  wordType: string | null
+  level: JlptLevel | null
+  example: string | null
+  exampleReading: string | null
+  exampleMeaning: string | null
+  /** Từ gốc của từ ngoại lai (katakana), vd "coffee". */
+  origin: string | null
+  note: string | null
+  /** Khác null nếu từ đã có trong bộ flashcard. */
+  flashcardId: number | null
+}
+
+export interface ExamSummary {
+  id: number
+  title: string
+  description: string | null
+  level: JlptLevel
+  durationMinutes: number | null
+  questionCount: number
+  completedAttempts: number
+  bestCorrectCount: number | null
+}
+
+export interface ExamDetail {
+  id: number
+  title: string
+  description: string | null
+  level: JlptLevel
+  durationMinutes: number | null
+  questionCount: number
+  sections: { section: QuestionSection; questionCount: number }[]
+  recentAttempts: AttemptSummary[]
+}
+
+export interface Option {
+  id: number
+  order: number
+  content: string
+}
+
+export interface Question {
+  id: number
+  order: number
+  section: QuestionSection
+  passage: string | null
+  content: string
+  options: Option[]
+}
+
+export interface OptionReview extends Option {
+  isCorrect: boolean
+  explanation: string | null
+}
+
+export interface AnswerResult {
+  questionId: number
+  selectedOptionId: number
+  isCorrect: boolean
+  correctOptionId: number
+  explanation: string
+  options: OptionReview[]
+  vocabularies: Vocabulary[]
+}
+
+export interface AttemptSummary {
+  id: number
+  examId: number
+  examTitle: string
+  level: JlptLevel
+  startedAt: string
+  completedAt: string | null
+  totalQuestions: number
+  answeredCount: number
+  correctCount: number
+  mistakeCount: number
+  resolvedMistakeCount: number
+  mistakesResolvedAt: string | null
+}
+
+export interface Attempt extends Omit<AttemptSummary, 'examTitle'> {
+  examTitle: string
+  durationMinutes: number | null
+  questions: { question: Question; result: AnswerResult | null }[]
+}
+
+export interface AttemptResult {
+  attempt: AttemptSummary
+  sections: { section: QuestionSection; correct: number; total: number }[]
+}
+
+export interface MistakeItem {
+  question: Question
+  firstSelectedOptionId: number | null
+  retryCount: number
+  resolved: boolean
+}
+
+export interface MistakeReview {
+  attemptId: number
+  mistakeCount: number
+  resolvedCount: number
+  mistakesResolvedAt: string | null
+  items: MistakeItem[]
+}
+
+export interface MistakeAnswerResult {
+  result: AnswerResult
+  resolved: boolean
+  remainingCount: number
+  allResolved: boolean
+}
+
+export interface Flashcard {
+  id: number
+  vocabulary: Vocabulary
+  repetitions: number
+  easeFactor: number
+  intervalDays: number
+  lapses: number
+  dueAt: string
+  lastReviewedAt: string | null
+  createdAt: string
+  sourceQuestionId: number | null
+  sourceExamId: number | null
+  previews: { rating: ReviewRating; dueAt: string }[]
+}
+
+export interface FlashcardStats {
+  total: number
+  dueNow: number
+  new: number
+  learning: number
+  mature: number
+  reviewedToday: number
+}
+
+export interface ExamImportResult {
+  examId: number
+  questionCount: number
+  vocabulariesCreated: number
+  vocabulariesUpdated: number
+}
+
+// ---------- Ôn câu sai theo lịch sử ----------
+
+export interface PracticeSummary {
+  /** Số câu từng sai và chưa đúng đủ 2 lần liên tiếp. */
+  pending: number
+  mastered: number
+  sections: { section: QuestionSection; questionCount: number }[]
+  levels: { level: JlptLevel; questionCount: number }[]
+}
+
+export interface PracticeQuestion {
+  question: Question
+  examId: number
+  examTitle: string
+  level: JlptLevel
+  wrongCount: number
+  correctStreak: number
+}
+
+export interface PracticeAnswerResult {
+  result: AnswerResult
+  wrongCount: number
+  correctStreak: number
+  mastered: boolean
+}

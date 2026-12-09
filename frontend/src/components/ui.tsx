@@ -1,0 +1,124 @@
+import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import { Link } from 'react-router'
+import { ApiError } from '../api/client'
+
+type Variant = 'primary' | 'secondary' | 'ghost' | 'danger'
+
+const VARIANT: Record<Variant, string> = {
+  primary: 'bg-shu-600 text-white hover:bg-shu-700 disabled:bg-stone-300',
+  secondary: 'bg-white text-ink ring-1 ring-stone-300 hover:bg-stone-50 disabled:text-stone-400',
+  ghost: 'text-stone-600 hover:bg-stone-100 hover:text-ink',
+  danger: 'bg-white text-rose-700 ring-1 ring-rose-200 hover:bg-rose-50',
+}
+
+const base =
+  'inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-shu-500'
+
+export function Button({
+  variant = 'primary',
+  className = '',
+  ...props
+}: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: Variant }) {
+  return <button {...props} className={`${base} ${VARIANT[variant]} ${className}`} />
+}
+
+export function LinkButton({
+  to,
+  variant = 'primary',
+  className = '',
+  children,
+}: {
+  to: string
+  variant?: Variant
+  className?: string
+  children: ReactNode
+}) {
+  return (
+    <Link to={to} className={`${base} ${VARIANT[variant]} ${className}`}>
+      {children}
+    </Link>
+  )
+}
+
+export function Card({ className = "", tone = "default", children }: { className?: string; tone?: "default" | "amber"; children: ReactNode }) {
+  const toneClass = tone === "amber" ? "bg-amber-50 ring-amber-200" : "bg-white ring-stone-200/80"
+  return <div className={`rounded-2xl p-5 shadow-sm ring-1 ${toneClass} ${className}`}>{children}</div>
+}
+
+export function LevelBadge({ level }: { level: string | null }) {
+  if (!level) return null
+  return (
+    <span className="inline-flex items-center rounded-md bg-ink px-1.5 py-0.5 text-xs font-bold tracking-wide text-white">
+      {level}
+    </span>
+  )
+}
+
+export function Badge({ tone = 'stone', children }: { tone?: 'stone' | 'shu' | 'emerald' | 'rose' | 'amber'; children: ReactNode }) {
+  const tones = {
+    stone: 'bg-stone-100 text-stone-700',
+    shu: 'bg-shu-100 text-shu-700',
+    emerald: 'bg-emerald-100 text-emerald-800',
+    rose: 'bg-rose-100 text-rose-800',
+    amber: 'bg-amber-100 text-amber-800',
+  }
+  return <span className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ${tones[tone]}`}>{children}</span>
+}
+
+export function ProgressBar({ value, tone = 'shu' }: { value: number; tone?: 'shu' | 'emerald' }) {
+  return (
+    <div className="h-2 w-full overflow-hidden rounded-full bg-stone-200">
+      <div
+        className={`h-full rounded-full transition-all duration-500 ${tone === 'shu' ? 'bg-shu-500' : 'bg-emerald-500'}`}
+        style={{ width: `${Math.min(100, Math.max(0, value))}%` }}
+      />
+    </div>
+  )
+}
+
+export function Spinner({ label = 'Đang tải…' }: { label?: string }) {
+  return (
+    <div className="flex items-center justify-center gap-3 py-16 text-stone-500">
+      <span className="size-5 animate-spin rounded-full border-2 border-stone-300 border-t-shu-600" />
+      {label}
+    </div>
+  )
+}
+
+export function ErrorBox({ error }: { error: unknown }) {
+  const message = error instanceof Error ? error.message : 'Đã có lỗi xảy ra.'
+  const details = error instanceof ApiError ? error.details : []
+  return (
+    <div className="rounded-xl bg-rose-50 p-4 text-sm text-rose-800 ring-1 ring-rose-200">
+      <p className="font-semibold">{message}</p>
+      {details.length > 0 && (
+        <ul className="mt-2 list-disc space-y-0.5 pl-5">
+          {details.map((d) => (
+            <li key={d}>{d}</li>
+          ))}
+        </ul>
+      )}
+    </div>
+  )
+}
+
+export function PageTitle({ title, subtitle, actions }: { title: ReactNode; subtitle?: ReactNode; actions?: ReactNode }) {
+  return (
+    <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h1 className="text-2xl font-bold tracking-tight">{title}</h1>
+        {subtitle && <p className="mt-1 text-stone-500">{subtitle}</p>}
+      </div>
+      {actions && <div className="flex gap-2">{actions}</div>}
+    </div>
+  )
+}
+
+export function EmptyState({ title, children }: { title: string; children?: ReactNode }) {
+  return (
+    <div className="rounded-2xl border-2 border-dashed border-stone-200 px-6 py-12 text-center">
+      <p className="font-semibold text-stone-700">{title}</p>
+      {children && <div className="mt-2 text-sm text-stone-500">{children}</div>}
+    </div>
+  )
+}

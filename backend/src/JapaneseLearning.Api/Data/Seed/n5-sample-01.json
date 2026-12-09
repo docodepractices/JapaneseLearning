@@ -1,0 +1,185 @@
+{
+  "title": "JLPT N5 – Đề luyện tập số 1",
+  "description": "Đề mẫu gồm Kanji, Từ vựng, Ngữ pháp và Đọc hiểu trình độ N5.",
+  "level": "N5",
+  "durationMinutes": 20,
+  "questions": [
+    {
+      "section": "Kanji",
+      "content": "わたしの __学校__ は えきの ちかくに あります。",
+      "explanation": "学校 đọc là「がっこう」(HỌC HIỆU – trường học). 学 có âm On là がく, khi đứng trước âm hàng か thì く biến thành âm ngắt っ: がく + こう → がっこう.",
+      "options": [
+        { "content": "がっこう", "isCorrect": true },
+        { "content": "がこう", "explanation": "Thiếu âm ngắt っ." },
+        { "content": "がっこ", "explanation": "Thiếu trường âm う ở cuối (こう)." },
+        { "content": "かっこう", "explanation": "かっこう (格好) là 'dáng vẻ', khác nghĩa. 学 bắt đầu bằng âm đục が." }
+      ],
+      "vocabularies": [
+        { "term": "学校", "reading": "がっこう", "romaji": "gakkou", "hanViet": "HỌC HIỆU", "meaning": "trường học", "wordType": "Danh từ", "level": "N5", "example": "学校へ行きます。", "exampleReading": "がっこうへいきます。", "exampleMeaning": "Tôi đi đến trường." },
+        { "term": "駅", "reading": "えき", "romaji": "eki", "hanViet": "DỊCH", "meaning": "nhà ga", "wordType": "Danh từ", "level": "N5" },
+        { "term": "近く", "reading": "ちかく", "romaji": "chikaku", "hanViet": "CẬN", "meaning": "gần, chỗ gần", "wordType": "Danh từ", "level": "N5" }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "まいにち __新聞__ を よみます。",
+      "explanation": "新聞 đọc là「しんぶん」(TÂN VĂN – báo giấy). 新 = しん (mới), 聞 = ぶん (âm On của chữ 'nghe', âm Kun là きく).",
+      "options": [
+        { "content": "しんもん", "explanation": "聞 có âm On là ぶん/もん, nhưng trong từ này đọc là ぶん." },
+        { "content": "しんぶん", "isCorrect": true },
+        { "content": "しんぶ", "explanation": "Thiếu ん ở cuối." },
+        { "content": "じんぶん", "explanation": "新 đọc là しん (không đục)." }
+      ],
+      "vocabularies": [
+        { "term": "新聞", "reading": "しんぶん", "romaji": "shinbun", "hanViet": "TÂN VĂN", "meaning": "báo, tờ báo", "wordType": "Danh từ", "level": "N5", "example": "毎朝新聞を読みます。", "exampleReading": "まいあさしんぶんをよみます。", "exampleMeaning": "Mỗi sáng tôi đọc báo." },
+        { "term": "毎日", "reading": "まいにち", "romaji": "mainichi", "hanViet": "MỖI NHẬT", "meaning": "mỗi ngày, hằng ngày", "wordType": "Danh từ / Trạng từ", "level": "N5" },
+        { "term": "読む", "reading": "よむ", "romaji": "yomu", "hanViet": "ĐỘC", "meaning": "đọc", "wordType": "Động từ nhóm 1", "level": "N5" }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "あしたは __やすみ__ です。（ただしい かんじは どれですか。）",
+      "explanation": "やすみ viết là「休み」(HƯU – nghỉ). Chữ 休 gồm bộ nhân đứng 亻 và chữ 木 (cây): người tựa vào gốc cây để nghỉ ngơi.",
+      "options": [
+        { "content": "体み", "explanation": "体 (THỂ – cơ thể) có 亻+ 本, dễ nhầm với 休." },
+        { "content": "木み", "explanation": "木 là 'cây', thiếu bộ nhân đứng." },
+        { "content": "休み", "isCorrect": true },
+        { "content": "本み", "explanation": "本 là 'sách/gốc', không đọc là やす." }
+      ],
+      "vocabularies": [
+        { "term": "休み", "reading": "やすみ", "romaji": "yasumi", "hanViet": "HƯU", "meaning": "nghỉ, ngày nghỉ", "wordType": "Danh từ", "level": "N5", "example": "日曜日は休みです。", "exampleReading": "にちようびはやすみです。", "exampleMeaning": "Chủ nhật là ngày nghỉ." },
+        { "term": "明日", "reading": "あした", "romaji": "ashita", "hanViet": "MINH NHẬT", "meaning": "ngày mai", "wordType": "Danh từ", "level": "N5" }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "さむいですから、（　　）を きます。",
+      "explanation": "Động từ きます (着ます) dùng cho trang phục mặc lên phần thân trên như áo. Trời lạnh nên mặc áo len → セーター.",
+      "options": [
+        { "content": "セーター", "isCorrect": true },
+        { "content": "くつ", "explanation": "Giày dùng động từ はきます (履きます)." },
+        { "content": "ぼうし", "explanation": "Mũ dùng động từ かぶります." },
+        { "content": "めがね", "explanation": "Kính dùng động từ かけます." }
+      ],
+      "vocabularies": [
+        { "term": "セーター", "reading": "セーター", "romaji": "seetaa", "origin": "sweater", "meaning": "áo len", "wordType": "Danh từ (Katakana)", "level": "N5" },
+        { "term": "着る", "reading": "きる", "romaji": "kiru", "hanViet": "TRƯỚC", "meaning": "mặc (áo)", "wordType": "Động từ nhóm 2", "level": "N5", "example": "シャツを着ます。", "exampleReading": "シャツをきます。", "exampleMeaning": "Mặc áo sơ mi." },
+        { "term": "寒い", "reading": "さむい", "romaji": "samui", "hanViet": "HÀN", "meaning": "lạnh (thời tiết)", "wordType": "Tính từ đuôi い", "level": "N5" },
+        { "term": "帽子", "reading": "ぼうし", "romaji": "boushi", "hanViet": "MẠO TỬ", "meaning": "mũ, nón", "wordType": "Danh từ", "level": "N5" },
+        { "term": "眼鏡", "reading": "めがね", "romaji": "megane", "hanViet": "NHÃN KÍNH", "meaning": "kính đeo mắt", "wordType": "Danh từ", "level": "N5" }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "この へやは __きれいじゃ ありません__。（いみが いちばん ちかい ものは どれですか。）",
+      "explanation": "きれいじゃ ありません = không sạch → gần nghĩa nhất là きたないです (bẩn).",
+      "options": [
+        { "content": "この へやは ひろいです。", "explanation": "ひろい = rộng." },
+        { "content": "この へやは しずかです。", "explanation": "しずか = yên tĩnh." },
+        { "content": "この へやは あかるいです。", "explanation": "あかるい = sáng sủa." },
+        { "content": "この へやは きたないです。", "isCorrect": true }
+      ],
+      "vocabularies": [
+        { "term": "部屋", "reading": "へや", "romaji": "heya", "hanViet": "BỘ ỐC", "meaning": "căn phòng", "wordType": "Danh từ", "level": "N5" },
+        { "term": "汚い", "reading": "きたない", "romaji": "kitanai", "hanViet": "Ô", "meaning": "bẩn", "wordType": "Tính từ đuôi い", "level": "N5" },
+        { "term": "綺麗", "reading": "きれい", "romaji": "kirei", "hanViet": "KỶ LỆ", "meaning": "đẹp, sạch sẽ", "wordType": "Tính từ đuôi な", "level": "N5", "note": "Dù kết thúc bằng い nhưng là tính từ đuôi な: phủ định là きれいじゃありません." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "わたしは まいあさ 7じ（　　）おきます。",
+      "explanation": "Trợ từ に đứng sau danh từ chỉ thời điểm có con số cụ thể (giờ, ngày, tháng, năm) để chỉ thời điểm hành động xảy ra: 7時に起きます = thức dậy lúc 7 giờ.",
+      "options": [
+        { "content": "に", "isCorrect": true },
+        { "content": "で", "explanation": "で chỉ nơi xảy ra hành động hoặc phương tiện." },
+        { "content": "を", "explanation": "を chỉ tân ngữ của ngoại động từ; おきます là tự động từ." },
+        { "content": "が", "explanation": "が chỉ chủ ngữ, không dùng sau mốc thời gian." }
+      ],
+      "vocabularies": [
+        { "term": "起きる", "reading": "おきる", "romaji": "okiru", "hanViet": "KHỞI", "meaning": "thức dậy", "wordType": "Động từ nhóm 2", "level": "N5", "example": "６時に起きます。", "exampleReading": "ろくじにおきます。", "exampleMeaning": "Tôi thức dậy lúc 6 giờ." },
+        { "term": "毎朝", "reading": "まいあさ", "romaji": "maiasa", "hanViet": "MỖI TRIÊU", "meaning": "mỗi sáng", "wordType": "Danh từ / Trạng từ", "level": "N5" }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "きのうは あめ（　　）。",
+      "explanation": "きのう (hôm qua) là thời quá khứ, nên danh từ あめ đi với でした (quá khứ khẳng định của です).",
+      "options": [
+        { "content": "です", "explanation": "Thì hiện tại, không hợp với きのう." },
+        { "content": "でした", "isCorrect": true },
+        { "content": "でしょう", "explanation": "でしょう diễn tả phỏng đoán (có lẽ), thường dùng cho tương lai." },
+        { "content": "じゃ ありません", "explanation": "Phủ định hiện tại, không hợp với きのう." }
+      ],
+      "vocabularies": [
+        { "term": "昨日", "reading": "きのう", "romaji": "kinou", "hanViet": "TẠC NHẬT", "meaning": "hôm qua", "wordType": "Danh từ", "level": "N5" },
+        { "term": "雨", "reading": "あめ", "romaji": "ame", "hanViet": "VŨ", "meaning": "mưa", "wordType": "Danh từ", "level": "N5" }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "A「いっしょに えいがを みませんか。」\nB「ええ、（　　）。」",
+      "explanation": "～ませんか là lời mời (Anh/chị có … cùng không?). Khi đồng ý, ta đáp bằng ～ましょう (Cùng … nhé).",
+      "options": [
+        { "content": "みません", "explanation": "Từ chối, mâu thuẫn với ええ (vâng)." },
+        { "content": "みました", "explanation": "Quá khứ, không phải cách đáp lời mời." },
+        { "content": "みましょう", "isCorrect": true },
+        { "content": "みませんでした", "explanation": "Phủ định quá khứ, không phù hợp." }
+      ],
+      "vocabularies": [
+        { "term": "映画", "reading": "えいが", "romaji": "eiga", "hanViet": "ÁNH HỌA", "meaning": "phim, điện ảnh", "wordType": "Danh từ", "level": "N5" },
+        { "term": "一緒に", "reading": "いっしょに", "romaji": "issho ni", "hanViet": "NHẤT TỰ", "meaning": "cùng nhau", "wordType": "Trạng từ", "level": "N5" },
+        { "term": "見る", "reading": "みる", "romaji": "miru", "hanViet": "KIẾN", "meaning": "xem, nhìn", "wordType": "Động từ nhóm 2", "level": "N5" }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "つくえの うえに ねこ（　　）います。",
+      "explanation": "Mẫu câu tồn tại: [Nơi chốn] に [Danh từ] が います/あります. Chủ thể tồn tại luôn đi với trợ từ が.",
+      "options": [
+        { "content": "を", "explanation": "います không nhận tân ngữ." },
+        { "content": "で", "explanation": "で chỉ nơi diễn ra hành động, không dùng cho chủ thể tồn tại." },
+        { "content": "へ", "explanation": "へ chỉ hướng di chuyển." },
+        { "content": "が", "isCorrect": true }
+      ],
+      "vocabularies": [
+        { "term": "机", "reading": "つくえ", "romaji": "tsukue", "hanViet": "KỶ", "meaning": "cái bàn (học, làm việc)", "wordType": "Danh từ", "level": "N5" },
+        { "term": "上", "reading": "うえ", "romaji": "ue", "hanViet": "THƯỢNG", "meaning": "trên, phía trên", "wordType": "Danh từ", "level": "N5" },
+        { "term": "猫", "reading": "ねこ", "romaji": "neko", "hanViet": "MIÊU", "meaning": "con mèo", "wordType": "Danh từ", "level": "N5" }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "わたしは 日曜日に ともだちと こうえんへ 行きました。こうえんで サッカーを しました。それから、レストランで ひるごはんを 食べました。とても おいしかったです。",
+      "content": "わたしは こうえんで なにを しましたか。",
+      "explanation": "Câu thứ hai ghi rõ「こうえんで サッカーを しました」(Ở công viên tôi đã chơi bóng đá).",
+      "options": [
+        { "content": "サッカーを しました。", "isCorrect": true },
+        { "content": "ひるごはんを 食べました。", "explanation": "Ăn trưa ở nhà hàng (レストランで), không phải ở công viên." },
+        { "content": "えいがを 見ました。", "explanation": "Bài đọc không nhắc đến xem phim." },
+        { "content": "しゅくだいを しました。", "explanation": "Bài đọc không nhắc đến bài tập." }
+      ],
+      "vocabularies": [
+        { "term": "公園", "reading": "こうえん", "romaji": "kouen", "hanViet": "CÔNG VIÊN", "meaning": "công viên", "wordType": "Danh từ", "level": "N5" },
+        { "term": "日曜日", "reading": "にちようび", "romaji": "nichiyoubi", "hanViet": "NHẬT DIỆU NHẬT", "meaning": "chủ nhật", "wordType": "Danh từ", "level": "N5" },
+        { "term": "サッカー", "reading": "サッカー", "romaji": "sakkaa", "origin": "soccer", "meaning": "bóng đá", "wordType": "Danh từ (Katakana)", "level": "N5" }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "わたしは 日曜日に ともだちと こうえんへ 行きました。こうえんで サッカーを しました。それから、レストランで ひるごはんを 食べました。とても おいしかったです。",
+      "content": "ひるごはんは どうでしたか。",
+      "explanation": "Câu cuối「とても おいしかったです」(Rất ngon). おいしかった là quá khứ của tính từ đuôi い おいしい.",
+      "options": [
+        { "content": "たかかったです。", "explanation": "たかい = đắt; bài không nhắc đến giá." },
+        { "content": "まずかったです。", "explanation": "まずい = dở, ngược nghĩa." },
+        { "content": "おいしかったです。", "isCorrect": true },
+        { "content": "たべませんでした。", "explanation": "Bài đọc nói đã ăn (食べました)." }
+      ],
+      "vocabularies": [
+        { "term": "昼ご飯", "reading": "ひるごはん", "romaji": "hirugohan", "hanViet": "TRÚ PHẠN", "meaning": "bữa trưa", "wordType": "Danh từ", "level": "N5" },
+        { "term": "美味しい", "reading": "おいしい", "romaji": "oishii", "hanViet": "MỸ VỊ", "meaning": "ngon", "wordType": "Tính từ đuôi い", "level": "N5", "note": "Thường viết bằng hiragana: おいしい." },
+        { "term": "食べる", "reading": "たべる", "romaji": "taberu", "hanViet": "THỰC", "meaning": "ăn", "wordType": "Động từ nhóm 2", "level": "N5" }
+      ]
+    }
+  ]
+}

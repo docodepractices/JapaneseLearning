@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+  --font-jp: "Noto Sans JP", "Be Vietnam Pro", ui-sans-serif, sans-serif;
+
+  /* 朱 – đỏ son, màu nhấn chính */
+  --color-shu-50: #fdf4ef;
+  --color-shu-100: #fbe5d8;
+  --color-shu-200: #f5c4a8;
+  --color-shu-500: #d4541c;
+  --color-shu-600: #c2410c;
+  --color-shu-700: #9a3412;
+
+  --color-paper: #faf8f4;
+  --color-ink: #1c1a17;
+}
+
+@layer base {
+  html { background: var(--color-paper); color: var(--color-ink); }
+  body { @apply antialiased; }
+  :lang(ja), .jp { font-family: var(--font-jp); }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
