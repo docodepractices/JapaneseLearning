@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
-import { exportExam, useDeleteExam, useExams, useImportExam } from '../api/hooks'
+import { exportExam, useDeleteExam, useExams, useImportExam, useSyncContent } from '../api/hooks'
 import { Button, Card, ErrorBox, ExamCode, PageTitle, Spinner } from '../components/ui'
 
 const TEMPLATE = `{
@@ -51,6 +51,8 @@ export function AdminPage() {
   return (
     <>
       <PageTitle title="Quản lý đề thi" subtitle="Nhập đề mới bằng JSON, xuất hoặc xoá đề có sẵn." />
+
+      <SyncCard />
 
       <div className="grid gap-6 lg:grid-cols-[3fr_2fr]">
         <Card>
@@ -131,5 +133,49 @@ export function AdminPage() {
         </Card>
       </div>
     </>
+  )
+}
+
+/** Đồng bộ thư mục content/ (nơi lưu gốc đề + từ vựng trong repo) vào database. */
+function SyncCard() {
+  const sync = useSyncContent()
+  const r = sync.data
+  return (
+    <Card className="mb-6">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h2 className="font-bold">Thư mục content</h2>
+          <p className="text-sm text-stone-500">
+            Đề (<code>content/exams/Nx/</code>) và từ vựng (<code>content/vocabularies/</code>) lưu dạng JSON trong source code,
+            tự đồng bộ khi khởi động backend. Bấm để đồng bộ ngay sau khi thêm file.
+          </p>
+        </div>
+        <Button variant="secondary" onClick={() => sync.mutate()} disabled={sync.isPending}>
+          {sync.isPending ? 'Đang đồng bộ…' : 'Đồng bộ thư mục content'}
+        </Button>
+      </div>
+      {sync.error && (
+        <div className="mt-3">
+          <ErrorBox error={sync.error} />
+        </div>
+      )}
+      {r && (
+        <div className="mt-3 space-y-2 text-sm">
+          {r.root === null ? (
+            <p className="text-amber-700">Không tìm thấy thư mục content (cấu hình Content:Path).</p>
+          ) : (
+            <p className="rounded-lg bg-emerald-50 p-3 text-emerald-800 ring-1 ring-emerald-200">
+              {r.examsImported.length ? `Nhập ${r.examsImported.length} đề mới: ${r.examsImported.join(', ')}` : 'Không có đề mới'} ·{' '}
+              {r.examsUnchanged} đề đã có · {r.vocabularyFiles} file từ vựng ({r.vocabulariesCreated} từ mới, {r.flashcardsAdded} thẻ mới)
+            </p>
+          )}
+          {r.errors.map((e) => (
+            <p key={e} className="rounded-lg bg-rose-50 p-2 font-mono text-xs text-rose-800 ring-1 ring-rose-200">
+              {e}
+            </p>
+          ))}
+        </div>
+      )}
+    </Card>
   )
 }

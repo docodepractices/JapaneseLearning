@@ -1,0 +1,176 @@
+{
+  "code": "N3-0001",
+  "title": "Đề tổng hợp số 1",
+  "description": "Ôn tập N3: chữ Hán, từ vựng, ngữ pháp và đọc hiểu thông báo.",
+  "level": "N3",
+  "durationMinutes": 25,
+  "questions": [
+    {
+      "section": "Kanji",
+      "content": "私はこの __計画__ には反対です。",
+      "explanation": "計画 đọc là「けいかく」(KẾ HOẠCH). 計 = けい (時計 とけい, 計算 けいさん), 画 = かく khi mang nghĩa \"vạch ra\" (計画, 企画 きかく).",
+      "options": [
+        { "content": "けいが", "explanation": "画 đọc が trong 映画 (えいが), nhưng trong 計画 đọc là かく." },
+        { "content": "けいかく", "isCorrect": true },
+        { "content": "けかく", "explanation": "計 là trường âm けい, không phải け." },
+        { "content": "けいがく", "explanation": "画 trong 計画 không có dấu ゛: かく." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "この問題には __複数__ の答えがある。",
+      "explanation": "複数 đọc là「ふくすう」(PHỨC SỐ): số nhiều, nhiều hơn một. 複 = ふく (複雑 ふくざつ), 数 = すう (数学 すうがく).",
+      "options": [
+        { "content": "ふくすう", "isCorrect": true },
+        { "content": "ふくず", "explanation": "数 đọc là すう (trường âm, không có dấu ゛)." },
+        { "content": "ふっすう", "explanation": "Không có âm ngắt っ ở đây." },
+        { "content": "ふくかず", "explanation": "かず là âm Kun của 数 (数 = con số), không dùng trong từ ghép 複数." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "大きい荷物はフロントに __預けて__ ください。",
+      "explanation": "預ける đọc là「あずける」: gửi (đồ, tiền) cho ai giữ. 荷物を預ける = gửi hành lý. Tự động từ tương ứng: 預かる (あずかる) = nhận giữ.",
+      "options": [
+        { "content": "とどけて", "explanation": "とどける viết là 届ける: đưa tới, giao tới." },
+        { "content": "たすけて", "explanation": "たすける viết là 助ける: giúp đỡ." },
+        { "content": "さずけて", "explanation": "さずける viết là 授ける: ban cho, truyền thụ." },
+        { "content": "あずけて", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "夜にこの道を一人で歩くのは __きけん__ です。",
+      "explanation": "きけん viết là 危険 (NGUY HIỂM). 険 (HIỂM) có bộ 阝 (gò đất), liên quan tới địa hình hiểm trở.",
+      "options": [
+        { "content": "危検", "explanation": "検 (KIỂM) có bộ 木, dùng trong 検査 (けんさ: kiểm tra)." },
+        { "content": "危験", "explanation": "験 (NGHIỆM) có bộ 馬, dùng trong 試験 (しけん)." },
+        { "content": "危険", "isCorrect": true },
+        { "content": "危倹", "explanation": "倹 (KIỆM) có bộ 亻, dùng trong 倹約 (けんやく: tiết kiệm)." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "急げば、9時の電車に __まにあう__ と思います。",
+      "explanation": "まにあう viết là 間に合う: kịp (giờ). 間 = khoảng thời gian, 合う = vừa khớp, tức là kịp thời gian.",
+      "options": [
+        { "content": "間に会う", "explanation": "会う (gặp người) khác 合う (vừa, khớp). まにあう luôn viết là 合う." },
+        { "content": "間に合う", "isCorrect": true },
+        { "content": "真に合う", "explanation": "真 (CHÂN) nghĩa là thật, không phải ま trong まにあう." },
+        { "content": "間似合う", "explanation": "似合う (にあう) = hợp, xứng (服が似合う), khác nghĩa." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "宿題を出すのを（　　）忘れてしまった。",
+      "explanation": "すっかり忘れる = quên sạch, quên hẳn. Đây là kết hợp rất thường gặp: すっかり忘れていた.",
+      "options": [
+        { "content": "すっかり", "isCorrect": true },
+        { "content": "ぴったり", "explanation": "ぴったり = vừa khít, chính xác (サイズがぴったり)." },
+        { "content": "しっかり", "explanation": "しっかり = chắc chắn, cẩn thận; đi với 覚える chứ không đi với 忘れる." },
+        { "content": "はっきり", "explanation": "はっきり = rõ ràng, không đi với 忘れる." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "旅行に行けなくなったので、ホテルの（　　）をキャンセルした。",
+      "explanation": "予約 (DỰ ƯỚC) = đặt trước (phòng, bàn, vé). ホテルの予約をキャンセルする = huỷ đặt phòng khách sạn.",
+      "options": [
+        { "content": "約束", "explanation": "約束 = lời hứa, cuộc hẹn với người; không nói ホテルの約束." },
+        { "content": "予定", "explanation": "予定 = dự định, lịch trình của mình; \"huỷ đặt phòng\" phải dùng 予約." },
+        { "content": "予報", "explanation": "予報 = dự báo (天気予報)." },
+        { "content": "予約", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "熱があるので、今日は会社を（　　）。",
+      "explanation": "会社を休む = nghỉ làm (không đi làm). Trợ từ を đi với 休む để chỉ việc nghỉ (学校を休む, 仕事を休む).",
+      "options": [
+        { "content": "やめます", "explanation": "会社をやめる = nghỉ việc hẳn (thôi việc), không phải nghỉ một hôm vì sốt." },
+        { "content": "休みます", "isCorrect": true },
+        { "content": "終わります", "explanation": "終わる là tự động từ, không dùng 会社を終わる." },
+        { "content": "欠けます", "explanation": "欠ける = bị thiếu, sứt mẻ; vắng mặt phải dùng 欠席する." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "__さっき__ 田中さんから電話がありました。",
+      "explanation": "さっき = vừa nãy, lúc nãy (cách đây không lâu), tương đương 少し前に.",
+      "options": [
+        { "content": "少し前に", "isCorrect": true },
+        { "content": "ずっと前に", "explanation": "ずっと前に = từ rất lâu rồi, ngược nghĩa." },
+        { "content": "もうすぐ", "explanation": "もうすぐ = sắp sửa (tương lai)." },
+        { "content": "毎日", "explanation": "毎日 = mỗi ngày, không liên quan." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "彼は __だまって__ 部屋を出ていった。",
+      "explanation": "黙る (だまる) = im lặng. だまって～ = làm gì đó mà không nói gì, tương đương 何も言わずに.",
+      "options": [
+        { "content": "急いで", "explanation": "急いで = vội vàng." },
+        { "content": "笑いながら", "explanation": "笑いながら = vừa cười vừa…" },
+        { "content": "何も言わずに", "isCorrect": true },
+        { "content": "怒って", "explanation": "怒って = giận dữ; だまって không nói về cảm xúc." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "空が暗くなってきた。夕方から雨が降る（　　）。",
+      "explanation": "～かもしれない = có lẽ, có thể. Trời tối dần nên có thể chiều sẽ mưa, một phỏng đoán có căn cứ.",
+      "options": [
+        { "content": "はずがない", "explanation": "～はずがない = không lẽ nào lại…, mâu thuẫn với dấu hiệu trời tối." },
+        { "content": "ところだ", "explanation": "Vる＋ところだ = sắp sửa làm (hành động có chủ ý của mình), không dùng cho thời tiết kiểu này." },
+        { "content": "かもしれない", "isCorrect": true },
+        { "content": "ばかりだ", "explanation": "Vる＋ばかりだ = ngày càng (theo chiều xấu), không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "日本に来た（　　）、日本語がほとんど話せなかった。",
+      "explanation": "Vた＋ばかりのころは = hồi mới … Hồi mới đến Nhật, tôi hầu như không nói được tiếng Nhật.",
+      "options": [
+        { "content": "ばかりのころは", "isCorrect": true },
+        { "content": "ところで", "explanation": "Vた＋ところで = dù có … cũng vô ích, không hợp nghĩa." },
+        { "content": "うちに", "explanation": "～うちに đi với Vる/Vている/Vない (trong lúc còn…), không đi với Vた." },
+        { "content": "ように", "explanation": "～ように = để, sao cho, không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "作文を先生に（　　）、とてもうれしかった。",
+      "explanation": "Thể bị động ほめられる = được khen. Chủ ngữ (tôi) được thầy khen bài văn nên rất vui. Cấu trúc: 人に～を～られる.",
+      "options": [
+        { "content": "ほめて", "explanation": "ほめて là chủ động (tôi khen thầy), không hợp với 先生に và cảm xúc うれしかった." },
+        { "content": "ほめさせて", "explanation": "Thể sai khiến (bắt/cho phép khen), không hợp." },
+        { "content": "ほめられて", "isCorrect": true },
+        { "content": "ほめさせられて", "explanation": "Sai khiến bị động (bị bắt phải khen), không hợp." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "【市立図書館からのお知らせ】\n4月1日から、開館時間が次のように変わります。\n・平日：午前9時～午後8時（これまでは午後6時まで）\n・土曜・日曜・祝日：午前9時～午後5時（変更なし）\n・休館日：毎週月曜日（月曜日が祝日の場合は開館し、次の日を休館とします）\n※本の返却は、休館日や閉館後でも、入り口の返却ポストをご利用いただけます。",
+      "content": "4月から何が変わるか。",
+      "explanation": "Chỉ dòng 平日 có ghi chú thay đổi: tới 午後8時 (trước đây 午後6時). Thứ bảy, chủ nhật, ngày lễ ghi rõ 変更なし.",
+      "options": [
+        { "content": "土曜日と日曜日の開館時間が長くなる", "explanation": "Thứ bảy, chủ nhật ghi rõ 変更なし (không thay đổi)." },
+        { "content": "平日、夜遅くまで図書館を利用できるようになる", "isCorrect": true },
+        { "content": "休館日が月曜日から火曜日に変わる", "explanation": "Ngày nghỉ vẫn là thứ Hai; chỉ khi thứ Hai trùng ngày lễ mới nghỉ bù hôm sau." },
+        { "content": "返却ポストが使えなくなる", "explanation": "Hộp trả sách vẫn dùng được, kể cả ngày nghỉ." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "【市立図書館からのお知らせ】\n4月1日から、開館時間が次のように変わります。\n・平日：午前9時～午後8時（これまでは午後6時まで）\n・土曜・日曜・祝日：午前9時～午後5時（変更なし）\n・休館日：毎週月曜日（月曜日が祝日の場合は開館し、次の日を休館とします）\n※本の返却は、休館日や閉館後でも、入り口の返却ポストをご利用いただけます。",
+      "content": "5月5日（月曜日・祝日）の午後7時に本を返したい。どうすればいいか。",
+      "explanation": "Thứ Hai trùng ngày lễ thì thư viện vẫn mở theo giờ ngày lễ (9:00–17:00). Lúc 19:00 thư viện đã đóng cửa, nhưng hộp trả sách dùng được cả sau giờ đóng cửa (閉館後でも).",
+      "options": [
+        { "content": "平日なので、午後8時までにカウンターで返す", "explanation": "5/5 là ngày lễ nên áp dụng giờ 9:00–17:00, không phải giờ ngày thường." },
+        { "content": "休館日なので、次の日にカウンターで返す", "explanation": "Thứ Hai trùng ngày lễ thì vẫn mở; ngày nghỉ là hôm sau (6/5). Hơn nữa không cần chờ vì có hộp trả sách." },
+        { "content": "返却ポストは使えないので、次の日の朝に返す", "explanation": "Sai: hộp trả sách dùng được cả ngày nghỉ và sau giờ đóng cửa." },
+        { "content": "閉館後なので、入り口の返却ポストに入れる", "isCorrect": true }
+      ]
+    }
+  ]
+}

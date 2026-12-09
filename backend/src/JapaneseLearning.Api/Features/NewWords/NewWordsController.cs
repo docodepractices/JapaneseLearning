@@ -11,7 +11,7 @@ namespace JapaneseLearning.Api.Features.NewWords;
 /// Claude soạn đủ thông tin và gọi <c>POST api/vocabularies/import</c> → từ vào flashcard, ghi chú được đánh dấu đã xử lý.
 /// </summary>
 [ApiController]
-public class NewWordsController(AppDbContext db, VocabularyUpserter upserter, TimeProvider clock) : ControllerBase
+public class NewWordsController(AppDbContext db, VocabularyImportService importer, TimeProvider clock) : ControllerBase
 {
     private DateTime Now => clock.GetUtcNow().UtcDateTime;
 
@@ -74,51 +74,8 @@ public class NewWordsController(AppDbContext db, VocabularyUpserter upserter, Ti
     /// thẻ mới lấy câu hỏi của ghi chú làm nguồn.
     /// </summary>
     [HttpPost("api/vocabularies/import")]
-    public async Task<ActionResult<VocabularyImportResult>> Import(VocabularyImportRequest req, CancellationToken ct)
-    {
-        var now = Now;
-        var (map, created, updated) = await upserter.UpsertAsync(req.Items, now, ct);
-        await db.SaveChangesAsync(ct);
-
-        var pending = await db.WordNotes.Where(n => n.ProcessedAt == null).ToListAsync(ct);
-        var vocabIds = map.Values.Select(v => v.Id).ToList();
-        var cards = await db.Flashcards.Where(c => vocabIds.Contains(c.VocabularyId))
-            .ToDictionaryAsync(c => c.VocabularyId, ct);
-
-        var results = new List<VocabularyImportItemResult>();
-        int cardsAdded = 0, notesResolved = 0;
-        foreach (var item in req.Items.DistinctBy(VocabularyUpserter.Key))
-        {
-            var vocab = map[VocabularyUpserter.Key(item)];
-            var notes = pending.Where(n => n.ProcessedAt == null &&
-                (item.NoteId is { } nid ? n.Id == nid : n.Text == vocab.Term || n.Text == vocab.Reading)).ToList();
-            foreach (var note in notes)
-            {
-                note.ProcessedAt = now;
-                note.VocabularyId = vocab.Id;
-            }
-            notesResolved += notes.Count;
-
-            if (req.AddToFlashcards && !cards.ContainsKey(vocab.Id))
-            {
-                var card = new Flashcard
-                {
-                    VocabularyId = vocab.Id,
-                    SourceQuestionId = notes.Select(n => n.QuestionId).FirstOrDefault(q => q != null),
-                    DueAt = now,
-                    CreatedAt = now,
-                };
-                db.Flashcards.Add(card);
-                cards[vocab.Id] = card;
-                cardsAdded++;
-            }
-            results.Add(new VocabularyImportItemResult(vocab.Term, vocab.Reading, vocab.Id, null, notes.Select(n => n.Id).ToList()));
-        }
-        await db.SaveChangesAsync(ct);
-
-        return new VocabularyImportResult(created, updated, cardsAdded, notesResolved,
-            results.Select(r => r with { FlashcardId = cards.TryGetValue(r.VocabularyId, out var c) ? c.Id : null }).ToList());
-    }
+    public Task<VocabularyImportResult> Import(VocabularyImportRequest req, CancellationToken ct) =>
+        importer.ImportAsync(req, fromContentSync: false, ct);
 
     private Task<WordNoteDto> LoadAsync(int id, CancellationToken ct) =>
         db.WordNotes.AsNoTracking().Where(n => n.Id == id).Select(Projection).FirstAsync(ct);

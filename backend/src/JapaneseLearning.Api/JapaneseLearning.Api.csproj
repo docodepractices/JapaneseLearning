@@ -18,8 +18,4 @@
     <PackageReference Include="Scalar.AspNetCore" Version="3.4.4" />
   </ItemGroup>
 
-  <ItemGroup>
-    <None Update="Data/Seed/*.json" CopyToOutputDirectory="PreserveNewest" />
-  </ItemGroup>
-
 </Project>

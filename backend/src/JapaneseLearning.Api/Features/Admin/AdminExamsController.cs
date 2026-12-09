@@ -14,6 +14,8 @@ public class AdminExamsController(AppDbContext db, ExamImportService importer) :
     {
         var errors = ExamImportService.Validate(req);
         if (errors.Count > 0) return ValidationProblem(new ValidationProblemDetails(errors));
+        if (req.Code is not null && await importer.CodeExistsAsync(req.Code, ct))
+            return Problem($"Đã có đề mã {req.Code}. Bỏ trường code để tự cấp mã mới, hoặc xoá đề cũ trước.", statusCode: 409);
 
         var result = await importer.ImportAsync(req, ct);
         return CreatedAtAction(nameof(Export), new { id = result.ExamId }, result);

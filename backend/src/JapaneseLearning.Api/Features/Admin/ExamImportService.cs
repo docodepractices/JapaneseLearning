@@ -11,6 +11,8 @@ public class ExamImportService(AppDbContext db, VocabularyUpserter upserter, Tim
     public static Dictionary<string, string[]> Validate(ExamImportRequest req)
     {
         var errors = new Dictionary<string, string[]>();
+        if (req.Code is not null && req.Level is not null && !req.Code.StartsWith($"{req.Level}-"))
+            errors["Code"] = [$"Mã đề {req.Code} không khớp cấp độ {req.Level}."];
         for (var i = 0; i < req.Questions.Count; i++)
         {
             var correct = req.Questions[i].Options.Count(o => o.IsCorrect);
@@ -26,7 +28,9 @@ public class ExamImportService(AppDbContext db, VocabularyUpserter upserter, Tim
         var (vocabMap, created, updated) = await upserter.UpsertAsync(
             req.Questions.SelectMany(q => q.Vocabularies), now, ct);
 
-        var number = (await db.Exams.Where(e => e.Level == req.Level).MaxAsync(e => (int?)e.Number, ct) ?? 0) + 1;
+        var number = req.Code is not null
+            ? int.Parse(req.Code[3..])
+            : (await db.Exams.Where(e => e.Level == req.Level).MaxAsync(e => (int?)e.Number, ct) ?? 0) + 1;
         var exam = new Exam
         {
             Number = number,
@@ -59,6 +63,9 @@ public class ExamImportService(AppDbContext db, VocabularyUpserter upserter, Tim
         return new ExamImportResult(exam.Id, exam.Code, exam.Questions.Count, created, updated);
     }
 
+    public Task<bool> CodeExistsAsync(string code, CancellationToken ct = default) =>
+        db.Exams.AnyAsync(e => e.Code == code, ct);
+
     /// <summary>Xuất đề ra đúng định dạng nhập (để sao lưu hoặc chỉnh sửa rồi nhập lại).</summary>
     public async Task<ExamImportRequest?> ExportAsync(int examId, CancellationToken ct = default)
     {
@@ -71,6 +78,7 @@ public class ExamImportService(AppDbContext db, VocabularyUpserter upserter, Tim
 
         return new ExamImportRequest
         {
+            Code = exam.Code,
             Title = exam.Title,
             Description = exam.Description,
             Level = exam.Level,

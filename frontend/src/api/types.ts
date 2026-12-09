@@ -218,3 +218,14 @@ export interface VocabularyImportResult {
   notesResolved: number
   items: { term: string; reading: string; vocabularyId: number; flashcardId: number | null; resolvedNoteIds: number[] }[]
 }
+
+export interface ContentSyncResult {
+  root: string | null
+  examsImported: string[]
+  examsUnchanged: number
+  vocabularyFiles: number
+  vocabulariesCreated: number
+  vocabulariesUpdated: number
+  flashcardsAdded: number
+  errors: string[]
+}

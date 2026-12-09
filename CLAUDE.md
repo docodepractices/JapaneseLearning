@@ -5,8 +5,9 @@ App học tiếng Nhật cá nhân (luyện đề JLPT + flashcard). Người d�
 ## Quyết định đã chốt (đừng hỏi lại)
 - Dùng cá nhân, **không có đăng nhập**. Trang Quản lý đề (`/admin`) không bảo vệ.
 - Người dùng đang ở trình độ **N3**, mục tiêu thi **N2**, đồng thời ôn từ vựng/ngữ pháp N4–N3 → sẽ cần rất nhiều đề.
-- Mỗi đề có **mã `Nx-xxxx`** (vd `N2-0001`): cấp độ + số thứ tự 4 chữ số riêng cho từng cấp, backend tự cấp khi nhập (`Exam.Number`, `Exam.Code`). Mã hiển thị bằng component `ExamCode` ở mọi nơi có đề.
-- Chọn đề theo tab N5–N1 (`components/ExamPicker.tsx`, `lib/exams.ts`); tab mặc định **N2**, nhớ lựa chọn trong localStorage. Trang Tổng quan gợi ý tối đa 8 đề theo thứ tự: đang làm dở → chưa làm → đã làm. Đề JLPT do **Claude soạn** theo yêu cầu, nhập qua JSON (`POST /api/admin/exams/import`).
+- Mỗi đề có **mã `Nx-xxxx`** (vd `N2-0001`): cấp độ + số thứ tự 4 chữ số riêng cho từng cấp, ghi trong file JSON ở `content/` (dán đề không có mã qua trang Quản lý thì backend tự cấp số tiếp theo) (`Exam.Number`, `Exam.Code`). Mã hiển thị bằng component `ExamCode` ở mọi nơi có đề.
+- Chọn đề theo tab N5–N1 (`components/ExamPicker.tsx`, `lib/exams.ts`); tab mặc định **N2**, nhớ lựa chọn trong localStorage. Trang Tổng quan gợi ý tối đa 8 đề theo thứ tự: đang làm dở → chưa làm → đã làm.
+- Đề JLPT do **Claude soạn** hoặc **chuyển từ nguồn người dùng tìm được** thành JSON, lưu trong `content/exams/` (xem quy trình).
   Đề mới chỉ gồm câu hỏi + giải thích, **không** gắn `vocabularies` (trường này vẫn được hỗ trợ, đề N5 mẫu còn dùng).
 - Từ vựng flashcard đến từ **từ mới người dùng tự ghi** khi làm đề (xem quy trình bên dưới), không gợi ý sẵn.
 - Flashcard ôn theo **SM-2**, 4 mức Again/Hard/Good/Easy.
@@ -19,38 +20,46 @@ App học tiếng Nhật cá nhân (luyện đề JLPT + flashcard). Người d�
 
 ## Quy trình khi người dùng nhờ qua chat
 
+**Thư mục `content/` là nơi lưu gốc của mọi đề và từ vựng** (xem `content/README.md`). Database chỉ là bản dựng lại
+từ đó: backend tự đồng bộ khi khởi động; muốn đồng bộ ngay thì gọi `POST /api/admin/content/sync` (hoặc nút ở trang
+Quản lý đề). Mọi đề và từ Claude tạo ra **phải được lưu thành file trong `content/`**, không nhập thẳng vào API.
+
+Gọi API bằng PowerShell `Invoke-RestMethod`; body có tiếng Nhật thì mã hoá UTF-8:
+`-Body ([Text.Encoding]::UTF8.GetBytes($json)) -ContentType 'application/json; charset=utf-8'`.
+Trước khi gọi, kiểm tra backend đang chạy (`GET http://localhost:5074/api/exams`); không chạy thì khởi động (xem "Chạy").
+
+### Soạn đề mới / chuyển đề từ nguồn khác sang JSON
+Người dùng có thể nhờ soạn đề, hoặc gửi đề tìm được ở nơi khác (văn bản, ảnh, PDF) để chuyển thành JSON.
+1. Tìm mã đề tiếp theo của cấp đó: số lớn nhất trong `content/exams/Nx/` cộng 1 (vd đã có `N2-0003-*` thì dùng `N2-0004`).
+2. Tạo file `content/exams/Nx/Nx-xxxx-ten-ngan.json` (tên ngắn không dấu, vd `N2-0004-ngu-phap.json`). Định dạng: xem `content/README.md` và các đề có sẵn.
+   - Bắt buộc có `code`, phải khớp tên file và thư mục cấp độ.
+   - `title` ngắn, **không lặp lại cấp độ hay mã đề** (vd "Ngữ pháp tổng hợp 3"). Không cần `vocabularies`.
+   - `section`: Kanji | Vocabulary | Grammar | Reading; đoạn đọc hiểu đặt trong `passage` (lặp lại ở mỗi câu của đoạn đó); phần gạch chân viết `__như thế này__`.
+   - Mỗi câu đúng 1 đáp án `isCorrect: true`, vị trí đáp án đúng phân bố đều, không dồn vào một vị trí.
+   - `explanation` (tiếng Việt) giải thích vì sao đúng: nghĩa, cấu trúc, mẹo nhận biết; `options[].explanation` giải thích vì sao từng đáp án sai.
+   - Đề tự soạn: viết sát dạng đề JLPT thật của cấp đó; mỗi câu chỉ có một đáp án hợp lý duy nhất.
+   - Đề chuyển từ nguồn khác: giữ nguyên câu hỏi và đáp án gốc; nếu nguồn không có giải thích thì tự viết. Ghi nguồn vào `description`.
+3. Chạy `cd backend && dotnet test`: `ContentFilesTests` kiểm tra định dạng, mã đề, tên file.
+4. Gọi `POST /api/admin/content/sync` và kiểm tra `examsImported` có mã mới, `errors` rỗng.
+5. Muốn sửa một đề đã nhập: sửa file, nhờ người dùng xoá đề đó trong app (mất lịch sử làm đề đó), rồi đồng bộ lại.
+
 ### Thêm từ mới vào flashcard
 Người dùng ghi từ trong lúc làm đề (bôi đen hoặc gõ vào ô "Từ mới" dưới câu hỏi), rồi bấm "Copy … gửi Claude"
 ở trang `/words` hoặc trang kết quả. Đoạn dán vào chat có dạng:
 ```
 Thêm các từ mới sau vào flashcard (POST /api/vocabularies/import, kèm noteId):
-1. 慎重 (noteId 12) — N3 câu 4: 彼は何事にも慎重だ。
+1. 慎重 (noteId 12) — N2-0003 câu 4: 彼は何事にも慎重だ。
 ```
-Việc cần làm:
 1. Soạn đủ thông tin cho mỗi từ, **theo nghĩa trong câu ngữ cảnh**:
    - Bắt buộc: `term` (dạng từ điển; nếu người dùng ghi kana của một từ có Kanji thì dùng dạng Kanji), `reading` (kana), `meaning` (tiếng Việt).
-   - Thêm: `romaji`, `hanViet` (VIẾT HOA, chỉ khi có Kanji), `wordType`, `level`, `example`/`exampleReading`/`exampleMeaning`.
+   - Nên có: `romaji`, `hanViet` (VIẾT HOA, chỉ khi có Kanji), `wordType`, `level`, `example`/`exampleReading`/`exampleMeaning`.
    - Katakana ngoại lai: thêm `origin` (vd `"coffee"`; không phải tiếng Anh thì ghi `"Arbeit (tiếng Đức)"`).
-   - Mỗi item kèm `noteId` lấy từ danh sách.
-2. Kiểm tra backend đang chạy (`GET http://localhost:5074/api/exams`); nếu không chạy thì khởi động (xem "Chạy").
-3. Gọi `POST http://localhost:5074/api/vocabularies/import` với body `{ "items": [ … ] }`.
-   Gửi bằng PowerShell `Invoke-RestMethod`, body mã hoá UTF-8: `-Body ([Text.Encoding]::UTF8.GetBytes($json))`, `-ContentType 'application/json; charset=utf-8'`.
-   - Từ đã có (trùng Term + Reading) được cập nhật, không tạo trùng.
-   - Từ được thêm thẳng vào flashcard, đến hạn ôn ngay.
-   - Ghi chú khớp noteId (hoặc khớp chữ với Term/Reading) được đánh dấu đã xử lý.
+2. Lưu file `content/vocabularies/YYYY-MM-DD-mo-ta.json` (vd `2026-12-20-n2-0003.json`), dạng `{ "items": [ … ] }`, **không** ghi `noteId` vào file.
+3. Gọi `POST /api/vocabularies/import` với cùng danh sách, **mỗi item kèm `noteId`**, để từ vào flashcard và ghi chú được đánh dấu đã xử lý.
+   (Gọi sync thay cho bước này thì từ vẫn vào DB, nhưng ghi chú không được đánh dấu.)
 4. Báo lại bảng các từ đã thêm (từ, kana, nghĩa).
 
-Không gọi được API thì đưa JSON cho người dùng dán vào ô "Nhập từ vựng bằng JSON" ở trang `/words`.
-
-### Soạn đề mới
-- Định dạng: xem `backend/src/JapaneseLearning.Api/Data/Seed/n5-sample-01.json`, bỏ phần `vocabularies`.
-  - `section`: Kanji | Vocabulary | Grammar | Reading. Đoạn văn đọc hiểu đặt trong `passage`.
-  - Phần gạch chân viết `__như thế này__`.
-  - Mỗi câu phải có đúng 1 đáp án `isCorrect: true`.
-  - `explanation` giải thích vì sao đúng; `options[].explanation` giải thích vì sao từng đáp án sai.
-- Viết sát dạng đề JLPT thật của cấp tương ứng. Lời giải thích bằng tiếng Việt.
-- `title` ngắn gọn, **không lặp lại cấp độ hay mã đề** (mã đã hiện cạnh tên), vd "Ngữ pháp tổng hợp 3", "Đọc hiểu đoạn ngắn 1". Mã đề do backend tự cấp, không đặt trong JSON.
-- Nhập bằng `POST /api/admin/exams/import` (PowerShell, UTF-8 như trên). Nên lưu thêm một bản JSON vào `backend/src/JapaneseLearning.Api/Data/Seed/` để không mất khi xoá DB (seed chỉ chạy khi DB chưa có đề nào).
+Không gọi được API thì đưa JSON cho người dùng dán vào ô "Nhập từ vựng bằng JSON" ở trang `/words` (file trong `content/` vẫn phải lưu).
 
 ## Chạy
 ```bash
@@ -58,11 +67,12 @@ docker compose up -d                                                         # P
 cd backend && dotnet run --project src/JapaneseLearning.Api --launch-profile http   # :5074, Scalar ở /scalar
 cd frontend && npm run dev                                                   # :5173, proxy /api → :5074
 ```
-- Dev tự chạy migration + seed (`Database:MigrateOnStartup`). Seed chỉ nhập `Data/Seed/*.json` khi DB chưa có đề nào.
+- Dev tự chạy migration và đồng bộ thư mục `content/` (`Database:MigrateOnStartup`, `Content:Path`).
 - Test: `cd backend && dotnet test`. Frontend: `npx tsc -b`, `npx oxlint`, `npx vite build`.
 - Migration: `cd backend && dotnet ef migrations add <Tên> -p src/JapaneseLearning.Api` (dotnet-ef là local tool).
-- Xoá sạch DB dev: `dotnet ef database drop -p src/JapaneseLearning.Api` (lần chạy sau tự tạo lại).
+- Xoá sạch DB dev: `dotnet ef database drop -f -p src/JapaneseLearning.Api`. Lần chạy sau tự tạo lại và nạp lại toàn bộ `content/`, nhưng mất lịch sử làm bài và tiến độ SRS.
 - Môi trường Windows; Bash là Git Bash (curl làm hỏng query Unicode → dùng PowerShell `Invoke-RestMethod` khi test tiếng Nhật/Việt). Không có Python, không có `gh`.
+- Server dev của Vite đôi khi không nhận thay đổi khi sửa file bằng `sed -i`/`perl -pi` (vẫn phục vụ bản cũ dù `tsc` báo đúng). Nên sửa file frontend bằng Edit; gặp lỗi lạ trên trình duyệt thì khởi động lại `npm run dev`.
 
 ## Backend (`backend/`, .NET 10, EF Core 10 + Npgsql)
 Cấu trúc theo feature: `src/JapaneseLearning.Api/{Domain,Data,Common,Features/*}`.
@@ -71,9 +81,9 @@ Cấu trúc theo feature: `src/JapaneseLearning.Api/{Domain,Data,Common,Features
 - `Features/Practice`: ôn câu sai theo lịch sử. `WeaknessTracker` (thuần, có test) gom sự kiện từ AttemptAnswer (chỉ lượt đã nộp), câu bỏ trống (tính sai tại `CompletedAt`), RetryAnswer, PracticeAnswer.
 - `Features/Flashcards`: `Sm2Scheduler` (thuần, có test), stats theo `tzOffsetMinutes`.
 - `Features/Vocabularies`: CRUD + tìm kiếm. `Vocabulary.SearchText` = romaji + Hán Việt + nghĩa + origin đã bỏ dấu, tự cập nhật trong `AppDbContext.SaveChanges*`.
-- `Features/Admin`: import/export đề JSON.
+- `Features/Admin`: import/export đề JSON; `ContentSyncService` + `POST api/admin/content/sync` đồng bộ `content/` → DB (chạy cả lúc khởi động trong `DbSeeder`). Đề trùng mã thì bỏ qua; từ vựng upsert, chỉ tạo thẻ cho từ mới; file lỗi chỉ báo lỗi, không chặn.
 - `Features/Vocabularies/VocabularyUpserter`: upsert từ vựng theo (Term, Reading), trường null giữ giá trị cũ (dùng chung cho nhập đề và nhập từ).
-- `Features/NewWords`: `WordNote` (từ ghi trong lúc làm đề, gắn câu hỏi + lượt làm) và `POST api/vocabularies/import`.
+- `Features/NewWords`: `WordNote` (từ ghi trong lúc làm đề, gắn câu hỏi + lượt làm) và `POST api/vocabularies/import` (`VocabularyImportService`, dùng chung với đồng bộ).
 
 Quy ước:
 - Enum lưu dạng string trong DB và JSON (`JsonStringEnumConverter`).

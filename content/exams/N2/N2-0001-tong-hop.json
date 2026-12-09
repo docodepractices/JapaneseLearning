@@ -1,0 +1,232 @@
+{
+  "code": "N2-0001",
+  "title": "Đề tổng hợp số 1",
+  "description": "Chữ Hán, từ vựng, ngữ pháp và đọc hiểu theo cấu trúc phần 言語知識・読解 của JLPT N2.",
+  "level": "N2",
+  "durationMinutes": 35,
+  "questions": [
+    {
+      "section": "Kanji",
+      "content": "彼の意見は __妥当__ だと思う。",
+      "explanation": "妥当 đọc là「だとう」(THOẢ ĐÁNG): hợp lý, thoả đáng. 妥 đọc On là だ (âm đục), 当 đọc là とう. Hay gặp: 妥当な判断 (phán đoán hợp lý), 妥当性 (tính hợp lý).",
+      "options": [
+        { "content": "だとう", "isCorrect": true },
+        { "content": "たとう", "explanation": "Sai âm đầu: 妥 là だ (có dấu ゛), không phải た." },
+        { "content": "だいとう", "explanation": "Thừa い. 妥 chỉ có một âm tiết だ." },
+        { "content": "だどう", "explanation": "当 đọc là とう (không có dấu ゛)." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "新しい制度の __導入__ が決まった。",
+      "explanation": "導入 đọc là「どうにゅう」(ĐẠO NHẬP): đưa vào áp dụng, du nhập. 導 = どう (dẫn dắt, như 指導 しどう), 入 = にゅう (như 入学 にゅうがく).",
+      "options": [
+        { "content": "とうにゅう", "explanation": "導 là âm đục どう, không phải とう." },
+        { "content": "どうにゅう", "isCorrect": true },
+        { "content": "どうにょう", "explanation": "入 đọc là にゅう, không phải にょう." },
+        { "content": "とうにょう", "explanation": "Sai cả hai âm: phải là どう và にゅう." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "会議の前に、資料を人数分 __揃えて__ おいてください。",
+      "explanation": "揃える đọc là「そろえる」: chuẩn bị đủ, xếp cho đồng đều. 資料を揃える = chuẩn bị đầy đủ tài liệu. Tự động từ tương ứng là 揃う (そろう).",
+      "options": [
+        { "content": "かかえて", "explanation": "かかえる viết là 抱える: ôm, gánh (vấn đề)." },
+        { "content": "ささえて", "explanation": "ささえる viết là 支える: chống đỡ, hỗ trợ." },
+        { "content": "そろえて", "isCorrect": true },
+        { "content": "たくわえて", "explanation": "たくわえる viết là 蓄える: tích trữ." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "台所はいつも __せいけつ__ にしておきたい。",
+      "explanation": "せいけつ viết là 清潔 (THANH KHIẾT): sạch sẽ, vệ sinh. 清 = trong sạch (清い きよい), 潔 = trong sạch, liêm khiết (潔い いさぎよい).",
+      "options": [
+        { "content": "清潔", "isCorrect": true },
+        { "content": "静潔", "explanation": "静 (TĨNH) nghĩa là yên tĩnh, dùng trong 静か, không dùng cho せいけつ." },
+        { "content": "清結", "explanation": "結 (KẾT) nghĩa là buộc, kết nối, không phải けつ trong 清潔." },
+        { "content": "静結", "explanation": "Sai cả hai chữ." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "この町の人口は年々 __へって__ いる。",
+      "explanation": "へる viết là 減る (GIẢM): giảm đi. Tha động từ là 減らす (へらす). Đối nghĩa: 増える (ふえる).",
+      "options": [
+        { "content": "滅って", "explanation": "滅 (DIỆT) dùng trong 滅びる (ほろびる: diệt vong), không đọc là へる." },
+        { "content": "少って", "explanation": "Không có cách viết này. 少 dùng trong 少ない, 少し." },
+        { "content": "減って", "isCorrect": true },
+        { "content": "低って", "explanation": "低 dùng trong 低い (thấp), không phải へる." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "試験の結果が気になって、昨夜は（　　）眠れなかった。",
+      "explanation": "ぐっすり眠る = ngủ say, ngủ ngon. Dạng phủ định ぐっすり眠れなかった = không ngủ ngon được, rất hợp với vế trước (lo lắng về kết quả thi).",
+      "options": [
+        { "content": "はっきり", "explanation": "はっきり = rõ ràng (はっきり言う, はっきり見える), không đi với 眠る." },
+        { "content": "ぐっすり", "isCorrect": true },
+        { "content": "すっきり", "explanation": "すっきり = sảng khoái, gọn gàng (thường sau khi ngủ: すっきりした), không bổ nghĩa cho 眠る." },
+        { "content": "しっかり", "explanation": "しっかり = chắc chắn, cẩn thận; しっかり眠る không tự nhiên." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "祖父は30年前に、この会社を（　　）。",
+      "explanation": "設立する (THIẾT LẬP) = thành lập (công ty, tổ chức, trường học). 会社を設立する là kết hợp cố định.",
+      "options": [
+        { "content": "成立した", "explanation": "成立する là tự động từ: (hợp đồng, luật) được thông qua, thành lập; không dùng với を." },
+        { "content": "確立した", "explanation": "確立する = xác lập (hệ thống, phương pháp, lý thuyết), không dùng cho công ty." },
+        { "content": "設立した", "isCorrect": true },
+        { "content": "創造した", "explanation": "創造する = sáng tạo (cái mới, nghệ thuật), không dùng cho việc lập công ty." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "台風が近づいているため、明日の遠足は（　　）になった。",
+      "explanation": "中止 (TRUNG CHỈ) = huỷ bỏ một việc đã định trước khi nó diễn ra. 遠足は中止になった = buổi dã ngoại bị huỷ.",
+      "options": [
+        { "content": "中止", "isCorrect": true },
+        { "content": "中断", "explanation": "中断 = tạm ngừng giữa chừng một việc ĐANG diễn ra (試合が雨で中断した). Buổi dã ngoại chưa bắt đầu nên không dùng." },
+        { "content": "廃止", "explanation": "廃止 = bãi bỏ hẳn (chế độ, tuyến xe, luật), không dùng cho một sự kiện." },
+        { "content": "停止", "explanation": "停止 = dừng hoạt động (máy móc, xe, dịch vụ), không dùng cho sự kiện." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "彼女は会議に __たびたび__ 遅れてくる。",
+      "explanation": "たびたび (度々) = nhiều lần, thường xuyên lặp lại, gần nghĩa nhất với 何度も.",
+      "options": [
+        { "content": "一度も", "explanation": "一度も đi với phủ định = chưa một lần nào, ngược nghĩa." },
+        { "content": "たまに", "explanation": "たまに = thỉnh thoảng, hiếm khi, tần suất thấp hơn たびたび." },
+        { "content": "何度も", "isCorrect": true },
+        { "content": "急に", "explanation": "急に = đột nhiên, không nói về tần suất." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "この料理は作るのに __手間がかかる__ 。",
+      "explanation": "手間がかかる = tốn công, mất nhiều thời gian và công sức, tương đương 時間と労力が必要だ.",
+      "options": [
+        { "content": "お金がたくさん必要だ", "explanation": "Tốn tiền nói là お金がかかる / 費用がかかる, không phải 手間." },
+        { "content": "時間と労力が必要だ", "isCorrect": true },
+        { "content": "材料が手に入りにくい", "explanation": "Khó kiếm nguyên liệu là ý khác." },
+        { "content": "失敗しやすい", "explanation": "Dễ thất bại là ý khác, 手間 không nói về độ khó thành công." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "彼は医者の（　　）、自分の健康にはまったく気をつけない。",
+      "explanation": "Nのくせに = \"là … vậy mà\", thể hiện sự trách móc, bất mãn khi hành động trái với điều đáng lẽ phải. Là bác sĩ vậy mà hoàn toàn không để ý tới sức khoẻ bản thân.",
+      "options": [
+        { "content": "くせに", "isCorrect": true },
+        { "content": "ばかりに", "explanation": "～ばかりに = chỉ vì … mà (dẫn tới kết quả xấu). Không hợp nghĩa: \"chỉ vì là bác sĩ nên không để ý sức khoẻ\" là vô lý." },
+        { "content": "おかげで", "explanation": "おかげで = nhờ … mà, đi với kết quả tốt." },
+        { "content": "ついでに", "explanation": "ついでに = nhân tiện, không hợp nghĩa." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "この本は内容が難しく、子ども（　　）、大人でも理解するのは簡単ではない。",
+      "explanation": "Aはもとより B (も/でも) = A thì đương nhiên, đến cả B cũng… Trẻ con thì đương nhiên rồi, đến người lớn cũng không dễ hiểu.",
+      "options": [
+        { "content": "にかかわらず", "explanation": "～にかかわらず = bất kể (年齢にかかわらず), không có ý \"đương nhiên A, cả B cũng\"." },
+        { "content": "をめぐって", "explanation": "～をめぐって = xoay quanh (vấn đề), dùng khi tranh luận." },
+        { "content": "にとって", "explanation": "～にとって = đối với, nhưng vế sau có 大人でも nên cần cấu trúc \"A thì đương nhiên, cả B\"." },
+        { "content": "はもとより", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "先輩のアドバイスの（　　）、面接でうまく話すことができた。",
+      "explanation": "Nのおかげで = nhờ có N mà (kết quả tốt). Nhờ lời khuyên của đàn anh mà nói tốt trong buổi phỏng vấn.",
+      "options": [
+        { "content": "せいで", "explanation": "～せいで = tại vì, đi với kết quả xấu." },
+        { "content": "おかげで", "isCorrect": true },
+        { "content": "わりに", "explanation": "～わりに = so với … thì (trái kỳ vọng), không hợp nghĩa." },
+        { "content": "かわりに", "explanation": "～かわりに = thay vì / bù lại, không hợp nghĩa." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "雨が降る（　　）降らない（　　）、試合は予定どおり行われる。",
+      "explanation": "Aにせよ Bにせよ = dù A hay B thì cũng… Dù mưa hay không mưa thì trận đấu vẫn diễn ra như dự định. Tương đương ～にしても～にしても.",
+      "options": [
+        { "content": "とか／とか", "explanation": "AとかBとか dùng để liệt kê ví dụ, không mang nghĩa \"dù … hay …\"." },
+        { "content": "やら／やら", "explanation": "AやらBやら liệt kê (thường là nhiều thứ lộn xộn), không hợp." },
+        { "content": "なり／なり", "explanation": "AなりBなり dùng để đưa ra lựa chọn/đề nghị (電話なりメールなりで連絡して)." },
+        { "content": "にせよ／にせよ", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "彼の話を聞く（　　）、だんだん腹が立ってきた。",
+      "explanation": "Vる＋につれて = càng … thì càng, thay đổi song song theo. Càng nghe anh ta nói thì càng thấy bực. Dấu hiệu nhận biết: だんだん.",
+      "options": [
+        { "content": "につれて", "isCorrect": true },
+        { "content": "にあたって", "explanation": "～にあたって = khi bắt đầu/nhân dịp (một việc trang trọng), không diễn tả sự thay đổi dần." },
+        { "content": "に反して", "explanation": "～に反して = trái với (dự đoán, mong đợi), cần danh từ như 予想に反して." },
+        { "content": "に先立って", "explanation": "～に先立って = trước khi (làm việc gì quan trọng), không hợp nghĩa." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "一度引き受けた（　　）、最後まで責任を持ってやるべきだ。",
+      "explanation": "Vた＋からには = một khi đã … thì (phải/nên) …, vế sau thường là べきだ, つもりだ, なければならない. Một khi đã nhận việc thì phải có trách nhiệm tới cùng.",
+      "options": [
+        { "content": "ものの", "explanation": "～ものの = tuy … nhưng, vế sau trái ngược, không đi với べきだ." },
+        { "content": "からには", "isCorrect": true },
+        { "content": "とたん", "explanation": "～たとたん = vừa … thì ngay lập tức (xảy ra việc bất ngờ), không hợp." },
+        { "content": "わりに", "explanation": "～わりに = so với … thì, không hợp nghĩa." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "【並べ替え】次の文の ★ に入るものはどれか。\nこの店のラーメンは ＿＿＿ ＿＿＿ ★ ＿＿＿ 、いつも行列ができている。\n（ａ ので　ｂ 安い　ｃ 量も多い　ｄ だけでなく ）",
+      "explanation": "Câu đúng: この店のラーメンは「安い だけでなく 量も多い ので」、いつも行列ができている。(Mì ở quán này không chỉ rẻ mà còn nhiều nên lúc nào cũng có hàng người xếp.) Thứ tự: ｂ → ｄ → ｃ → ａ, vị trí ★ (thứ 3) là「量も多い」. Mẹo: AだけでなくBも là một cặp; ので đứng cuối để nối với vế kết quả.",
+      "options": [
+        { "content": "ので", "explanation": "ので đứng ở vị trí thứ 4, nối với vế kết quả いつも行列ができている." },
+        { "content": "安い", "explanation": "安い đứng đầu (trước だけでなく)." },
+        { "content": "量も多い", "isCorrect": true },
+        { "content": "だけでなく", "explanation": "だけでなく đứng thứ 2, ngay sau 安い." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "最近、紙の本を読む人が減っていると言われる。確かに、電車の中で本を開いている人は以前より少なくなった。しかし、それは人々が文章を読まなくなったという意味ではない。スマートフォンでニュースやSNSの投稿を読む時間は、むしろ増えているからだ。\n問題は、読む量ではなく読み方にあるのではないだろうか。画面上の短い文章は次々に流れてくるため、一つ一つをじっくり考える前に、次の文章へ進んでしまう。一方、一冊の本を最後まで読むには、筆者の考えを追いながら、自分の頭で整理する時間が必要だ。\n便利な道具を手放す必要はない。ただ、一日のうち少しでも、一つの文章とゆっくり向き合う時間を持つことが、考える力を守ることにつながるのではないかと私は思う。",
+      "content": "__それは人々が文章を読まなくなったという意味ではない__ とあるが、なぜか。",
+      "explanation": "Câu ngay sau giải thích lý do: スマートフォンでニュースやSNSの投稿を読む時間は、むしろ増えているからだ (thời gian đọc tin tức, bài đăng trên điện thoại ngược lại còn tăng lên). Mẫu ～からだ cho biết đây là lý do.",
+      "options": [
+        { "content": "紙の本の売り上げは、実は変わっていないから", "explanation": "Bài không nhắc tới doanh số sách giấy." },
+        { "content": "スマートフォンで文章を読む時間は、むしろ増えているから", "isCorrect": true },
+        { "content": "電車の中で本を読む人が、以前より増えているから", "explanation": "Ngược với bài: người đọc sách trên tàu đã ít đi (少なくなった)." },
+        { "content": "人々は以前より多くの本を買うようになったから", "explanation": "Bài không nói điều này." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "最近、紙の本を読む人が減っていると言われる。確かに、電車の中で本を開いている人は以前より少なくなった。しかし、それは人々が文章を読まなくなったという意味ではない。スマートフォンでニュースやSNSの投稿を読む時間は、むしろ増えているからだ。\n問題は、読む量ではなく読み方にあるのではないだろうか。画面上の短い文章は次々に流れてくるため、一つ一つをじっくり考える前に、次の文章へ進んでしまう。一方、一冊の本を最後まで読むには、筆者の考えを追いながら、自分の頭で整理する時間が必要だ。\n便利な道具を手放す必要はない。ただ、一日のうち少しでも、一つの文章とゆっくり向き合う時間を持つことが、考える力を守ることにつながるのではないかと私は思う。",
+      "content": "筆者によると、画面上の短い文章を読むときの問題点は何か。",
+      "explanation": "Đoạn 2: 画面上の短い文章は次々に流れてくるため、一つ一つをじっくり考える前に、次の文章へ進んでしまう. Vấn đề là chuyển sang bài tiếp theo trước khi kịp suy nghĩ kỹ. Câu mở đoạn cũng nói 問題は読む量ではなく読み方にある.",
+      "options": [
+        { "content": "内容が正しくない情報が多いこと", "explanation": "Bài không bàn về độ chính xác của thông tin." },
+        { "content": "文章が長すぎて、最後まで読めないこと", "explanation": "Ngược lại, bài nói đó là các đoạn văn NGẮN." },
+        { "content": "じっくり考える前に、次の文章へ進んでしまうこと", "isCorrect": true },
+        { "content": "長時間見ていると、目が疲れること", "explanation": "Bài không nhắc tới việc mỏi mắt." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "最近、紙の本を読む人が減っていると言われる。確かに、電車の中で本を開いている人は以前より少なくなった。しかし、それは人々が文章を読まなくなったという意味ではない。スマートフォンでニュースやSNSの投稿を読む時間は、むしろ増えているからだ。\n問題は、読む量ではなく読み方にあるのではないだろうか。画面上の短い文章は次々に流れてくるため、一つ一つをじっくり考える前に、次の文章へ進んでしまう。一方、一冊の本を最後まで読むには、筆者の考えを追いながら、自分の頭で整理する時間が必要だ。\n便利な道具を手放す必要はない。ただ、一日のうち少しでも、一つの文章とゆっくり向き合う時間を持つことが、考える力を守ることにつながるのではないかと私は思う。",
+      "content": "筆者の考えに最も合うものはどれか。",
+      "explanation": "Đoạn cuối: 便利な道具を手放す必要はない (không cần bỏ công cụ tiện lợi), nhưng nên dành thời gian từ tốn đối diện với một bài viết. Tức là vẫn dùng điện thoại, chỉ cần có lúc đọc chậm.",
+      "options": [
+        { "content": "スマートフォンをやめて、紙の本だけを読むべきだ", "explanation": "Trái với câu 便利な道具を手放す必要はない." },
+        { "content": "スマートフォンを使いながらも、文章とゆっくり向き合う時間を持つべきだ", "isCorrect": true },
+        { "content": "考える力を育てるには、読む量を増やすことが最も大切だ", "explanation": "Bài nói vấn đề nằm ở cách đọc chứ không phải lượng đọc (読む量ではなく読み方)." },
+        { "content": "短い文章のほうが、長い文章より考える力が身につく", "explanation": "Ngược ý bài." }
+      ]
+    }
+  ]
+}

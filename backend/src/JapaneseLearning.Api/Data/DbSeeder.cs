@@ -12,7 +12,7 @@ public static class DbSeeder
         Converters = { new JsonStringEnumConverter() },
     };
 
-    /// <summary>Áp dụng migration và nạp các đề mẫu trong Data/Seed nếu DB chưa có đề nào.</summary>
+    /// <summary>Áp dụng migration rồi đồng bộ đề + từ vựng từ thư mục content (xem <see cref="ContentSyncService"/>).</summary>
     public static async Task MigrateAndSeedAsync(IServiceProvider services, CancellationToken ct = default)
     {
         await using var scope = services.CreateAsyncScope();
@@ -29,23 +29,14 @@ public static class DbSeeder
             await db.SaveChangesAsync(ct);
         }
 
-        if (await db.Exams.AnyAsync(ct)) return;
-
-        var importer = scope.ServiceProvider.GetRequiredService<ExamImportService>();
-        var seedDir = Path.Combine(AppContext.BaseDirectory, "Data", "Seed");
-        if (!Directory.Exists(seedDir)) return;
-
-        foreach (var file in Directory.EnumerateFiles(seedDir, "*.json").Order())
-        {
-            await using var stream = File.OpenRead(file);
-            var req = await JsonSerializer.DeserializeAsync<ExamImportRequest>(stream, JsonOptions, ct)
-                      ?? throw new InvalidOperationException($"File seed rỗng: {file}");
-            var errors = ExamImportService.Validate(req);
-            if (errors.Count > 0)
-                throw new InvalidOperationException($"File seed không hợp lệ {file}: {string.Join("; ", errors.SelectMany(e => e.Value))}");
-
-            var result = await importer.ImportAsync(req, ct);
-            logger.LogInformation("Seeded exam '{Title}' ({Count} câu) từ {File}", req.Title, result.QuestionCount, Path.GetFileName(file));
-        }
+        var sync = await scope.ServiceProvider.GetRequiredService<ContentSyncService>().SyncAsync(ct);
+        if (sync.Root is null)
+            logger.LogWarning("Không tìm thấy thư mục content (cấu hình Content:Path) — bỏ qua đồng bộ đề và từ vựng.");
+        else
+            logger.LogInformation(
+                "Đồng bộ content: nhập {Imported} đề mới ({Codes}), {Unchanged} đề đã có; {VocabFiles} file từ vựng, {Created} từ mới, {Cards} thẻ mới",
+                sync.ExamsImported.Count, string.Join(", ", sync.ExamsImported), sync.ExamsUnchanged,
+                sync.VocabularyFiles, sync.VocabulariesCreated, sync.FlashcardsAdded);
+        foreach (var error in sync.Errors) logger.LogWarning("Lỗi file content: {Error}", error);
     }
 }

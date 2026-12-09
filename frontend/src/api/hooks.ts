@@ -3,6 +3,7 @@ import { api, qs } from './client'
 import type {
   AnswerResult,
   Attempt,
+  ContentSyncResult,
   AttemptResult,
   AttemptSummary,
   ExamDetail,
@@ -227,6 +228,18 @@ export function useImportExam() {
   return useMutation({
     mutationFn: (json: unknown) => api.post<ExamImportResult>('/admin/exams/import', json),
     onSuccess: () => qc.invalidateQueries({ queryKey: ['exams'] }),
+  })
+}
+
+/** Đồng bộ thư mục content (đề + từ vựng JSON trong repo) vào DB. */
+export function useSyncContent() {
+  const qc = useQueryClient()
+  return useMutation({
+    mutationFn: () => api.post<ContentSyncResult>('/admin/content/sync'),
+    onSuccess: () => {
+      qc.invalidateQueries({ queryKey: ['exams'] })
+      qc.invalidateQueries({ queryKey: ['flashcards'] })
+    },
   })
 }
 

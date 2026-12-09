@@ -7,6 +7,10 @@ namespace JapaneseLearning.Api.Features.Admin;
 /// <summary>Định dạng JSON để nhập/xuất cả một đề thi.</summary>
 public record ExamImportRequest
 {
+    /// <summary>Mã đề "Nx-xxxx". Có thì dùng đúng mã này (file trong thư mục content luôn ghi mã); bỏ trống thì tự cấp số tiếp theo.</summary>
+    [RegularExpression(@"^N[1-5]-\d{4}$", ErrorMessage = "Mã đề phải có dạng N2-0001.")]
+    public string? Code { get; init; }
+
     [Required, MaxLength(200)] public required string Title { get; init; }
     public string? Description { get; init; }
     [Required] public JlptLevel? Level { get; init; }

@@ -12,7 +12,7 @@ dotnet tool restore                        # cài dotnet-ef
 dotnet run --project src/JapaneseLearning.Api --launch-profile http
 ```
 
-Ở môi trường Development, app tự chạy migration và nạp đề mẫu trong `Data/Seed/*.json`.
+Ở môi trường Development, app tự chạy migration và đồng bộ đề + từ vựng trong thư mục [`content/`](content/README.md).
 
 - Thử API: http://localhost:5074/scalar
 - File request mẫu: `src/JapaneseLearning.Api/JapaneseLearning.Api.http`
@@ -39,7 +39,7 @@ Tạo migration mới: `dotnet ef migrations add <Ten> -p src/JapaneseLearning.A
 | Nhập hàng loạt từ vựng → flashcard | `POST /api/vocabularies/import` `{ "items": [ { "noteId", "term", "reading", "meaning", … } ] }` |
 | Nhập / xuất đề (JSON) | `POST /api/admin/exams/import`, `GET /api/admin/exams/{id}/export` |
 
-Định dạng JSON nhập đề: xem `backend/src/JapaneseLearning.Api/Data/Seed/n5-sample-01.json`.
+Định dạng JSON của đề và từ vựng: xem [`content/README.md`](content/README.md). Đồng bộ thủ công: `POST /api/admin/content/sync`.
 Trong nội dung câu hỏi, phần gạch chân viết trong `__hai dấu gạch dưới__`.
 Với từ ngoại lai katakana, điền `"origin": "coffee"` (mặc định hiểu là tiếng Anh; ngôn ngữ khác thì ghi rõ, vd `"Arbeit (tiếng Đức)"`).
 
