@@ -10,6 +10,7 @@ App học tiếng Nhật cá nhân (luyện đề JLPT + flashcard). Người d�
 - Flashcard ôn theo **SM-2**, 4 mức Again/Hard/Good/Easy.
 - Tìm kiếm tiếng Việt **không dấu**.
 - Sau khi nộp đề **bắt buộc sửa câu sai** tới khi đúng hết; điểm vẫn tính theo lần làm đầu.
+  Lịch sử làm bài (Tổng quan + trang đề, component `AttemptHistoryItem`) hiện % = (đúng lần đầu + đã sửa) / tổng; bấm vào → sửa câu sai; đủ thì hiện "100% ✓". Không có thẻ nhắc "còn câu sai chưa sửa" riêng.
 - **Ôn câu sai theo lịch sử**: câu từng sai, sai nhiều ra trước; rời danh sách khi đúng 2 lần liên tiếp.
 - **Không** hiện furigana/hiragana trên đề thi. Mặt sau flashcard: từ có Kanji → kana, romaji, Hán Việt, nghĩa; từ chỉ có kana → nghĩa là chính; katakana ngoại lai → thêm từ gốc (`origin`, mặc định tiếng Anh).
 - Chưa làm phần nghe (聴解). Đề mẫu: mới có 1 đề N5 (11 câu), sẽ thêm sau.

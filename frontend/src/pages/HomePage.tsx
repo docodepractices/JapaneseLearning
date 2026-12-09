@@ -1,11 +1,10 @@
 import { Link } from 'react-router'
 import { useAttempts, useExams, useFlashcardStats, usePracticeSummary } from '../api/hooks'
+import { AttemptHistoryItem } from '../components/AttemptHistoryItem'
 import { Card, LevelBadge, LinkButton, PageTitle, Spinner } from '../components/ui'
-import { formatDateTime, percent } from '../lib/format'
 
 export function HomePage() {
   const stats = useFlashcardStats()
-  const pending = useAttempts({ mistakesPending: true, pageSize: 5 })
   const recent = useAttempts({ pageSize: 5 })
   const exams = useExams()
   const practice = usePracticeSummary()
@@ -13,26 +12,6 @@ export function HomePage() {
   return (
     <>
       <PageTitle title="おかえり！Chào mừng trở lại" subtitle="Hôm nay học gì nào?" />
-
-      {!!pending.data?.items.length && (
-        <Card tone="amber" className="mb-6">
-          <h2 className="font-bold text-amber-900">Còn câu sai chưa sửa</h2>
-          <p className="text-sm text-amber-800">Hoàn thành phần sửa câu sai để khắc sâu kiến thức.</p>
-          <ul className="mt-3 divide-y divide-amber-200">
-            {pending.data.items.map((a) => (
-              <li key={a.id} className="flex items-center justify-between gap-4 py-2">
-                <span className="text-sm">
-                  <LevelBadge level={a.level} /> <span className="font-medium">{a.examTitle}</span> –{' '}
-                  {a.mistakeCount - a.resolvedMistakeCount} câu còn lại
-                </span>
-                <LinkButton to={`/attempts/${a.id}/mistakes`} className="py-1.5">
-                  Sửa ngay
-                </LinkButton>
-              </li>
-            ))}
-          </ul>
-        </Card>
-      )}
 
       <div className="grid gap-4 md:grid-cols-3">
         <Card className="md:col-span-2">
@@ -65,19 +44,10 @@ export function HomePage() {
           {recent.isLoading ? (
             <Spinner />
           ) : recent.data?.items.length ? (
-            <ul className="mt-3 space-y-2">
+            <ul className="mt-2 -mx-2 space-y-1">
               {recent.data.items.map((a) => (
                 <li key={a.id}>
-                  <Link
-                    to={a.completedAt ? `/attempts/${a.id}/result` : `/attempts/${a.id}`}
-                    className="flex items-center justify-between gap-2 rounded-lg p-1.5 text-sm hover:bg-stone-50"
-                  >
-                    <span className="truncate">{a.examTitle}</span>
-                    <span className="shrink-0 font-semibold">
-                      {a.completedAt ? `${percent(a.correctCount, a.totalQuestions)}%` : 'Đang làm'}
-                    </span>
-                  </Link>
-                  <p className="pl-1.5 text-xs text-stone-400">{formatDateTime(a.startedAt)}</p>
+                  <AttemptHistoryItem attempt={a} showTitle />
                 </li>
               ))}
             </ul>

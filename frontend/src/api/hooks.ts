@@ -114,11 +114,12 @@ export function useAnswerMistake(attemptId: number) {
       api.post<MistakeAnswerResult>(`/attempts/${attemptId}/mistakes/answers`, body),
     onSuccess: (r) => {
       qc.invalidateQueries({ queryKey: ['practice', 'summary'] })
-      if (r.allResolved) {
+      if (r.resolved) {
+        // % trong lịch sử làm bài tăng theo từng câu được sửa.
         qc.invalidateQueries({ queryKey: ['attempts'] })
         qc.invalidateQueries({ queryKey: ['exam'] })
-        qc.invalidateQueries({ queryKey: keys.attemptResult(attemptId) })
       }
+      if (r.allResolved) qc.invalidateQueries({ queryKey: keys.attemptResult(attemptId) })
     },
   })
 }

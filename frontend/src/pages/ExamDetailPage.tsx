@@ -1,7 +1,8 @@
-import { Link, useNavigate, useParams } from 'react-router'
+import { useNavigate, useParams } from 'react-router'
 import { useExam, useStartAttempt } from '../api/hooks'
-import { Badge, Button, Card, ErrorBox, LevelBadge, LinkButton, PageTitle, Spinner } from '../components/ui'
-import { SECTION_LABEL, formatDateTime, percent } from '../lib/format'
+import { AttemptHistoryItem } from '../components/AttemptHistoryItem'
+import { Button, Card, ErrorBox, LevelBadge, LinkButton, PageTitle, Spinner } from '../components/ui'
+import { SECTION_LABEL } from '../lib/format'
 
 export function ExamDetailPage() {
   const id = Number(useParams().id)
@@ -67,29 +68,12 @@ export function ExamDetailPage() {
         <Card>
           <h2 className="text-sm font-medium text-stone-500">Lịch sử làm bài</h2>
           {exam.recentAttempts.length === 0 && <p className="mt-3 text-sm text-stone-500">Chưa có lượt làm nào.</p>}
-          <ul className="mt-3 space-y-3">
-            {exam.recentAttempts.map((a) => {
-              const pending = a.completedAt && !a.mistakesResolvedAt
-              return (
-                <li key={a.id} className="text-sm">
-                  <div className="flex items-center justify-between">
-                    <span className="text-stone-500">{formatDateTime(a.startedAt)}</span>
-                    {a.completedAt ? (
-                      <Link to={`/attempts/${a.id}/result`} className="font-semibold hover:text-shu-700">
-                        {a.correctCount}/{a.totalQuestions} ({percent(a.correctCount, a.totalQuestions)}%)
-                      </Link>
-                    ) : (
-                      <Badge>Đang làm</Badge>
-                    )}
-                  </div>
-                  {pending && (
-                    <Link to={`/attempts/${a.id}/mistakes`} className="text-xs font-semibold text-amber-700 hover:underline">
-                      Còn {a.mistakeCount - a.resolvedMistakeCount} câu sai chưa sửa →
-                    </Link>
-                  )}
-                </li>
-              )
-            })}
+          <ul className="mt-2 -mx-2 space-y-1">
+            {exam.recentAttempts.map((a) => (
+              <li key={a.id}>
+                <AttemptHistoryItem attempt={a} />
+              </li>
+            ))}
           </ul>
         </Card>
       </div>
