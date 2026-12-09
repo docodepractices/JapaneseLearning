@@ -86,6 +86,7 @@ function MistakesSession({ attemptId, review }: { attemptId: number; review: Mis
           key={`${question.id}-${currentItem?.retryCount ?? 0}`}
           question={question}
           result={shown?.outcome.result ?? null}
+          wordNotes={{ attemptId }}
           pending={answer.isPending}
           onAnswer={(optionId) =>
             answer.mutate(

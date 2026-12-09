@@ -1,6 +1,7 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import type { AnswerResult, Question } from '../api/types'
 import { SECTION_LABEL } from '../lib/format'
+import { NewWordsBox } from './NewWordsBox'
 import { RichText } from './RichText'
 import { VocabularyPanel } from './VocabularyPanel'
 
@@ -11,13 +12,16 @@ interface Props {
   onAnswer?: (optionId: number) => void
   pending?: boolean
   header?: React.ReactNode
+  /** Hiện ô ghi từ mới (kèm lượt làm nếu có). */
+  wordNotes?: { attemptId?: number }
 }
 
 /**
  * Hiển thị một câu hỏi. Đáp án được đánh số theo thứ tự trong mảng options
  * (ở chế độ sửa câu sai, backend đã xáo thứ tự). Phím 1–4 để chọn nhanh.
  */
-export function QuestionView({ question, result, onAnswer, pending, header }: Props) {
+export function QuestionView({ question, result, onAnswer, pending, header, wordNotes }: Props) {
+  const rootRef = useRef<HTMLDivElement>(null)
   const canAnswer = !result && !!onAnswer && !pending
   const review = new Map(result?.options.map((o) => [o.id, o]))
 
@@ -36,7 +40,7 @@ export function QuestionView({ question, result, onAnswer, pending, header }: Pr
   const section = SECTION_LABEL[question.section]
 
   return (
-    <div>
+    <div ref={rootRef}>
       <div className="mb-4 flex items-center gap-2 text-sm text-stone-500">
         {header}
         <span className="rounded-md bg-stone-100 px-2 py-0.5 font-medium text-stone-600">
@@ -120,6 +124,7 @@ export function QuestionView({ question, result, onAnswer, pending, header }: Pr
           />
         </>
       )}
+      {wordNotes && <NewWordsBox questionId={question.id} attemptId={wordNotes.attemptId} container={rootRef} />}
     </div>
   )
 }

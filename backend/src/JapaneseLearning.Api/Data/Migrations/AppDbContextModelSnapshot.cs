@@ -410,6 +410,47 @@ namespace JapaneseLearning.Api.Data.Migrations
                     b.ToTable("Vocabularies");
                 });
 
+            modelBuilder.Entity("JapaneseLearning.Api.Domain.WordNote", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<int?>("AttemptId")
+                        .HasColumnType("integer");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime?>("ProcessedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<int?>("QuestionId")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)");
+
+                    b.Property<int?>("VocabularyId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("AttemptId");
+
+                    b.HasIndex("ProcessedAt");
+
+                    b.HasIndex("QuestionId");
+
+                    b.HasIndex("VocabularyId");
+
+                    b.ToTable("WordNotes");
+                });
+
             modelBuilder.Entity("QuestionVocabulary", b =>
                 {
                     b.Property<int>("QuestionsId")
@@ -558,6 +599,30 @@ namespace JapaneseLearning.Api.Data.Migrations
                         .IsRequired();
 
                     b.Navigation("Flashcard");
+                });
+
+            modelBuilder.Entity("JapaneseLearning.Api.Domain.WordNote", b =>
+                {
+                    b.HasOne("JapaneseLearning.Api.Domain.ExamAttempt", "Attempt")
+                        .WithMany()
+                        .HasForeignKey("AttemptId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("JapaneseLearning.Api.Domain.Question", "Question")
+                        .WithMany()
+                        .HasForeignKey("QuestionId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("JapaneseLearning.Api.Domain.Vocabulary", "Vocabulary")
+                        .WithMany()
+                        .HasForeignKey("VocabularyId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.Navigation("Attempt");
+
+                    b.Navigation("Question");
+
+                    b.Navigation("Vocabulary");
                 });
 
             modelBuilder.Entity("QuestionVocabulary", b =>

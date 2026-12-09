@@ -4,13 +4,49 @@ App học tiếng Nhật cá nhân (luyện đề JLPT + flashcard). Người d�
 
 ## Quyết định đã chốt (đừng hỏi lại)
 - Dùng cá nhân, **không có đăng nhập**. Trang Quản lý đề (`/admin`) không bảo vệ.
-- Đề JLPT N5–N1 do admin nhập qua JSON (`POST /api/admin/exams/import`). Từ vựng **gắn sẵn vào câu hỏi** trong JSON.
+- Người dùng đang ở trình độ **N3**. Đề JLPT do **Claude soạn** theo yêu cầu, nhập qua JSON (`POST /api/admin/exams/import`).
+  Đề mới chỉ gồm câu hỏi + giải thích, **không** gắn `vocabularies` (trường này vẫn được hỗ trợ, đề N5 mẫu còn dùng).
+- Từ vựng flashcard đến từ **từ mới người dùng tự ghi** khi làm đề (xem quy trình bên dưới), không gợi ý sẵn.
 - Flashcard ôn theo **SM-2**, 4 mức Again/Hard/Good/Easy.
 - Tìm kiếm tiếng Việt **không dấu**.
 - Sau khi nộp đề **bắt buộc sửa câu sai** tới khi đúng hết; điểm vẫn tính theo lần làm đầu.
 - **Ôn câu sai theo lịch sử**: câu từng sai, sai nhiều ra trước; rời danh sách khi đúng 2 lần liên tiếp.
 - **Không** hiện furigana/hiragana trên đề thi. Mặt sau flashcard: từ có Kanji → kana, romaji, Hán Việt, nghĩa; từ chỉ có kana → nghĩa là chính; katakana ngoại lai → thêm từ gốc (`origin`, mặc định tiếng Anh).
 - Chưa làm phần nghe (聴解). Đề mẫu: mới có 1 đề N5 (11 câu), sẽ thêm sau.
+
+## Quy trình khi người dùng nhờ qua chat
+
+### Thêm từ mới vào flashcard
+Người dùng ghi từ trong lúc làm đề (bôi đen hoặc gõ vào ô "Từ mới" dưới câu hỏi), rồi bấm "Copy … gửi Claude"
+ở trang `/words` hoặc trang kết quả. Đoạn dán vào chat có dạng:
+```
+Thêm các từ mới sau vào flashcard (POST /api/vocabularies/import, kèm noteId):
+1. 慎重 (noteId 12) — N3 câu 4: 彼は何事にも慎重だ。
+```
+Việc cần làm:
+1. Soạn đủ thông tin cho mỗi từ, **theo nghĩa trong câu ngữ cảnh**:
+   - Bắt buộc: `term` (dạng từ điển; nếu người dùng ghi kana của một từ có Kanji thì dùng dạng Kanji), `reading` (kana), `meaning` (tiếng Việt).
+   - Thêm: `romaji`, `hanViet` (VIẾT HOA, chỉ khi có Kanji), `wordType`, `level`, `example`/`exampleReading`/`exampleMeaning`.
+   - Katakana ngoại lai: thêm `origin` (vd `"coffee"`; không phải tiếng Anh thì ghi `"Arbeit (tiếng Đức)"`).
+   - Mỗi item kèm `noteId` lấy từ danh sách.
+2. Kiểm tra backend đang chạy (`GET http://localhost:5074/api/exams`); nếu không chạy thì khởi động (xem "Chạy").
+3. Gọi `POST http://localhost:5074/api/vocabularies/import` với body `{ "items": [ … ] }`.
+   Gửi bằng PowerShell `Invoke-RestMethod`, body mã hoá UTF-8: `-Body ([Text.Encoding]::UTF8.GetBytes($json))`, `-ContentType 'application/json; charset=utf-8'`.
+   - Từ đã có (trùng Term + Reading) được cập nhật, không tạo trùng.
+   - Từ được thêm thẳng vào flashcard, đến hạn ôn ngay.
+   - Ghi chú khớp noteId (hoặc khớp chữ với Term/Reading) được đánh dấu đã xử lý.
+4. Báo lại bảng các từ đã thêm (từ, kana, nghĩa).
+
+Không gọi được API thì đưa JSON cho người dùng dán vào ô "Nhập từ vựng bằng JSON" ở trang `/words`.
+
+### Soạn đề mới
+- Định dạng: xem `backend/src/JapaneseLearning.Api/Data/Seed/n5-sample-01.json`, bỏ phần `vocabularies`.
+  - `section`: Kanji | Vocabulary | Grammar | Reading. Đoạn văn đọc hiểu đặt trong `passage`.
+  - Phần gạch chân viết `__như thế này__`.
+  - Mỗi câu phải có đúng 1 đáp án `isCorrect: true`.
+  - `explanation` giải thích vì sao đúng; `options[].explanation` giải thích vì sao từng đáp án sai.
+- Viết sát dạng đề JLPT thật của cấp tương ứng. Lời giải thích bằng tiếng Việt.
+- Nhập bằng `POST /api/admin/exams/import` (PowerShell, UTF-8 như trên). Nên lưu thêm một bản JSON vào `backend/src/JapaneseLearning.Api/Data/Seed/` để không mất khi xoá DB (seed chỉ chạy khi DB chưa có đề nào).
 
 ## Chạy
 ```bash
@@ -31,7 +67,9 @@ Cấu trúc theo feature: `src/JapaneseLearning.Api/{Domain,Data,Common,Features
 - `Features/Practice`: ôn câu sai theo lịch sử. `WeaknessTracker` (thuần, có test) gom sự kiện từ AttemptAnswer (chỉ lượt đã nộp), câu bỏ trống (tính sai tại `CompletedAt`), RetryAnswer, PracticeAnswer.
 - `Features/Flashcards`: `Sm2Scheduler` (thuần, có test), stats theo `tzOffsetMinutes`.
 - `Features/Vocabularies`: CRUD + tìm kiếm. `Vocabulary.SearchText` = romaji + Hán Việt + nghĩa + origin đã bỏ dấu, tự cập nhật trong `AppDbContext.SaveChanges*`.
-- `Features/Admin`: import/export đề JSON; từ vựng upsert theo (Term, Reading), trường null giữ giá trị cũ.
+- `Features/Admin`: import/export đề JSON.
+- `Features/Vocabularies/VocabularyUpserter`: upsert từ vựng theo (Term, Reading), trường null giữ giá trị cũ (dùng chung cho nhập đề và nhập từ).
+- `Features/NewWords`: `WordNote` (từ ghi trong lúc làm đề, gắn câu hỏi + lượt làm) và `POST api/vocabularies/import`.
 
 Quy ước:
 - Enum lưu dạng string trong DB và JSON (`JsonStringEnumConverter`).
@@ -46,8 +84,8 @@ Quy ước:
 - React Router 8 (`createBrowserRouter` từ `react-router`, `RouterProvider` từ `react-router/dom`), TanStack Query 5, oxlint.
 - TS bật `erasableSyntaxOnly` → **không dùng `enum`**, dùng union string.
 - `src/api/`: `types.ts` (khớp DTO backend), `client.ts`, `hooks.ts` (query keys trong `keys`).
-- `src/components/`: `ui.tsx` (Button, Card có `tone`, Badge…), `QuestionView` (phím 1–4), `VocabularyPanel` (nút "+ Ghi nhớ"), `RichText` (`__x__` → gạch chân), `Layout`.
-- `src/pages/`: Home, ExamList, ExamDetail, Attempt, Result, Mistakes, Practice, FlashcardReview, FlashcardList, Admin.
+- `src/components/`: `ui.tsx` (Button, Card có `tone`, Badge…), `QuestionView` (phím 1–4), `VocabularyPanel` (nút "+ Ghi nhớ"), `NewWordsBox` (ô ghi từ mới, bôi đen để thêm nhanh; Esc thoát ô nhập), `RichText` (`__x__` → gạch chân), `Layout`.
+- `src/pages/`: Home, ExamList, ExamDetail, Attempt, Result, Mistakes, Practice, Words, FlashcardReview, FlashcardList, Admin.
 - Thiết kế: nền giấy `#faf8f4`, mực `#1c1a17`, màu nhấn đỏ son `shu` (`#c2410c`); font Be Vietnam Pro + Noto Sans JP. Text tiếng Nhật đặt `lang="ja"`.
 - Khi thêm DTO/trường mới ở backend, nhớ cập nhật `types.ts`, `AttemptMappings.ToVocabularyDto`, `FlashcardDto.Projection`, export trong `ExamImportService`.
 

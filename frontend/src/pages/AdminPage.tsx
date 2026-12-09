@@ -16,10 +16,6 @@ const TEMPLATE = `{
       "options": [
         { "content": "かんじ", "isCorrect": true },
         { "content": "かんし", "explanation": "Vì sao sai (tuỳ chọn)" }
-      ],
-      "vocabularies": [
-        { "term": "漢字", "reading": "かんじ", "romaji": "kanji", "hanViet": "HÁN TỰ", "meaning": "chữ Hán", "wordType": "Danh từ", "level": "N5" },
-        { "term": "コーヒー", "reading": "コーヒー", "romaji": "koohii", "origin": "coffee", "meaning": "cà phê", "wordType": "Danh từ", "level": "N5" }
       ]
     }
   ]

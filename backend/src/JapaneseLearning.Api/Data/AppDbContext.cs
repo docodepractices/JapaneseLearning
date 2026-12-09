@@ -15,6 +15,7 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
     public DbSet<AttemptAnswer> AttemptAnswers => Set<AttemptAnswer>();
     public DbSet<RetryAnswer> RetryAnswers => Set<RetryAnswer>();
     public DbSet<PracticeAnswer> PracticeAnswers => Set<PracticeAnswer>();
+    public DbSet<WordNote> WordNotes => Set<WordNote>();
 
     public override int SaveChanges(bool acceptAllChangesOnSuccess)
     {
@@ -97,6 +98,15 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
             e.HasIndex(x => new { x.AttemptId, x.QuestionId });
             e.HasOne(x => x.Question).WithMany().HasForeignKey(x => x.QuestionId).OnDelete(DeleteBehavior.Cascade);
             e.HasOne(x => x.SelectedOption).WithMany().HasForeignKey(x => x.SelectedOptionId).OnDelete(DeleteBehavior.Cascade);
+        });
+
+        b.Entity<WordNote>(e =>
+        {
+            e.Property(x => x.Text).HasMaxLength(100);
+            e.HasIndex(x => x.ProcessedAt);
+            e.HasOne(x => x.Question).WithMany().HasForeignKey(x => x.QuestionId).OnDelete(DeleteBehavior.SetNull);
+            e.HasOne(x => x.Attempt).WithMany().HasForeignKey(x => x.AttemptId).OnDelete(DeleteBehavior.SetNull);
+            e.HasOne(x => x.Vocabulary).WithMany().HasForeignKey(x => x.VocabularyId).OnDelete(DeleteBehavior.SetNull);
         });
 
         b.Entity<PracticeAnswer>(e =>

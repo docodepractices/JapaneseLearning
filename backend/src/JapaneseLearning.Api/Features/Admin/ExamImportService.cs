@@ -5,7 +5,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace JapaneseLearning.Api.Features.Admin;
 
-public class ExamImportService(AppDbContext db, TimeProvider clock)
+public class ExamImportService(AppDbContext db, VocabularyUpserter upserter, TimeProvider clock)
 {
     /// <summary>Kiểm tra các ràng buộc mà DataAnnotations không diễn tả được. Trả về rỗng nếu hợp lệ.</summary>
     public static Dictionary<string, string[]> Validate(ExamImportRequest req)
@@ -23,7 +23,7 @@ public class ExamImportService(AppDbContext db, TimeProvider clock)
     public async Task<ExamImportResult> ImportAsync(ExamImportRequest req, CancellationToken ct = default)
     {
         var now = clock.GetUtcNow().UtcDateTime;
-        var (vocabMap, created, updated) = await UpsertVocabulariesAsync(
+        var (vocabMap, created, updated) = await upserter.UpsertAsync(
             req.Questions.SelectMany(q => q.Vocabularies), now, ct);
 
         var exam = new Exam
@@ -47,7 +47,7 @@ public class ExamImportService(AppDbContext db, TimeProvider clock)
                     IsCorrect = o.IsCorrect,
                     Explanation = o.Explanation,
                 }).ToList(),
-                Vocabularies = q.Vocabularies.Select(v => vocabMap[Key(v)]).Distinct().ToList(),
+                Vocabularies = q.Vocabularies.Select(v => vocabMap[VocabularyUpserter.Key(v)]).Distinct().ToList(),
             }).ToList(),
         };
 
@@ -89,49 +89,5 @@ public class ExamImportService(AppDbContext db, TimeProvider clock)
                 }).ToList(),
             }).ToList(),
         };
-    }
-
-    private static (string Term, string Reading) Key(VocabularyInput v) => (v.Term.Trim(), v.Reading.Trim());
-
-    /// <summary>
-    /// Từ trùng (cùng cách viết + kana) được dùng chung; trường nào trong JSON có giá trị sẽ ghi đè lên DB,
-    /// trường để trống thì giữ nguyên dữ liệu cũ.
-    /// </summary>
-    private async Task<(Dictionary<(string, string), Vocabulary> Map, int Created, int Updated)> UpsertVocabulariesAsync(
-        IEnumerable<VocabularyInput> inputs, DateTime now, CancellationToken ct)
-    {
-        var unique = inputs.GroupBy(Key).Select(g => g.First()).ToList();
-        var terms = unique.Select(v => v.Term.Trim()).Distinct().ToList();
-        var existing = await db.Vocabularies.Where(v => terms.Contains(v.Term)).ToListAsync(ct);
-
-        var map = new Dictionary<(string, string), Vocabulary>();
-        int created = 0, updated = 0;
-        foreach (var input in unique)
-        {
-            var key = Key(input);
-            var entity = existing.FirstOrDefault(v => v.Term == key.Item1 && v.Reading == key.Item2);
-            if (entity is null)
-            {
-                entity = input.ToEntity(now);
-                db.Vocabularies.Add(entity);
-                created++;
-            }
-            else
-            {
-                entity.Romaji = input.Romaji ?? entity.Romaji;
-                entity.HanViet = input.HanViet ?? entity.HanViet;
-                entity.Meaning = string.IsNullOrWhiteSpace(input.Meaning) ? entity.Meaning : input.Meaning;
-                entity.WordType = input.WordType ?? entity.WordType;
-                entity.Level = input.Level ?? entity.Level;
-                entity.Example = input.Example ?? entity.Example;
-                entity.ExampleReading = input.ExampleReading ?? entity.ExampleReading;
-                entity.ExampleMeaning = input.ExampleMeaning ?? entity.ExampleMeaning;
-                entity.Origin = input.Origin ?? entity.Origin;
-                entity.Note = input.Note ?? entity.Note;
-                updated++;
-            }
-            map[key] = entity;
-        }
-        return (map, created, updated);
     }
 }

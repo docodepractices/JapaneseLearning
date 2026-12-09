@@ -10,6 +10,7 @@ import { HomePage } from './pages/HomePage'
 import { MistakesPage } from './pages/MistakesPage'
 import { NotFoundPage } from './pages/NotFoundPage'
 import { PracticePage } from './pages/PracticePage'
+import { WordsPage } from './pages/WordsPage'
 import { ResultPage } from './pages/ResultPage'
 
 export const router = createBrowserRouter([
@@ -23,6 +24,7 @@ export const router = createBrowserRouter([
       { path: 'attempts/:id/result', Component: ResultPage },
       { path: 'attempts/:id/mistakes', Component: MistakesPage },
       { path: 'practice', Component: PracticePage },
+      { path: 'words', Component: WordsPage },
       { path: 'flashcards', Component: FlashcardListPage },
       { path: 'flashcards/review', Component: FlashcardReviewPage },
       { path: 'admin', Component: AdminPage },

@@ -1,11 +1,13 @@
 import { useParams } from 'react-router'
-import { useAttemptResult } from '../api/hooks'
+import { useAttemptResult, useWordNotes } from '../api/hooks'
+import { CopyPromptButton } from '../components/CopyPromptButton'
 import { Card, ErrorBox, LevelBadge, LinkButton, ProgressBar, Spinner } from '../components/ui'
 import { SECTION_LABEL, percent } from '../lib/format'
 
 export function ResultPage() {
   const id = Number(useParams().id)
   const { data, isLoading, error } = useAttemptResult(id)
+  const { data: newWords } = useWordNotes({ attemptId: id })
 
   if (isLoading) return <Spinner />
   if (error || !data) return <ErrorBox error={error} />
@@ -67,6 +69,18 @@ export function ResultPage() {
             ✓ Đã sửa xong toàn bộ {a.mistakeCount} câu sai
           </p>
         )
+      )}
+
+      {!!newWords?.length && (
+        <Card className="mt-4 flex flex-wrap items-center justify-between gap-4">
+          <div className="min-w-0">
+            <h2 className="font-bold">Từ mới đã ghi ({newWords.length})</h2>
+            <p lang="ja" className="mt-1 truncate text-stone-600">
+              {newWords.map((n) => n.text).join('、')}
+            </p>
+          </div>
+          <CopyPromptButton notes={newWords} variant="secondary" />
+        </Card>
       )}
 
       <div className="mt-6 flex flex-wrap justify-center gap-3">

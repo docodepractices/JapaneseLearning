@@ -184,3 +184,29 @@ export interface PracticeAnswerResult {
   correctStreak: number
   mastered: boolean
 }
+
+// ---------- Từ mới ghi trong lúc làm đề ----------
+
+export interface WordNote {
+  id: number
+  text: string
+  questionId: number | null
+  attemptId: number | null
+  examId: number | null
+  examTitle: string | null
+  level: JlptLevel | null
+  questionOrder: number | null
+  /** Nội dung câu hỏi chứa từ. */
+  context: string | null
+  createdAt: string
+  processedAt: string | null
+  vocabularyId: number | null
+}
+
+export interface VocabularyImportResult {
+  vocabulariesCreated: number
+  vocabulariesUpdated: number
+  flashcardsAdded: number
+  notesResolved: number
+  items: { term: string; reading: string; vocabularyId: number; flashcardId: number | null; resolvedNoteIds: number[] }[]
+}

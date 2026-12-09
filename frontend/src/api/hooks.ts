@@ -19,6 +19,8 @@ import type {
   PracticeSummary,
   QuestionSection,
   ReviewRating,
+  VocabularyImportResult,
+  WordNote,
 } from './types'
 
 export const keys = {
@@ -33,6 +35,7 @@ export const keys = {
   stats: ['flashcards', 'stats'] as const,
   practiceSummary: (level?: JlptLevel) => ['practice', 'summary', level ?? 'all'] as const,
   practiceSession: (filter: object) => ['practice', 'session', filter] as const,
+  wordNotes: (filter: object) => ['word-notes', filter] as const,
 }
 
 // ---------- Đề thi ----------
@@ -235,3 +238,39 @@ export function useDeleteExam() {
 }
 
 export const exportExam = (id: number) => api.get<unknown>(`/admin/exams/${id}/export`)
+
+// ---------- Từ mới ----------
+
+export const useWordNotes = (filter: { status?: 'pending' | 'processed' | 'all'; attemptId?: number } = {}) =>
+  useQuery({
+    queryKey: keys.wordNotes(filter),
+    queryFn: () => api.get<WordNote[]>(`/word-notes${qs(filter)}`),
+  })
+
+export function useAddWordNote() {
+  const qc = useQueryClient()
+  return useMutation({
+    mutationFn: (body: { text: string; questionId?: number; attemptId?: number }) =>
+      api.post<WordNote>('/word-notes', body),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['word-notes'] }),
+  })
+}
+
+export function useDeleteWordNote() {
+  const qc = useQueryClient()
+  return useMutation({
+    mutationFn: (id: number) => api.delete(`/word-notes/${id}`),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['word-notes'] }),
+  })
+}
+
+export function useImportVocabularies() {
+  const qc = useQueryClient()
+  return useMutation({
+    mutationFn: (body: unknown) => api.post<VocabularyImportResult>('/vocabularies/import', body),
+    onSuccess: () => {
+      qc.invalidateQueries({ queryKey: ['word-notes'] })
+      qc.invalidateQueries({ queryKey: ['flashcards'] })
+    },
+  })
+}

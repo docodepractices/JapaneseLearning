@@ -39,6 +39,7 @@ function AttemptView({ attempt }: { attempt: Attempt }) {
   // Enter / → : sang câu tiếp theo khi câu hiện tại đã có kết quả.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return
       if ((e.key === 'Enter' || e.key === 'ArrowRight') && (current.result || reviewMode) && !isLast) setIndex((i) => i + 1)
       if (e.key === 'ArrowLeft' && index > 0) setIndex((i) => i - 1)
     }
@@ -62,7 +63,12 @@ function AttemptView({ attempt }: { attempt: Attempt }) {
         <div className="mt-6 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-stone-200 sm:p-8">
           {reviewMode && !current.result ? (
             <>
-              <QuestionView question={current.question} result={null} header={<QuestionNo n={index + 1} total={total} />} />
+              <QuestionView
+                question={current.question}
+                result={null}
+                header={<QuestionNo n={index + 1} total={total} />}
+                wordNotes={{ attemptId: attempt.id }}
+              />
               <p className="mt-4 rounded-lg bg-stone-100 p-3 text-sm text-stone-600">
                 Câu này bị bỏ trống. Xem đáp án trong phần{' '}
                 <Link to={`/attempts/${attempt.id}/mistakes`} className="font-semibold text-shu-700 underline">
@@ -83,6 +89,7 @@ function AttemptView({ attempt }: { attempt: Attempt }) {
                   : (optionId) => answer.mutate({ questionId: current.question.id, selectedOptionId: optionId })
               }
               header={<QuestionNo n={index + 1} total={total} />}
+              wordNotes={{ attemptId: attempt.id }}
             />
           )}
           {answer.error && (
