@@ -6,18 +6,21 @@ namespace JapaneseLearning.Api.Features.Exams;
 
 public record ExamSummaryDto(
     int Id,
+    string Code,
     string Title,
     string? Description,
     JlptLevel Level,
     int? DurationMinutes,
     int QuestionCount,
     int CompletedAttempts,
-    int? BestCorrectCount);
+    int? BestCorrectCount,
+    int? InProgressAttemptId);
 
 public record SectionCountDto(QuestionSection Section, int QuestionCount);
 
 public record ExamDetailDto(
     int Id,
+    string Code,
     string Title,
     string? Description,
     JlptLevel Level,
@@ -54,6 +57,7 @@ public record AttemptQuestionDto(QuestionDto Question, AnswerResultDto? Result);
 public record AttemptDto(
     int Id,
     int ExamId,
+    string ExamCode,
     string ExamTitle,
     JlptLevel Level,
     int? DurationMinutes,
@@ -75,6 +79,7 @@ public record SectionScoreDto(QuestionSection Section, int Correct, int Total);
 public record AttemptSummaryDto(
     int Id,
     int ExamId,
+    string ExamCode,
     string ExamTitle,
     JlptLevel Level,
     DateTime StartedAt,

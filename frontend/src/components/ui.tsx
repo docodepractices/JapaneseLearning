@@ -45,6 +45,18 @@ export function Card({ className = "", tone = "default", children }: { className
   return <div className={`rounded-2xl p-5 shadow-sm ring-1 ${toneClass} ${className}`}>{children}</div>
 }
 
+/** Mã đề dạng "N3-0001": phần cấp độ nền đậm, phần số nền trắng. */
+export function ExamCode({ code }: { code: string | null }) {
+  if (!code) return null
+  const [level, num] = code.split('-')
+  return (
+    <span className="inline-flex shrink-0 overflow-hidden rounded-md font-mono text-xs font-bold ring-1 ring-ink">
+      <span className="bg-ink px-1.5 py-0.5 text-white">{level}</span>
+      <span className="bg-white px-1.5 py-0.5 text-ink">{num}</span>
+    </span>
+  )
+}
+
 export function LevelBadge({ level }: { level: string | null }) {
   if (!level) return null
   return (

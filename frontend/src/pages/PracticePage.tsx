@@ -3,7 +3,7 @@ import { Link } from 'react-router'
 import { usePracticeAnswer, usePracticeSession, usePracticeSummary } from '../api/hooks'
 import type { JlptLevel, PracticeAnswerResult, PracticeQuestion, QuestionSection } from '../api/types'
 import { QuestionView } from '../components/QuestionView'
-import { Button, Card, EmptyState, ErrorBox, LevelBadge, LinkButton, PageTitle, ProgressBar, Spinner } from '../components/ui'
+import { Button, Card, EmptyState, ErrorBox, ExamCode, LinkButton, PageTitle, ProgressBar, Spinner } from '../components/ui'
 import { SECTION_LABEL, percent } from '../lib/format'
 
 const SIZES = [10, 20, 30]
@@ -252,7 +252,7 @@ function Session({
           }
           header={
             <span className="flex flex-wrap items-center gap-2">
-              <LevelBadge level={item.level} />
+              <ExamCode code={item.examCode} />
               <Link to={`/exams/${item.examId}`} className="hover:text-shu-700">
                 {item.examTitle} · câu {item.question.order}
               </Link>

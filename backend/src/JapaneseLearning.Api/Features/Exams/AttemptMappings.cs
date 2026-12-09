@@ -7,7 +7,7 @@ namespace JapaneseLearning.Api.Features.Exams;
 internal static class AttemptMappings
 {
     public static readonly Expression<Func<ExamAttempt, AttemptSummaryDto>> Summary = a => new AttemptSummaryDto(
-        a.Id, a.ExamId, a.Exam.Title, a.Exam.Level, a.StartedAt, a.CompletedAt,
+        a.Id, a.ExamId, a.Exam.Code, a.Exam.Title, a.Exam.Level, a.StartedAt, a.CompletedAt,
         a.TotalQuestions, a.Answers.Count, a.CorrectCount,
         a.MistakeCount,
         a.RetryAnswers.Where(r => r.IsCorrect).Select(r => r.QuestionId).Distinct().Count(),

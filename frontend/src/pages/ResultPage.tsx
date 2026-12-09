@@ -1,7 +1,7 @@
 import { useParams } from 'react-router'
 import { useAttemptResult, useWordNotes } from '../api/hooks'
 import { CopyPromptButton } from '../components/CopyPromptButton'
-import { Card, ErrorBox, LevelBadge, LinkButton, ProgressBar, Spinner } from '../components/ui'
+import { Card, ErrorBox, ExamCode, LinkButton, ProgressBar, Spinner } from '../components/ui'
 import { SECTION_LABEL, percent } from '../lib/format'
 
 export function ResultPage() {
@@ -20,7 +20,7 @@ export function ResultPage() {
   return (
     <div className="mx-auto max-w-2xl">
       <div className="mb-2 flex items-center gap-2 text-sm text-stone-500">
-        <LevelBadge level={a.level} /> {a.examTitle}
+        <ExamCode code={a.examCode} /> {a.examTitle}
       </div>
 
       <Card className="text-center">

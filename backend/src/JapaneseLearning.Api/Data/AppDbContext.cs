@@ -51,6 +51,9 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
         b.Entity<Exam>(e =>
         {
             e.Property(x => x.Title).HasMaxLength(200);
+            e.Property(x => x.Code).HasMaxLength(10);
+            e.HasIndex(x => x.Code).IsUnique();
+            e.HasIndex(x => new { x.Level, x.Number }).IsUnique();
             e.HasIndex(x => x.Level);
             e.HasMany(x => x.Questions).WithOne(x => x.Exam).HasForeignKey(x => x.ExamId).OnDelete(DeleteBehavior.Cascade);
             e.HasMany(x => x.Attempts).WithOne(x => x.Exam).HasForeignKey(x => x.ExamId).OnDelete(DeleteBehavior.Cascade);

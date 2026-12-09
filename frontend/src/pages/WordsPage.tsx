@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { useDeleteWordNote, useImportVocabularies, useWordNotes } from '../api/hooks'
-import { Button, Card, EmptyState, ErrorBox, LevelBadge, PageTitle, Spinner } from '../components/ui'
+import { Button, Card, EmptyState, ErrorBox, ExamCode, PageTitle, Spinner } from '../components/ui'
 import { CopyPromptButton } from '../components/CopyPromptButton'
 import { RichText } from '../components/RichText'
 import { formatDateTime } from '../lib/format'
@@ -64,7 +64,7 @@ export function WordsPage() {
                 <p className="mt-0.5 text-xs text-stone-400">
                   {n.examId && (
                     <>
-                      <LevelBadge level={n.level} />{' '}
+                      <ExamCode code={n.examCode} />{' '}
                       <Link to={`/exams/${n.examId}`} className="hover:text-shu-700">
                         {n.examTitle} · câu {n.questionOrder}
                       </Link>{' '}

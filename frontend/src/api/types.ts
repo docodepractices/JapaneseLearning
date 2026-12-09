@@ -30,6 +30,8 @@ export interface Vocabulary {
 
 export interface ExamSummary {
   id: number
+  /** Mã đề, vd "N3-0001". */
+  code: string
   title: string
   description: string | null
   level: JlptLevel
@@ -37,10 +39,12 @@ export interface ExamSummary {
   questionCount: number
   completedAttempts: number
   bestCorrectCount: number | null
+  inProgressAttemptId: number | null
 }
 
 export interface ExamDetail {
   id: number
+  code: string
   title: string
   description: string | null
   level: JlptLevel
@@ -83,6 +87,7 @@ export interface AnswerResult {
 export interface AttemptSummary {
   id: number
   examId: number
+  examCode: string
   examTitle: string
   level: JlptLevel
   startedAt: string
@@ -154,6 +159,7 @@ export interface FlashcardStats {
 
 export interface ExamImportResult {
   examId: number
+  code: string
   questionCount: number
   vocabulariesCreated: number
   vocabulariesUpdated: number
@@ -172,6 +178,7 @@ export interface PracticeSummary {
 export interface PracticeQuestion {
   question: Question
   examId: number
+  examCode: string
   examTitle: string
   level: JlptLevel
   wrongCount: number
@@ -193,6 +200,7 @@ export interface WordNote {
   questionId: number | null
   attemptId: number | null
   examId: number | null
+  examCode: string | null
   examTitle: string | null
   level: JlptLevel | null
   questionOrder: number | null

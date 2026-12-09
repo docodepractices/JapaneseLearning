@@ -4,14 +4,16 @@ App học tiếng Nhật cá nhân (luyện đề JLPT + flashcard). Người d�
 
 ## Quyết định đã chốt (đừng hỏi lại)
 - Dùng cá nhân, **không có đăng nhập**. Trang Quản lý đề (`/admin`) không bảo vệ.
-- Người dùng đang ở trình độ **N3**. Đề JLPT do **Claude soạn** theo yêu cầu, nhập qua JSON (`POST /api/admin/exams/import`).
+- Người dùng đang ở trình độ **N3**, mục tiêu thi **N2**, đồng thời ôn từ vựng/ngữ pháp N4–N3 → sẽ cần rất nhiều đề.
+- Mỗi đề có **mã `Nx-xxxx`** (vd `N2-0001`): cấp độ + số thứ tự 4 chữ số riêng cho từng cấp, backend tự cấp khi nhập (`Exam.Number`, `Exam.Code`). Mã hiển thị bằng component `ExamCode` ở mọi nơi có đề.
+- Chọn đề theo tab N5–N1 (`components/ExamPicker.tsx`, `lib/exams.ts`); tab mặc định **N2**, nhớ lựa chọn trong localStorage. Trang Tổng quan gợi ý tối đa 8 đề theo thứ tự: đang làm dở → chưa làm → đã làm. Đề JLPT do **Claude soạn** theo yêu cầu, nhập qua JSON (`POST /api/admin/exams/import`).
   Đề mới chỉ gồm câu hỏi + giải thích, **không** gắn `vocabularies` (trường này vẫn được hỗ trợ, đề N5 mẫu còn dùng).
 - Từ vựng flashcard đến từ **từ mới người dùng tự ghi** khi làm đề (xem quy trình bên dưới), không gợi ý sẵn.
 - Flashcard ôn theo **SM-2**, 4 mức Again/Hard/Good/Easy.
 - Tìm kiếm tiếng Việt **không dấu**.
 - Sau khi nộp đề **bắt buộc sửa câu sai** tới khi đúng hết; điểm vẫn tính theo lần làm đầu.
   Lịch sử làm bài (Tổng quan + trang đề, component `AttemptHistoryItem`) hiện % = (đúng lần đầu + đã sửa) / tổng; bấm vào → sửa câu sai; đủ thì hiện "100% ✓". Không có thẻ nhắc "còn câu sai chưa sửa" riêng.
-- **Ôn câu sai theo lịch sử**: câu từng sai, sai nhiều ra trước; rời danh sách khi đúng 2 lần liên tiếp.
+- **Ôn câu sai theo lịch sử** (`/practice`): đã **ẩn khỏi giao diện** theo yêu cầu (không có trên menu và trang Tổng quan); backend + trang vẫn giữ, đừng thêm lại lối vào nếu người dùng không yêu cầu.
 - **Không** hiện furigana/hiragana trên đề thi. Mặt sau flashcard: từ có Kanji → kana, romaji, Hán Việt, nghĩa; từ chỉ có kana → nghĩa là chính; katakana ngoại lai → thêm từ gốc (`origin`, mặc định tiếng Anh).
 - Chưa làm phần nghe (聴解). Đề mẫu: mới có 1 đề N5 (11 câu), sẽ thêm sau.
 
@@ -47,6 +49,7 @@ Không gọi được API thì đưa JSON cho người dùng dán vào ô "Nhậ
   - Mỗi câu phải có đúng 1 đáp án `isCorrect: true`.
   - `explanation` giải thích vì sao đúng; `options[].explanation` giải thích vì sao từng đáp án sai.
 - Viết sát dạng đề JLPT thật của cấp tương ứng. Lời giải thích bằng tiếng Việt.
+- `title` ngắn gọn, **không lặp lại cấp độ hay mã đề** (mã đã hiện cạnh tên), vd "Ngữ pháp tổng hợp 3", "Đọc hiểu đoạn ngắn 1". Mã đề do backend tự cấp, không đặt trong JSON.
 - Nhập bằng `POST /api/admin/exams/import` (PowerShell, UTF-8 như trên). Nên lưu thêm một bản JSON vào `backend/src/JapaneseLearning.Api/Data/Seed/` để không mất khi xoá DB (seed chỉ chạy khi DB chưa có đề nào).
 
 ## Chạy

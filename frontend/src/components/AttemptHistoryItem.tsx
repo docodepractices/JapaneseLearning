@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import type { AttemptSummary } from '../api/types'
 import { formatDateTime, percent } from '../lib/format'
+import { ExamCode } from './ui'
 
 /**
  * Một dòng lịch sử làm đề. % = câu đúng (lần đầu + đã sửa) / tổng số câu.
@@ -17,7 +18,12 @@ export function AttemptHistoryItem({ attempt: a, showTitle = false }: { attempt:
     <Link to={to} title={hint} className="group block rounded-lg p-2 transition-colors hover:bg-stone-50">
       <div className="flex items-center justify-between gap-3">
         <div className="min-w-0">
-          {showTitle && <p className="truncate text-sm font-medium">{a.examTitle}</p>}
+          {showTitle && (
+            <p className="flex items-center gap-2 text-sm font-medium">
+              <ExamCode code={a.examCode} />
+              <span className="truncate">{a.examTitle}</span>
+            </p>
+          )}
           <p className="text-xs text-stone-400">
             {formatDateTime(a.startedAt)}
             {a.completedAt && !done && <> · lần đầu {percent(a.correctCount, a.totalQuestions)}%</>}

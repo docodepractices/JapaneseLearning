@@ -126,6 +126,7 @@ public class NewWordsController(AppDbContext db, VocabularyUpserter upserter, Ti
     private static readonly System.Linq.Expressions.Expression<Func<WordNote, WordNoteDto>> Projection = n => new WordNoteDto(
         n.Id, n.Text, n.QuestionId, n.AttemptId,
         n.Question != null ? n.Question.ExamId : null,
+        n.Question != null ? n.Question.Exam.Code : null,
         n.Question != null ? n.Question.Exam.Title : null,
         n.Question != null ? n.Question.Exam.Level : null,
         n.Question != null ? n.Question.Order : null,

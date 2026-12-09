@@ -256,7 +256,7 @@ public class AttemptsController(AppDbContext db, TimeProvider clock) : Controlle
             answers.TryGetValue(q.Id, out var a) ? AttemptMappings.ToResult(q, a.SelectedOptionId) : null)).ToList();
 
         return new AttemptDto(
-            attempt.Id, attempt.ExamId, attempt.Exam.Title, attempt.Exam.Level, attempt.Exam.DurationMinutes,
+            attempt.Id, attempt.ExamId, attempt.Exam.Code, attempt.Exam.Title, attempt.Exam.Level, attempt.Exam.DurationMinutes,
             attempt.StartedAt, attempt.CompletedAt, attempt.TotalQuestions,
             attempt.Answers.Count, attempt.Answers.Count(a => a.IsCorrect),
             attempt.MistakeCount,

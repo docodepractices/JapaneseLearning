@@ -57,5 +57,5 @@ npm run dev        # http://localhost:5173, /api được proxy sang backend :50
 2. **Nộp bài** → điểm theo từng phần thi.
 3. **Sửa câu sai** (bắt buộc) – làm lại các câu sai/bỏ trống; chọn sai thì câu quay lại cuối hàng đợi với thứ tự đáp án mới, tới khi tất cả đều đúng. API: `GET /api/attempts/{id}/mistakes`, `POST /api/attempts/{id}/mistakes/answers`.
 4. **Flashcard** – ôn theo SM-2 (Space lật thẻ, 1–4 đánh giá). Tìm kiếm hỗ trợ tiếng Việt không dấu. Mặt sau: từ có Kanji hiện cách đọc kana, romaji, Hán Việt, nghĩa; từ chỉ có kana hiện nghĩa (kèm từ gốc với từ ngoại lai katakana).
-5. **Ôn câu sai** – gom các câu từng sai qua mọi lượt làm, câu sai nhiều nhất ra trước; câu rời danh sách khi trả lời đúng 2 lần liên tiếp (sai lại thì quay về).
+5. **Ôn câu sai** (đã ẩn khỏi giao diện, vẫn mở được ở /practice) – gom các câu từng sai qua mọi lượt làm, câu sai nhiều nhất ra trước; câu rời danh sách khi trả lời đúng 2 lần liên tiếp (sai lại thì quay về).
 6. **Từ mới** – khi làm đề, bôi đen chữ hoặc gõ vào ô "Từ mới" dưới câu hỏi. Sau đó copy danh sách (trang /words hoặc trang kết quả) gửi cho Claude; Claude soạn nghĩa, Hán Việt, ví dụ và nhập qua API, từ vào thẳng flashcard.

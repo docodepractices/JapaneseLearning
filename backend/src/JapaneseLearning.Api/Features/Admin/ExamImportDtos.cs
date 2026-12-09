@@ -32,4 +32,4 @@ public record OptionImport
     public string? Explanation { get; init; }
 }
 
-public record ExamImportResult(int ExamId, int QuestionCount, int VocabulariesCreated, int VocabulariesUpdated);
+public record ExamImportResult(int ExamId, string Code, int QuestionCount, int VocabulariesCreated, int VocabulariesUpdated);

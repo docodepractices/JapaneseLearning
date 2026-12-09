@@ -1,7 +1,7 @@
 import { useNavigate, useParams } from 'react-router'
 import { useExam, useStartAttempt } from '../api/hooks'
 import { AttemptHistoryItem } from '../components/AttemptHistoryItem'
-import { Button, Card, ErrorBox, LevelBadge, LinkButton, PageTitle, Spinner } from '../components/ui'
+import { Button, Card, ErrorBox, ExamCode, LinkButton, PageTitle, Spinner } from '../components/ui'
 import { SECTION_LABEL } from '../lib/format'
 
 export function ExamDetailPage() {
@@ -20,7 +20,7 @@ export function ExamDetailPage() {
       <PageTitle
         title={
           <span className="flex items-center gap-3">
-            <LevelBadge level={exam.level} /> {exam.title}
+            <ExamCode code={exam.code} /> {exam.title}
           </span>
         }
         subtitle={exam.description}

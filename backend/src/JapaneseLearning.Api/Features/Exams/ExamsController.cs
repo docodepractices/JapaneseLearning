@@ -15,12 +15,13 @@ public class ExamsController(AppDbContext db) : ControllerBase
         var query = db.Exams.AsNoTracking();
         if (level is not null) query = query.Where(e => e.Level == level);
         return query
-            .OrderBy(e => e.Level).ThenBy(e => e.Title)
+            .OrderByDescending(e => e.Level).ThenBy(e => e.Number)
             .Select(e => new ExamSummaryDto(
-                e.Id, e.Title, e.Description, e.Level, e.DurationMinutes,
+                e.Id, e.Code, e.Title, e.Description, e.Level, e.DurationMinutes,
                 e.Questions.Count,
                 e.Attempts.Count(a => a.CompletedAt != null),
-                e.Attempts.Where(a => a.CompletedAt != null).Max(a => (int?)a.CorrectCount)))
+                e.Attempts.Where(a => a.CompletedAt != null).Max(a => (int?)a.CorrectCount),
+                e.Attempts.Where(a => a.CompletedAt == null).OrderByDescending(a => a.StartedAt).Select(a => (int?)a.Id).FirstOrDefault()))
             .ToListAsync(ct);
     }
 
@@ -30,7 +31,7 @@ public class ExamsController(AppDbContext db) : ControllerBase
         var exam = await db.Exams.AsNoTracking().Where(e => e.Id == id)
             .Select(e => new
             {
-                e.Id, e.Title, e.Description, e.Level, e.DurationMinutes,
+                e.Id, e.Code, e.Title, e.Description, e.Level, e.DurationMinutes,
                 Sections = e.Questions.GroupBy(q => q.Section)
                     .Select(g => new SectionCountDto(g.Key, g.Count())).ToList(),
             })
@@ -44,7 +45,7 @@ public class ExamsController(AppDbContext db) : ControllerBase
             .ToListAsync(ct);
 
         var sections = exam.Sections.OrderBy(s => s.Section).ToList();
-        return new ExamDetailDto(exam.Id, exam.Title, exam.Description, exam.Level, exam.DurationMinutes,
+        return new ExamDetailDto(exam.Id, exam.Code, exam.Title, exam.Description, exam.Level, exam.DurationMinutes,
             sections.Sum(s => s.QuestionCount), sections, recent);
     }
 }

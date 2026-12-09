@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router'
 import { useAnswer, useAttempt, useCompleteAttempt } from '../api/hooks'
 import type { Attempt } from '../api/types'
 import { QuestionView } from '../components/QuestionView'
-import { Button, ErrorBox, LevelBadge, ProgressBar, Spinner } from '../components/ui'
+import { Button, ErrorBox, ExamCode, ProgressBar, Spinner } from '../components/ui'
 import { formatClock, percent } from '../lib/format'
 
 /** Làm bài (khi chưa nộp) hoặc xem lại bài làm (khi đã nộp). */
@@ -52,7 +52,7 @@ function AttemptView({ attempt }: { attempt: Attempt }) {
       <div>
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <LevelBadge level={attempt.level} />
+            <ExamCode code={attempt.examCode} />
             <h1 className="font-bold">{attempt.examTitle}</h1>
             {reviewMode && <span className="text-sm text-stone-500">· Xem lại bài làm</span>}
           </div>

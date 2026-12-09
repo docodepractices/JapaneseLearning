@@ -17,6 +17,7 @@ public record LevelCountDto(JlptLevel Level, int QuestionCount);
 public record PracticeQuestionDto(
     QuestionDto Question,
     int ExamId,
+    string ExamCode,
     string ExamTitle,
     JlptLevel Level,
     int WrongCount,

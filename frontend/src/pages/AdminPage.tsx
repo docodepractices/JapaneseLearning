@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { exportExam, useDeleteExam, useExams, useImportExam } from '../api/hooks'
-import { Button, Card, ErrorBox, LevelBadge, PageTitle, Spinner } from '../components/ui'
+import { Button, Card, ErrorBox, ExamCode, PageTitle, Spinner } from '../components/ui'
 
 const TEMPLATE = `{
   "title": "JLPT N4 – Đề số 1",
@@ -91,7 +91,7 @@ export function AdminPage() {
           )}
           {importExam.data && (
             <p className="mt-3 rounded-lg bg-emerald-50 p-3 text-sm text-emerald-800 ring-1 ring-emerald-200">
-              Đã nhập {importExam.data.questionCount} câu hỏi · {importExam.data.vocabulariesCreated} từ mới ·{' '}
+              Đã nhập đề {importExam.data.code} ({importExam.data.questionCount} câu) · {importExam.data.vocabulariesCreated} từ mới ·{' '}
               {importExam.data.vocabulariesUpdated} từ cập nhật.{' '}
               <Link to={`/exams/${importExam.data.examId}`} className="font-semibold underline">
                 Xem đề
@@ -109,11 +109,11 @@ export function AdminPage() {
           <ul className="divide-y divide-stone-100">
             {exams.data?.map((e) => (
               <li key={e.id} className="flex items-center gap-2 py-2.5 text-sm">
-                <LevelBadge level={e.level} />
+                <ExamCode code={e.code} />
                 <Link to={`/exams/${e.id}`} className="flex-1 truncate font-medium hover:text-shu-700">
                   {e.title}
                 </Link>
-                <button className="text-stone-500 hover:text-ink" onClick={() => download(e.id, e.title)}>
+                <button className="text-stone-500 hover:text-ink" onClick={() => download(e.id, `${e.code} ${e.title}`)}>
                   Xuất
                 </button>
                 <button

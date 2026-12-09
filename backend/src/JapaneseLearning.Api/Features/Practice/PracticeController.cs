@@ -59,7 +59,7 @@ public class PracticeController(AppDbContext db, TimeProvider clock) : Controlle
                 var q = questions[w.QuestionId];
                 return new PracticeQuestionDto(
                     AttemptMappings.ToShuffledQuestionDto(q, Random.Shared.Next()),
-                    q.ExamId, q.Exam.Title, q.Exam.Level, w.WrongCount, w.CorrectStreak);
+                    q.ExamId, q.Exam.Code, q.Exam.Title, q.Exam.Level, w.WrongCount, w.CorrectStreak);
             })
             .ToList();
     }

@@ -1,13 +1,13 @@
 import { Link } from 'react-router'
-import { useAttempts, useExams, useFlashcardStats, usePracticeSummary } from '../api/hooks'
+import { useAttempts, useExams, useFlashcardStats } from '../api/hooks'
 import { AttemptHistoryItem } from '../components/AttemptHistoryItem'
-import { Card, LevelBadge, LinkButton, PageTitle, Spinner } from '../components/ui'
+import { ExamRow, LevelTabs } from '../components/ExamPicker'
+import { sortForPractice, useSelectedLevel } from '../lib/exams'
+import { Card, EmptyState, ErrorBox, LinkButton, PageTitle, Spinner } from '../components/ui'
 
 export function HomePage() {
   const stats = useFlashcardStats()
   const recent = useAttempts({ pageSize: 5 })
-  const exams = useExams()
-  const practice = usePracticeSummary()
 
   return (
     <>
@@ -57,40 +57,54 @@ export function HomePage() {
         </Card>
       </div>
 
-      {!!practice.data?.pending && (
-        <Card className="mt-4 flex flex-wrap items-center justify-between gap-4">
-          <div>
-            <p className="text-sm font-medium text-stone-500">Câu từng làm sai cần ôn lại</p>
-            <p className="mt-1 text-3xl font-bold">
-              {practice.data.pending}
-              <span className="ml-2 text-sm font-normal text-stone-500">· đã khắc phục {practice.data.mastered}</span>
-            </p>
-          </div>
-          <LinkButton to="/practice" variant="secondary">
-            Ôn câu sai →
-          </LinkButton>
-        </Card>
-      )}
-
-      <h2 className="mt-10 mb-4 text-lg font-bold">Đề luyện tập</h2>
-      {exams.isLoading ? (
-        <Spinner />
-      ) : (
-        <div className="grid gap-3 sm:grid-cols-2">
-          {exams.data?.slice(0, 4).map((e) => (
-            <Link key={e.id} to={`/exams/${e.id}`} className="rounded-xl bg-white p-4 ring-1 ring-stone-200 hover:ring-shu-500">
-              <div className="flex items-center gap-2">
-                <LevelBadge level={e.level} />
-                <span className="font-semibold">{e.title}</span>
-              </div>
-              <p className="mt-1 text-sm text-stone-500">{e.questionCount} câu</p>
-            </Link>
-          ))}
-          <Link to="/exams" className="flex items-center justify-center rounded-xl p-4 text-sm font-semibold text-shu-700 ring-1 ring-stone-200 ring-dashed hover:bg-white">
-            Xem tất cả đề →
-          </Link>
-        </div>
-      )}
+      <ExamSection />
     </>
+  )
+}
+
+const HOME_LIMIT = 8
+
+/** Chọn đề theo cấp độ N5–N1; ưu tiên đề đang làm dở, rồi đề chưa làm. */
+function ExamSection() {
+  const { data, isLoading, error } = useExams()
+  const [level, setLevel] = useSelectedLevel()
+  const list = sortForPractice((data ?? []).filter((e) => e.level === level))
+
+  return (
+    <section className="mt-10">
+      <div className="mb-4 flex items-end justify-between gap-4">
+        <h2 className="text-lg font-bold">Đề luyện tập</h2>
+        <Link to={`/exams?level=${level}`} className="text-sm font-semibold text-shu-700 hover:underline">
+          Tất cả đề {level} →
+        </Link>
+      </div>
+      {isLoading ? (
+        <Spinner />
+      ) : error ? (
+        <ErrorBox error={error} />
+      ) : (
+        <>
+          <LevelTabs exams={data ?? []} value={level} onChange={setLevel} />
+          {list.length === 0 ? (
+            <div className="mt-4">
+              <EmptyState title={`Chưa có đề ${level}`}>
+                <p className="mt-2 text-sm text-stone-500">Nhờ Claude soạn đề {level} rồi nhập ở trang Quản lý đề.</p>
+              </EmptyState>
+            </div>
+          ) : (
+            <div className="mt-4 grid gap-2 md:grid-cols-2">
+              {list.slice(0, HOME_LIMIT).map((e) => (
+                <ExamRow key={e.id} exam={e} />
+              ))}
+            </div>
+          )}
+          {list.length > HOME_LIMIT && (
+            <Link to={`/exams?level=${level}`} className="mt-3 block text-center text-sm text-stone-500 hover:text-shu-700">
+              + {list.length - HOME_LIMIT} đề {level} khác
+            </Link>
+          )}
+        </>
+      )}
+    </section>
   )
 }

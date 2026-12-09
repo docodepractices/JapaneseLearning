@@ -26,8 +26,11 @@ public class ExamImportService(AppDbContext db, VocabularyUpserter upserter, Tim
         var (vocabMap, created, updated) = await upserter.UpsertAsync(
             req.Questions.SelectMany(q => q.Vocabularies), now, ct);
 
+        var number = (await db.Exams.Where(e => e.Level == req.Level).MaxAsync(e => (int?)e.Number, ct) ?? 0) + 1;
         var exam = new Exam
         {
+            Number = number,
+            Code = Exam.FormatCode(req.Level!.Value, number),
             Title = req.Title.Trim(),
             Description = req.Description,
             Level = req.Level!.Value,
@@ -53,7 +56,7 @@ public class ExamImportService(AppDbContext db, VocabularyUpserter upserter, Tim
 
         db.Exams.Add(exam);
         await db.SaveChangesAsync(ct);
-        return new ExamImportResult(exam.Id, exam.Questions.Count, created, updated);
+        return new ExamImportResult(exam.Id, exam.Code, exam.Questions.Count, created, updated);
     }
 
     /// <summary>Xuất đề ra đúng định dạng nhập (để sao lưu hoặc chỉnh sửa rồi nhập lại).</summary>

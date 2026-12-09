@@ -11,6 +11,7 @@ public record WordNoteDto(
     int? QuestionId,
     int? AttemptId,
     int? ExamId,
+    string? ExamCode,
     string? ExamTitle,
     JlptLevel? Level,
     int? QuestionOrder,
