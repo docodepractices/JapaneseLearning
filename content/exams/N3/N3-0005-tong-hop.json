@@ -1,0 +1,187 @@
+{
+  "code": "N3-0005",
+  "title": "Đề tổng hợp số 5",
+  "description": "Ôn tập N3: chữ Hán, từ vựng, ngữ pháp và đọc hiểu thông báo lớp nấu ăn.",
+  "level": "N3",
+  "durationMinutes": 25,
+  "questions": [
+    {
+      "section": "Kanji",
+      "content": "山の上から見る __景色__ はすばらしい。",
+      "explanation": "景色 đọc là「けしき」(CẢNH SẮC): phong cảnh. Đây là cách đọc đặc biệt: 景 thường đọc けい (風景 ふうけい), 色 thường đọc しょく/いろ.",
+      "options": [
+        { "content": "けしき", "isCorrect": true },
+        { "content": "けいしき", "explanation": "けいしき viết là 形式 (hình thức)." },
+        { "content": "けいしょく", "explanation": "Đọc theo âm On từng chữ, nhưng 景色 là cách đọc đặc biệt けしき." },
+        { "content": "けしょく", "explanation": "色 trong 景色 đọc しき." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "冷めたスープを電子レンジで __温めた__。",
+      "explanation": "温める đọc là「あたためる」: hâm nóng. 温 = ôn (温度 おんど, nhiệt độ).",
+      "options": [
+        { "content": "あつめた", "explanation": "あつめた viết là 集めた: thu thập." },
+        { "content": "さだめた", "explanation": "さだめた viết là 定めた: quy định." },
+        { "content": "あたためた", "isCorrect": true },
+        { "content": "かためた", "explanation": "かためた viết là 固めた: làm cứng lại." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "日本へ行く __機会__ があれば、ぜひ京都に行きたい。",
+      "explanation": "機会 đọc là「きかい」(CƠ HỘI): dịp, cơ hội. Đồng âm với 機械 (máy móc), cần phân biệt theo nghĩa.",
+      "options": [
+        { "content": "きがい", "explanation": "会 trong 機会 đọc かい, không có dấu ゛." },
+        { "content": "きかい", "isCorrect": true },
+        { "content": "きあい", "explanation": "きあい viết là 気合い (khí thế)." },
+        { "content": "ききかい", "explanation": "機 chỉ đọc き." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "姉は明るい __せいかく__ で、友達が多い。",
+      "explanation": "せいかく (tính cách) viết là 性格 (TÍNH CÁCH). Đồng âm với 正確 (chính xác), phân biệt theo nghĩa.",
+      "options": [
+        { "content": "正確", "explanation": "正確 cũng đọc せいかく nhưng nghĩa là chính xác." },
+        { "content": "姓格", "explanation": "姓 (TÍNH = họ) dùng trong 姓名 (せいめい)." },
+        { "content": "性確", "explanation": "確 (XÁC) dùng trong 正確, 確認." },
+        { "content": "性格", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "この荷物を2階まで __はこんで__ ください。",
+      "explanation": "はこぶ viết là 運ぶ (VẬN): chở, mang đi. 運動 (うんどう), 運転 (うんてん) cũng dùng chữ này.",
+      "options": [
+        { "content": "連んで", "explanation": "連 (LIÊN, 連れる つれる) có hình gần giống nhưng bên trong là 車." },
+        { "content": "選んで", "explanation": "選んで đọc là えらんで: chọn." },
+        { "content": "軍んで", "explanation": "軍 (QUÂN) không phải động từ." },
+        { "content": "運んで", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "道が（　　）いて、なかなか前に進めない。",
+      "explanation": "道が混む (こむ) = đường đông, kẹt. Đường đông nên mãi không tiến lên được.",
+      "options": [
+        { "content": "すいて", "explanation": "空く (すく) = vắng, ngược nghĩa." },
+        { "content": "こんで", "isCorrect": true },
+        { "content": "あいて", "explanation": "空く (あく) = trống, mở ra; không hợp." },
+        { "content": "ならんで", "explanation": "並ぶ = xếp hàng; dùng cho người/vật, không phải 道が." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "彼は約束を一度も（　　）ことがない。",
+      "explanation": "約束を破る (やぶる) = thất hứa. Anh ấy chưa từng thất hứa lần nào.",
+      "options": [
+        { "content": "こわした", "explanation": "壊す = làm hỏng (đồ vật)." },
+        { "content": "おとした", "explanation": "落とす = đánh rơi." },
+        { "content": "やぶった", "isCorrect": true },
+        { "content": "ぬすんだ", "explanation": "盗む = ăn trộm." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "試験に合格したと聞いて、（　　）した。",
+      "explanation": "ほっとする = thở phào nhẹ nhõm (sau khi hết lo lắng).",
+      "options": [
+        { "content": "ほっと", "isCorrect": true },
+        { "content": "ずっと", "explanation": "ずっと = suốt; ずっとした không có nghĩa." },
+        { "content": "そっと", "explanation": "そっと = nhẹ nhàng, khẽ khàng." },
+        { "content": "きっと", "explanation": "きっと = chắc chắn; không đi với する." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "部長の返事は __あいまいだった__。",
+      "explanation": "あいまい (曖昧) = mơ hồ, không rõ ràng, tức là はっきりしなかった.",
+      "options": [
+        { "content": "とても早かった", "explanation": "Không liên quan." },
+        { "content": "とても厳しかった", "explanation": "厳しい = nghiêm khắc." },
+        { "content": "はっきりしなかった", "isCorrect": true },
+        { "content": "とても短かった", "explanation": "Không liên quan." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "この仕事は __たいくつだ__。",
+      "explanation": "退屈 (たいくつ) = buồn chán, nhàm chán, tức là つまらない.",
+      "options": [
+        { "content": "つまらない", "isCorrect": true },
+        { "content": "難しい", "explanation": "難しい = khó." },
+        { "content": "危ない", "explanation": "危ない = nguy hiểm." },
+        { "content": "忙しい", "explanation": "忙しい = bận." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "新しいパソコンを買った（　　）、もう壊れてしまった。",
+      "explanation": "Vた＋ばかりなのに = vừa mới… vậy mà. Vừa mới mua máy tính vậy mà đã hỏng.",
+      "options": [
+        { "content": "おかげで", "explanation": "おかげで = nhờ (kết quả tốt), không hợp." },
+        { "content": "ように", "explanation": "ように = để, sao cho." },
+        { "content": "あいだに", "explanation": "あいだに đi với trạng thái kéo dài, không đi với 買った." },
+        { "content": "ばかりなのに", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "ちょうどご飯を食べている（　　）に、友達が遊びに来た。",
+      "explanation": "Vている＋ところに = đúng lúc đang… thì (có việc khác xen vào).",
+      "options": [
+        { "content": "ばかり", "explanation": "ばかりに = chỉ vì; ているばかりに không hợp." },
+        { "content": "ところ", "isCorrect": true },
+        { "content": "まま", "explanation": "ままに không dùng với ý \"đúng lúc\"." },
+        { "content": "ほど", "explanation": "ほどに = đến mức." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "このレポートは明日（　　）出してください。",
+      "explanation": "までに = hạn chót (trước thời điểm đó). まで = liên tục cho đến (待つ, いる…).",
+      "options": [
+        { "content": "まで", "explanation": "まで dùng cho hành động kéo dài (明日まで待つ), không dùng cho hạn nộp." },
+        { "content": "までに", "isCorrect": true },
+        { "content": "あいだ", "explanation": "あいだ = trong suốt khoảng thời gian." },
+        { "content": "うちに", "explanation": "明日のうちに = trong ngày mai, nhưng 明日うちに sai ngữ pháp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "日本の生活に慣れる（　　）、日本語も上手になってきた。",
+      "explanation": "Vる＋につれて = cùng với… thì… (hai thay đổi song song).",
+      "options": [
+        { "content": "ために", "explanation": "ために = để/vì, không diễn tả thay đổi song song." },
+        { "content": "ように", "explanation": "ように = để, sao cho." },
+        { "content": "ところに", "explanation": "ところに = đúng lúc." },
+        { "content": "につれて", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "【料理教室のお知らせ】\nみなみ市民センターでは、料理が初めての人のための料理教室を開きます。\n日時：6月8日（土）・15日（土）午前10時～12時（2回とも参加できる方）\n場所：みなみ市民センター 2階 調理室\n内容：1回目 和食（みそ汁・焼き魚）、2回目 中華（ぎょうざ）\n定員：16名（多い場合は抽選）\n参加費：1,000円（2回分の材料費）\n申し込み：5月25日までに、センターの受付か電話で\n※エプロンとタオルを持ってきてください。",
+      "content": "この料理教室に参加できるのはどんな人か。",
+      "explanation": "Thông báo ghi rõ (2回とも参加できる方): người có thể tham gia cả 2 buổi.",
+      "options": [
+        { "content": "6月8日と15日の両方に来られる人", "isCorrect": true },
+        { "content": "料理が上手な人", "explanation": "Lớp dành cho người mới nấu ăn (料理が初めての人)." },
+        { "content": "6月8日だけ参加したい人", "explanation": "Phải tham gia được cả 2 buổi." },
+        { "content": "みなみ市に住んでいる人だけ", "explanation": "Thông báo không giới hạn nơi ở." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "【料理教室のお知らせ】\nみなみ市民センターでは、料理が初めての人のための料理教室を開きます。\n日時：6月8日（土）・15日（土）午前10時～12時（2回とも参加できる方）\n場所：みなみ市民センター 2階 調理室\n内容：1回目 和食（みそ汁・焼き魚）、2回目 中華（ぎょうざ）\n定員：16名（多い場合は抽選）\n参加費：1,000円（2回分の材料費）\n申し込み：5月25日までに、センターの受付か電話で\n※エプロンとタオルを持ってきてください。",
+      "content": "参加したい人がしなければならないことは何か。",
+      "explanation": "申し込み：5月25日までに、センターの受付か電話で: đăng ký trước 25/5 tại quầy hoặc qua điện thoại.",
+      "options": [
+        { "content": "センターでエプロンとタオルを買う", "explanation": "Phải tự mang theo, không mua tại trung tâm." },
+        { "content": "毎回1,000円ずつ払う", "explanation": "1,000 yên là phí cho cả 2 buổi (2回分)." },
+        { "content": "5月25日までに受付か電話で申し込む", "isCorrect": true },
+        { "content": "6月8日の朝に受付で申し込む", "explanation": "Hạn đăng ký là 25/5." }
+      ]
+    }
+  ]
+}

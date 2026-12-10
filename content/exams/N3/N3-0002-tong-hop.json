@@ -1,0 +1,187 @@
+{
+  "code": "N3-0002",
+  "title": "Đề tổng hợp số 2",
+  "description": "Ôn tập N3: chữ Hán, từ vựng, ngữ pháp và đọc hiểu email.",
+  "level": "N3",
+  "durationMinutes": 25,
+  "questions": [
+    {
+      "section": "Kanji",
+      "content": "海外で働いた __経験__ がありますか。",
+      "explanation": "経験 đọc là「けいけん」(KINH NGHIỆM). 経 = けい (経済 けいざい), 験 = けん (試験 しけん).",
+      "options": [
+        { "content": "けいげん", "explanation": "験 không có dấu ゛: けん." },
+        { "content": "けいけん", "isCorrect": true },
+        { "content": "けけん", "explanation": "経 là trường âm けい." },
+        { "content": "きょうけん", "explanation": "経 đọc きょう trong お経 (kinh Phật), không dùng trong 経験." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "昨日、母から荷物が __届いた__。",
+      "explanation": "届く đọc là「とどく」: (đồ, thư) được gửi tới nơi. Tha động từ: 届ける (とどける) = gửi tới.",
+      "options": [
+        { "content": "ついた", "explanation": "ついた viết là 着いた (đến nơi), thường dùng cho người, tàu xe." },
+        { "content": "つづいた", "explanation": "つづいた viết là 続いた: tiếp tục." },
+        { "content": "ひびいた", "explanation": "ひびいた viết là 響いた: vang lên." },
+        { "content": "とどいた", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "怒らないから、__正直__ に話してください。",
+      "explanation": "正直 đọc là「しょうじき」(CHÍNH TRỰC): thật thà, thành thật. 正 đọc しょう (正月 しょうがつ), 直 đọc じき.",
+      "options": [
+        { "content": "しょうじき", "isCorrect": true },
+        { "content": "せいじき", "explanation": "正 đọc せい trong 正確 (せいかく), nhưng trong 正直 là しょう." },
+        { "content": "しょうちょく", "explanation": "直 đọc ちょく trong 直接 (ちょくせつ), trong 正直 là じき." },
+        { "content": "せいちょく", "explanation": "Sai cả hai âm." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "みんなで話し合って、問題を __かいけつ__ した。",
+      "explanation": "かいけつ viết là 解決 (GIẢI QUYẾT). 解 = giải (解答, 理解), 決 = quyết (決める).",
+      "options": [
+        { "content": "解結", "explanation": "結 (KẾT, 結果 けっか) đọc けつ nhưng nghĩa là buộc, kết; không phải 解決." },
+        { "content": "快決", "explanation": "快 (KHOÁI, 快適 かいてき) nghĩa là dễ chịu." },
+        { "content": "解決", "isCorrect": true },
+        { "content": "改決", "explanation": "改 (CẢI, 改札 かいさつ) nghĩa là sửa đổi." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "この機械の使い方は __ふくざつ__ で、よくわからない。",
+      "explanation": "ふくざつ viết là 複雑 (PHỨC TẠP). 複 có bộ 衤 (áo), nghĩa là nhiều lớp, chồng chéo.",
+      "options": [
+        { "content": "復雑", "explanation": "復 (PHỤC, 復習 ふくしゅう) có bộ 彳, nghĩa là lặp lại, trở lại." },
+        { "content": "腹雑", "explanation": "腹 (PHÚC, お腹 おなか) nghĩa là bụng." },
+        { "content": "複雑", "isCorrect": true },
+        { "content": "福雑", "explanation": "福 (PHÚC, 幸福 こうふく) nghĩa là phúc, may mắn." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "駅前に新しいスーパーができて、買い物が（　　）なった。",
+      "explanation": "便利になる = trở nên tiện lợi. Có siêu thị mới trước ga nên đi chợ tiện hơn.",
+      "options": [
+        { "content": "便利に", "isCorrect": true },
+        { "content": "丁寧に", "explanation": "丁寧 = lịch sự, cẩn thận; dùng cho cách làm/cách nói." },
+        { "content": "熱心に", "explanation": "熱心 = nhiệt tình, chăm chỉ; dùng cho người." },
+        { "content": "正確に", "explanation": "正確 = chính xác." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "試験の結果が気になって、（　　）眠れなかった。",
+      "explanation": "なかなか + phủ định = mãi mà không (làm được). なかなか眠れない = mãi không ngủ được.",
+      "options": [
+        { "content": "すっかり", "explanation": "すっかり = hoàn toàn, hết sạch (すっかり忘れた)." },
+        { "content": "のんびり", "explanation": "のんびり = thong thả, thư thái." },
+        { "content": "ぴったり", "explanation": "ぴったり = vừa khít, đúng y." },
+        { "content": "なかなか", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "会議の資料を10部（　　）してください。",
+      "explanation": "コピーする = phô-tô. 部 là đơn vị đếm bản tài liệu: 10部コピーする = phô-tô 10 bản.",
+      "options": [
+        { "content": "サイン", "explanation": "サイン = ký tên." },
+        { "content": "コピー", "isCorrect": true },
+        { "content": "チェック", "explanation": "チェック = kiểm tra; không đi với số bản 10部." },
+        { "content": "セット", "explanation": "セット = cài đặt, bộ." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "田中さんは部屋を __きちんと__ 片付けた。",
+      "explanation": "きちんと = ちゃんと: gọn gàng, đâu ra đấy, đúng cách.",
+      "options": [
+        { "content": "ちゃんと", "isCorrect": true },
+        { "content": "さっさと", "explanation": "さっさと = nhanh nhanh, mau lẹ." },
+        { "content": "ちょっと", "explanation": "ちょっと = một chút." },
+        { "content": "ずっと", "explanation": "ずっと = suốt, mãi." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "雪のため、明日の試合は __中止__ になった。",
+      "explanation": "中止 (TRUNG CHỈ) = huỷ, không tiến hành nữa, tức là 行われないこと.",
+      "options": [
+        { "content": "延期に", "explanation": "延期 (えんき) = hoãn sang ngày khác, vẫn sẽ diễn ra." },
+        { "content": "予定通りに", "explanation": "予定通り = theo đúng kế hoạch, ngược nghĩa." },
+        { "content": "行われないことに", "isCorrect": true },
+        { "content": "別の場所でやることに", "explanation": "Đổi địa điểm, không phải huỷ." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "宿題が（　　）、遊びに行ってもいいよ。",
+      "explanation": "Vたら = khi/nếu đã làm xong… thì. Điều kiện cho phép ở vế sau: làm xong bài tập rồi thì đi chơi được.",
+      "options": [
+        { "content": "終わるうちに", "explanation": "うちに đi với trạng thái kéo dài (〜ているうちに), không hợp với 終わる." },
+        { "content": "終わったら", "isCorrect": true },
+        { "content": "終わるところ", "explanation": "Vるところ = sắp sửa; thiếu trợ từ và không hợp nghĩa." },
+        { "content": "終わったばかりに", "explanation": "ばかりに = chỉ vì… (dẫn đến kết quả xấu), không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "健康のため、毎日野菜を食べる（　　）。",
+      "explanation": "Vる＋ようにしている = cố gắng duy trì (thói quen). Vì sức khỏe, tôi cố gắng ăn rau mỗi ngày.",
+      "options": [
+        { "content": "わけだ", "explanation": "わけだ = thảo nào, hèn chi (kết luận); không có căn cứ phía trước." },
+        { "content": "ものだ", "explanation": "Vるものだ = lẽ thường là…, không hợp với thói quen cá nhân." },
+        { "content": "ばかりだ", "explanation": "Vるばかりだ = ngày càng (xấu đi)." },
+        { "content": "ようにしている", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "大人の（　　）、そんなこともわからないのか。",
+      "explanation": "Nのくせに = là … vậy mà (chê trách). Là người lớn vậy mà chuyện đó cũng không biết sao?",
+      "options": [
+        { "content": "として", "explanation": "として = với tư cách là, không mang nghĩa trách móc." },
+        { "content": "ために", "explanation": "ために = vì, để." },
+        { "content": "かわりに", "explanation": "かわりに = thay vì, thay cho." },
+        { "content": "くせに", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "この料理は見た目（　　）、味はとてもいい。",
+      "explanation": "Nはともかく = chưa bàn tới N, khoan nói N. Vẻ ngoài thì chưa bàn, chứ vị thì rất ngon.",
+      "options": [
+        { "content": "どころか", "explanation": "どころか = chẳng những không… mà còn; không hợp với cấu trúc này." },
+        { "content": "はともかく", "isCorrect": true },
+        { "content": "について", "explanation": "について = về (chủ đề)." },
+        { "content": "によって", "explanation": "によって = tùy theo, bởi." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "件名：ご注文の商品について\n\n山田様\n\nいつもご利用いただき、ありがとうございます。\n3月10日にご注文いただいた本棚（白）は、工場での生産が遅れているため、お届けが予定より1週間ほど遅くなります。大変申し訳ございません。\nお急ぎの場合は、すぐにお届けできる茶色の本棚に変更することもできます。変更をご希望の方は、3月20日までにこのメールにご返信ください。ご返信がない場合は、白い本棚を4月上旬にお届けします。\nなお、ご注文のキャンセルをご希望の場合は、お電話でご連絡ください。\n\nみどり家具店",
+      "content": "山田さんが本棚を早く受け取りたい場合、どうすればいいか。",
+      "explanation": "Muốn nhận sớm thì đổi sang kệ màu nâu (có thể giao ngay), bằng cách trả lời email này trước ngày 20/3.",
+      "options": [
+        { "content": "電話をして、白い本棚の注文をキャンセルする", "explanation": "Huỷ đơn thì không nhận được kệ nào cả." },
+        { "content": "何もしないで、4月上旬まで待つ", "explanation": "Không trả lời thì đầu tháng 4 mới nhận kệ trắng, không phải nhận sớm." },
+        { "content": "3月20日までにメールで返信して、茶色の本棚に変える", "isCorrect": true },
+        { "content": "工場に連絡して、生産を急いでもらう", "explanation": "Email không đề cập việc liên hệ nhà máy." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "件名：ご注文の商品について\n\n山田様\n\nいつもご利用いただき、ありがとうございます。\n3月10日にご注文いただいた本棚（白）は、工場での生産が遅れているため、お届けが予定より1週間ほど遅くなります。大変申し訳ございません。\nお急ぎの場合は、すぐにお届けできる茶色の本棚に変更することもできます。変更をご希望の方は、3月20日までにこのメールにご返信ください。ご返信がない場合は、白い本棚を4月上旬にお届けします。\nなお、ご注文のキャンセルをご希望の場合は、お電話でご連絡ください。\n\nみどり家具店",
+      "content": "このメールの内容と合っているものはどれか。",
+      "explanation": "ご返信がない場合は、白い本棚を4月上旬にお届けします: không trả lời thì kệ trắng sẽ được giao vào đầu tháng 4.",
+      "options": [
+        { "content": "返信しなければ、白い本棚は4月上旬に届く", "isCorrect": true },
+        { "content": "茶色の本棚も1週間遅れて届く", "explanation": "Kệ màu nâu giao được ngay (すぐにお届けできる)." },
+        { "content": "キャンセルはこのメールに返信すればできる", "explanation": "Huỷ đơn phải gọi điện (お電話でご連絡ください)." },
+        { "content": "3月20日までに返信しないと、注文が取り消される", "explanation": "Không trả lời thì vẫn giao kệ trắng, đơn không bị huỷ." }
+      ]
+    }
+  ]
+}

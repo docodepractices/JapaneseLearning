@@ -1,0 +1,187 @@
+{
+  "code": "N3-0006",
+  "title": "Đề tổng hợp số 6",
+  "description": "Ôn tập N3: chữ Hán, từ vựng, ngữ pháp và đọc hiểu mẩu ghi chú ở công ty.",
+  "level": "N3",
+  "durationMinutes": 25,
+  "questions": [
+    {
+      "section": "Kanji",
+      "content": "年末の空港はとても __混雑__ していた。",
+      "explanation": "混雑 đọc là「こんざつ」(HỖN TẠP): đông đúc, chen chúc. 混 = こん (混む こむ), 雑 = ざつ (複雑 ふくざつ).",
+      "options": [
+        { "content": "こんさつ", "explanation": "雑 có dấu ゛: ざつ." },
+        { "content": "こんぞう", "explanation": "雑 đọc ぞう trong 雑巾 (ぞうきん), không dùng trong 混雑." },
+        { "content": "こんざつ", "isCorrect": true },
+        { "content": "こうざつ", "explanation": "混 đọc こん." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "帰り道で財布を __拾った__。",
+      "explanation": "拾う đọc là「ひろう」: nhặt được. Ngược nghĩa với 捨てる (すてる, vứt).",
+      "options": [
+        { "content": "かった", "explanation": "かった viết là 買った: đã mua." },
+        { "content": "はらった", "explanation": "はらった viết là 払った: trả tiền." },
+        { "content": "すくった", "explanation": "すくった viết là 救った: cứu." },
+        { "content": "ひろった", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "警察が事故の __原因__ を調べている。",
+      "explanation": "原因 đọc là「げんいん」(NGUYÊN NHÂN). 原 = げん (原料 げんりょう), 因 = いん.",
+      "options": [
+        { "content": "げんいん", "isCorrect": true },
+        { "content": "げいいん", "explanation": "原 đọc げん." },
+        { "content": "げんにん", "explanation": "因 đọc いん, không phải にん." },
+        { "content": "がんいん", "explanation": "原 đọc げん, không phải がん." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "エアコンが __こしょう__ して、部屋がとても暑い。",
+      "explanation": "こしょう viết là 故障 (CỐ CHƯỚNG): hỏng hóc (máy móc). 障 có bộ 阝, giống trong 障害 (しょうがい).",
+      "options": [
+        { "content": "故症", "explanation": "症 (CHỨNG, 症状 しょうじょう) là triệu chứng bệnh." },
+        { "content": "故障", "isCorrect": true },
+        { "content": "古障", "explanation": "古 (CỔ = cũ) đọc こ nhưng không dùng ở đây." },
+        { "content": "故章", "explanation": "章 (CHƯƠNG, 文章 ぶんしょう) là chương, đoạn văn." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "この道は __ほそい__ ので、大きい車は通れない。",
+      "explanation": "ほそい viết là 細い (TẾ): hẹp, mảnh. Ngược nghĩa với 太い (ふとい).",
+      "options": [
+        { "content": "紙い", "explanation": "紙 (かみ) = giấy, không phải tính từ." },
+        { "content": "細い", "isCorrect": true },
+        { "content": "終い", "explanation": "終 dùng trong 終わる (おわる)." },
+        { "content": "線い", "explanation": "線 (せん) = đường kẻ, không phải tính từ." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "急に雨が降ってきて、服が（　　）になった。",
+      "explanation": "びしょびしょ = ướt sũng.",
+      "options": [
+        { "content": "びしょびしょ", "isCorrect": true },
+        { "content": "ぴかぴか", "explanation": "ぴかぴか = sáng bóng." },
+        { "content": "ふわふわ", "explanation": "ふわふわ = mềm mại, bồng bềnh." },
+        { "content": "がらがら", "explanation": "がらがら = vắng tanh (電車ががらがらだ)." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "大事な会議なので、（　　）遅れないでください。",
+      "explanation": "決して～ない = tuyệt đối không. 決して đi với phủ định hoặc cấm đoán.",
+      "options": [
+        { "content": "たぶん", "explanation": "たぶん = có lẽ, không đi với câu cấm đoán." },
+        { "content": "もし", "explanation": "もし = nếu, đi với ～たら/ば." },
+        { "content": "決して", "isCorrect": true },
+        { "content": "ぜひ", "explanation": "ぜひ = nhất định (mong muốn), không đi với phủ định." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "子どもがまだ帰ってこないので、母はとても（　　）している。",
+      "explanation": "心配する = lo lắng. Con chưa về nên mẹ rất lo.",
+      "options": [
+        { "content": "わくわく", "explanation": "わくわく = háo hức (chuyện vui)." },
+        { "content": "のんびり", "explanation": "のんびり = thong thả, ngược với tình huống." },
+        { "content": "すっきり", "explanation": "すっきり = sảng khoái, gọn gàng." },
+        { "content": "心配", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "大学時代の友達が __たまに__ 遊びに来る。",
+      "explanation": "たまに = thỉnh thoảng (không thường xuyên), tương đương ときどき.",
+      "options": [
+        { "content": "毎日", "explanation": "毎日 = mỗi ngày, ngược nghĩa." },
+        { "content": "よく", "explanation": "よく = hay, thường xuyên." },
+        { "content": "週末だけ", "explanation": "たまに không chỉ thời điểm cụ thể." },
+        { "content": "ときどき", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "そのニュースを聞いて __びっくりした__。",
+      "explanation": "びっくりする = giật mình, ngạc nhiên, tức là 驚く (おどろく).",
+      "options": [
+        { "content": "喜んだ", "explanation": "喜ぶ = vui mừng." },
+        { "content": "悲しんだ", "explanation": "悲しむ = buồn." },
+        { "content": "驚いた", "isCorrect": true },
+        { "content": "安心した", "explanation": "安心する = yên tâm." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "説明書を何度も読んだ（　　）、使い方がわからなかった。",
+      "explanation": "～ものの = tuy… nhưng (kết quả không như mong đợi). Đọc hướng dẫn nhiều lần nhưng vẫn không hiểu cách dùng.",
+      "options": [
+        { "content": "からこそ", "explanation": "からこそ = chính vì… (nhấn mạnh lý do), không hợp với kết quả trái ngược." },
+        { "content": "ものの", "isCorrect": true },
+        { "content": "おかげで", "explanation": "おかげで = nhờ (kết quả tốt)." },
+        { "content": "からには", "explanation": "からには = một khi đã… thì (quyết tâm)." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "このかばんは高すぎて、今の私には買え（　　）。",
+      "explanation": "Vます＋そうもない = có vẻ không thể. 買えそうもない = có vẻ không mua nổi.",
+      "options": [
+        { "content": "そうもない", "isCorrect": true },
+        { "content": "わけだ", "explanation": "わけだ đi với thể thường (買えるわけだ), không đi với 買え." },
+        { "content": "ばかりだ", "explanation": "ばかりだ đi với Vる/Vた, không đi với 買え." },
+        { "content": "ところだ", "explanation": "ところだ đi với Vる/Vた/Vている." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "天気予報（　　）、明日は雪が降るそうだ。",
+      "explanation": "Nによると～そうだ = theo N thì nghe nói… (nêu nguồn tin).",
+      "options": [
+        { "content": "によると", "isCorrect": true },
+        { "content": "にとって", "explanation": "にとって = đối với (ai đó)." },
+        { "content": "について", "explanation": "について = về (chủ đề)." },
+        { "content": "に対して", "explanation": "に対して = đối với, hướng tới." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "今朝は寝坊したので、朝ご飯を食べ（　　）家を出た。",
+      "explanation": "Vない bỏ ない＋ずに = mà không… (= ないで). 食べずに家を出た = ra khỏi nhà mà không ăn sáng.",
+      "options": [
+        { "content": "なくて", "explanation": "なくて chỉ nguyên nhân (食べなくてお腹がすいた), không diễn tả \"mà không\"." },
+        { "content": "ずに", "isCorrect": true },
+        { "content": "ないと", "explanation": "ないと = nếu không…, không hợp." },
+        { "content": "ずで", "explanation": "Không có hình thức ずで." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "山本さん\nお疲れさまです。午後の会議の資料ですが、3ページ目のグラフの数字が古いものでした。新しい数字は共有フォルダの「4月売上」に入っています。グラフを直してから、20部印刷して、会議室に置いておいてもらえますか。会議は3時からなので、2時半までにお願いします。\n私は2時まで外出していますので、何かあったら携帯に電話してください。\n中村",
+      "content": "山本さんが最初にしなければならないことは何か。",
+      "explanation": "グラフを直してから、20部印刷して…: trước hết phải sửa biểu đồ (cập nhật số liệu mới), sau đó mới in.",
+      "options": [
+        { "content": "資料を20部印刷する", "explanation": "In là bước sau khi sửa biểu đồ (直してから)." },
+        { "content": "資料を会議室に置く", "explanation": "Đây là bước cuối cùng." },
+        { "content": "中村さんの携帯に電話する", "explanation": "Chỉ gọi khi có vấn đề (何かあったら)." },
+        { "content": "グラフの数字を新しいものにする", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "山本さん\nお疲れさまです。午後の会議の資料ですが、3ページ目のグラフの数字が古いものでした。新しい数字は共有フォルダの「4月売上」に入っています。グラフを直してから、20部印刷して、会議室に置いておいてもらえますか。会議は3時からなので、2時半までにお願いします。\n私は2時まで外出していますので、何かあったら携帯に電話してください。\n中村",
+      "content": "中村さんについて、メモからわかることは何か。",
+      "explanation": "私は2時まで外出しています: anh Nakamura ra ngoài đến 2 giờ, tức là không có mặt ở công ty tới lúc đó.",
+      "options": [
+        { "content": "3時から外出する", "explanation": "3 giờ là giờ họp; Nakamura ra ngoài đến 2 giờ." },
+        { "content": "2時半までに資料を印刷する", "explanation": "Người in là Yamamoto, không phải Nakamura." },
+        { "content": "2時まで会社にいない", "isCorrect": true },
+        { "content": "新しい数字をまだ知らない", "explanation": "Nakamura biết số liệu mới nằm trong thư mục 「4月売上」." }
+      ]
+    }
+  ]
+}

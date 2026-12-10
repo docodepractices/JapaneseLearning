@@ -1,0 +1,187 @@
+{
+  "code": "N3-0004",
+  "title": "Đề tổng hợp số 4",
+  "description": "Ôn tập N3: chữ Hán, từ vựng, ngữ pháp và đọc hiểu thông báo đổ rác.",
+  "level": "N3",
+  "durationMinutes": 25,
+  "questions": [
+    {
+      "section": "Kanji",
+      "content": "出発の前に、もう一度時間を __確認__ してください。",
+      "explanation": "確認 đọc là「かくにん」(XÁC NHẬN). 確 = かく (正確 せいかく), 認 = にん (認める みとめる).",
+      "options": [
+        { "content": "かくじん", "explanation": "認 đọc にん, không có âm じ." },
+        { "content": "かくに", "explanation": "Thiếu âm ん: 認 = にん." },
+        { "content": "こくにん", "explanation": "確 đọc かく." },
+        { "content": "かくにん", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "雨の中を歩いたので、靴が __汚れた__。",
+      "explanation": "汚れる đọc là「よごれる」: bị bẩn. Tha động từ: 汚す (よごす) = làm bẩn.",
+      "options": [
+        { "content": "こわれた", "explanation": "こわれた viết là 壊れた: bị hỏng." },
+        { "content": "よごれた", "isCorrect": true },
+        { "content": "ぬれた", "explanation": "ぬれた viết là 濡れた: bị ướt." },
+        { "content": "やぶれた", "explanation": "やぶれた viết là 破れた: bị rách." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "空港で円をドルに __両替__ した。",
+      "explanation": "両替 đọc là「りょうがえ」(LƯỠNG THẾ): đổi tiền. 替える (かえる) = thay, đổi; trong từ ghép âm か thành が.",
+      "options": [
+        { "content": "りょうかえ", "explanation": "Trong từ ghép, かえ biến âm thành がえ." },
+        { "content": "りょがえ", "explanation": "両 là trường âm りょう." },
+        { "content": "りょうがえ", "isCorrect": true },
+        { "content": "りょうたい", "explanation": "替 đọc たい trong 交替 (こうたい), không dùng trong 両替." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "台風の __えいきょう__ で、電車が止まった。",
+      "explanation": "えいきょう viết là 影響 (ẢNH HƯỞNG). 影 = bóng (影 かげ), 響 = vang (響く ひびく).",
+      "options": [
+        { "content": "影響", "isCorrect": true },
+        { "content": "映響", "explanation": "映 (ÁNH, 映画 えいが) đọc えい nhưng nghĩa là chiếu." },
+        { "content": "影郷", "explanation": "郷 (HƯƠNG, 故郷 こきょう) nghĩa là quê." },
+        { "content": "栄響", "explanation": "栄 (VINH, 栄養 えいよう) nghĩa là vinh, dinh dưỡng." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "週末、友達を家に __まねいて__ パーティーをした。",
+      "explanation": "まねく viết là 招く (CHIÊU): mời. 招待 (しょうたい) = mời (chính thức).",
+      "options": [
+        { "content": "招いて", "isCorrect": true },
+        { "content": "紹いて", "explanation": "紹 (THIỆU, 紹介 しょうかい) không có âm まねく." },
+        { "content": "召いて", "explanation": "召 dùng trong 召し上がる (めしあがる)." },
+        { "content": "招ねいて", "explanation": "Thừa okurigana: 招く chỉ viết 招 + く." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "この道は車が多いので、（　　）渡ってください。",
+      "explanation": "気をつけて = cẩn thận, chú ý. Đường nhiều xe nên hãy qua đường cẩn thận.",
+      "options": [
+        { "content": "うっかり", "explanation": "うっかり = lơ đễnh, vô ý." },
+        { "content": "がっかり", "explanation": "がっかり = thất vọng." },
+        { "content": "気をつけて", "isCorrect": true },
+        { "content": "にっこり", "explanation": "にっこり = mỉm cười." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "新しい仕事に（　　）まで、少し時間がかかった。",
+      "explanation": "Nに慣れる = quen với N. Phải mất một thời gian mới quen với công việc mới.",
+      "options": [
+        { "content": "覚える", "explanation": "覚える đi với を (仕事を覚える), không đi với に." },
+        { "content": "慣れる", "isCorrect": true },
+        { "content": "届く", "explanation": "届く = tới nơi (đồ vật)." },
+        { "content": "足りる", "explanation": "足りる = đủ." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "彼女はいつも（　　）顔で、あいさつしてくれる。",
+      "explanation": "にこにこした顔 = khuôn mặt tươi cười. Phù hợp với việc chào hỏi.",
+      "options": [
+        { "content": "ぼんやりした", "explanation": "ぼんやり = lơ mơ, mơ hồ." },
+        { "content": "いらいらした", "explanation": "いらいら = bực bội." },
+        { "content": "ばらばらの", "explanation": "ばらばら = rời rạc, tán loạn." },
+        { "content": "にこにこした", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "一日中歩いて、__くたくたになった__。",
+      "explanation": "くたくた = mệt rã rời, kiệt sức, tức là とても疲れた.",
+      "options": [
+        { "content": "とてもおなかがすいた", "explanation": "おなかがすく = đói bụng (ぺこぺこ)." },
+        { "content": "とても疲れた", "isCorrect": true },
+        { "content": "足がとても痛くなった", "explanation": "くたくた chỉ sự mệt mỏi toàn thân, không riêng đau chân." },
+        { "content": "とても楽しかった", "explanation": "Không liên quan." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "あの兄弟は __そっくり__ だ。",
+      "explanation": "そっくり = giống hệt nhau, tức là とても似ている.",
+      "options": [
+        { "content": "とても仲がいい", "explanation": "仲がいい = thân thiết." },
+        { "content": "とても背が高い", "explanation": "Không liên quan." },
+        { "content": "よくけんかする", "explanation": "Không liên quan." },
+        { "content": "とても似ている", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "今にも雨が降り（　　）なので、洗濯物を中に入れた。",
+      "explanation": "Vます＋そうだ = có vẻ sắp… (nhìn thấy dấu hiệu). 今にも～そうだ = sắp… đến nơi.",
+      "options": [
+        { "content": "そう", "isCorrect": true },
+        { "content": "よう", "explanation": "ようだ đi với thể thường (降るようだ), không đi với thể ます." },
+        { "content": "らしい", "explanation": "らしい đi với thể thường (降るらしい)." },
+        { "content": "みたい", "explanation": "みたい đi với thể thường (降るみたい)." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "彼は日本に10年も住んでいる（　　）、漢字があまり読めない。",
+      "explanation": "～わりには = so với… thì (không như mong đợi). Sống ở Nhật tới 10 năm mà lại không đọc được nhiều chữ Hán.",
+      "options": [
+        { "content": "から", "explanation": "から = vì; sống lâu không phải lý do đọc kém." },
+        { "content": "ので", "explanation": "ので = vì; quan hệ nhân quả không hợp." },
+        { "content": "わりには", "isCorrect": true },
+        { "content": "ために", "explanation": "ために = vì/để, không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "遊びに行きたかったのに、母に部屋を掃除（　　）。",
+      "explanation": "Thể sai khiến bị động させられる = bị bắt phải làm. Muốn đi chơi vậy mà bị mẹ bắt dọn phòng.",
+      "options": [
+        { "content": "させた", "explanation": "Sai khiến chủ động: bắt mẹ dọn, không hợp với 母に và のに." },
+        { "content": "した", "explanation": "母に～した không đúng ngữ pháp." },
+        { "content": "させられた", "isCorrect": true },
+        { "content": "させて", "explanation": "Câu bỏ lửng, không kết thúc được." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "このケーキは、子ども（　　）大人にも人気がある。",
+      "explanation": "Nだけでなく～も = không chỉ N mà cả… cũng. Bánh này được cả trẻ con lẫn người lớn yêu thích.",
+      "options": [
+        { "content": "だけでなく", "isCorrect": true },
+        { "content": "ばかりで", "explanation": "ばかりで = toàn là…, không hợp với 大人にも." },
+        { "content": "しか", "explanation": "しか đi với phủ định." },
+        { "content": "までも", "explanation": "までも không dùng như vậy." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "【アパートの皆様へ】\n来月から、ゴミの出し方が次のように変わります。\n・燃えるゴミ：月曜日・木曜日（これまでは火曜日・金曜日）\n・プラスチック：水曜日（変更なし）\n・びん・かん：第2・第4土曜日（これまでは毎週土曜日）\nゴミは、収集日の朝8時までに出してください。前の日の夜に出すと、カラスが袋を破ってしまうので、夜には出さないでください。\n管理人",
+      "content": "来月から変わらないものはどれか。",
+      "explanation": "Chỉ dòng プラスチック ghi 変更なし (không thay đổi): vẫn là thứ Tư.",
+      "options": [
+        { "content": "燃えるゴミを出す曜日", "explanation": "Đổi từ thứ Ba, thứ Sáu sang thứ Hai, thứ Năm." },
+        { "content": "びん・かんを出す回数", "explanation": "Từ mỗi thứ Bảy thành thứ Bảy tuần 2 và tuần 4, tức số lần giảm." },
+        { "content": "前の日の夜にゴミを出せること", "explanation": "Thông báo yêu cầu không bỏ rác vào buổi tối hôm trước." },
+        { "content": "プラスチックを出す曜日", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "【アパートの皆様へ】\n来月から、ゴミの出し方が次のように変わります。\n・燃えるゴミ：月曜日・木曜日（これまでは火曜日・金曜日）\n・プラスチック：水曜日（変更なし）\n・びん・かん：第2・第4土曜日（これまでは毎週土曜日）\nゴミは、収集日の朝8時までに出してください。前の日の夜に出すと、カラスが袋を破ってしまうので、夜には出さないでください。\n管理人",
+      "content": "来月の第2土曜日の朝7時に出せるゴミはどれか。",
+      "explanation": "Thứ Bảy tuần thứ 2 là ngày thu chai lọ, lon (びん・かん). 7 giờ sáng là trước hạn 8 giờ nên bỏ được.",
+      "options": [
+        { "content": "燃えるゴミ", "explanation": "Rác cháy được thu thứ Hai và thứ Năm." },
+        { "content": "びん・かん", "isCorrect": true },
+        { "content": "プラスチック", "explanation": "Nhựa thu thứ Tư." },
+        { "content": "何も出せない", "explanation": "Thứ Bảy tuần 2 vẫn thu びん・かん." }
+      ]
+    }
+  ]
+}

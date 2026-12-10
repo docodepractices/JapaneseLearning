@@ -1,0 +1,187 @@
+{
+  "code": "N3-0003",
+  "title": "Đề tổng hợp số 3",
+  "description": "Ôn tập N3: chữ Hán, từ vựng, ngữ pháp và đọc hiểu đoạn văn ngắn.",
+  "level": "N3",
+  "durationMinutes": 25,
+  "questions": [
+    {
+      "section": "Kanji",
+      "content": "__普段__ は電車で会社に通っています。",
+      "explanation": "普段 đọc là「ふだん」(PHỔ ĐOẠN): thường ngày, bình thường. 段 đọc だん (階段 かいだん).",
+      "options": [
+        { "content": "ふたん", "explanation": "段 có dấu ゛: だん." },
+        { "content": "ふうだん", "explanation": "普 là âm ngắn ふ (普通 ふつう)." },
+        { "content": "ふだん", "isCorrect": true },
+        { "content": "ぶだん", "explanation": "普 không có dấu ゛." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "パーティーに誘われたが、用事があったので __断った__。",
+      "explanation": "断る đọc là「ことわる」: từ chối. 断 còn đọc だん (判断 はんだん).",
+      "options": [
+        { "content": "ことわった", "isCorrect": true },
+        { "content": "うしなった", "explanation": "うしなった viết là 失った: đánh mất." },
+        { "content": "おこなった", "explanation": "おこなった viết là 行った: tiến hành." },
+        { "content": "あやまった", "explanation": "あやまった viết là 謝った: xin lỗi." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "日本は __季節__ によって景色が大きく変わる。",
+      "explanation": "季節 đọc là「きせつ」(QUÝ TIẾT): mùa. 節 đọc せつ (節約 せつやく).",
+      "options": [
+        { "content": "きせち", "explanation": "節 đọc せつ, không phải せち." },
+        { "content": "きいせつ", "explanation": "季 là âm ngắn き." },
+        { "content": "ぎせつ", "explanation": "季 không có dấu ゛." },
+        { "content": "きせつ", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "旅行に行くために、毎月少しずつ __ちょきん__ している。",
+      "explanation": "ちょきん viết là 貯金 (TRỮ KIM): tiết kiệm tiền. 貯 = tích trữ (貯める ためる), 金 = tiền.",
+      "options": [
+        { "content": "財金", "explanation": "財 (TÀI, 財布 さいふ) đọc ざい/さい, không đọc ちょ." },
+        { "content": "貯金", "isCorrect": true },
+        { "content": "貯今", "explanation": "今 (KIM = bây giờ) khác 金 (KIM = tiền, vàng)." },
+        { "content": "貯銀", "explanation": "銀 (NGÂN, 銀行 ぎんこう) đọc ぎん." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "駅の前に人がたくさん __あつまって__ いる。",
+      "explanation": "あつまる viết là 集まる (okurigana まる). Tha động từ: 集める (あつめる) = thu thập.",
+      "options": [
+        { "content": "集って", "explanation": "Thiếu okurigana: phải là 集まって." },
+        { "content": "集まって", "isCorrect": true },
+        { "content": "集めって", "explanation": "集める là tha động từ, và cách chia めって không tồn tại." },
+        { "content": "着まって", "explanation": "着 (TRƯỚC) đọc つく/きる, không đọc あつ." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "部屋が暗いので、電気を（　　）ください。",
+      "explanation": "電気をつける = bật đèn. Phòng tối nên nhờ bật đèn lên.",
+      "options": [
+        { "content": "消して", "explanation": "電気を消す = tắt đèn, ngược nghĩa." },
+        { "content": "閉めて", "explanation": "閉める = đóng (cửa), không dùng cho đèn." },
+        { "content": "開けて", "explanation": "開ける = mở (cửa), không dùng cho đèn." },
+        { "content": "つけて", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "このかばんは軽くて（　　）ので、旅行にぴったりだ。",
+      "explanation": "丈夫 (じょうぶ) = bền, chắc. Túi nhẹ mà bền nên hợp để đi du lịch.",
+      "options": [
+        { "content": "丈夫な", "isCorrect": true },
+        { "content": "派手な", "explanation": "派手 = sặc sỡ, lòe loẹt; không phải lý do hợp đi du lịch." },
+        { "content": "退屈な", "explanation": "退屈 = buồn chán." },
+        { "content": "不安な", "explanation": "不安 = bất an, lo lắng." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "友達との約束の時間に10分（　　）しまった。",
+      "explanation": "時間に遅れる = trễ giờ. 10分遅れてしまった = lỡ trễ 10 phút.",
+      "options": [
+        { "content": "遅く", "explanation": "遅く là trạng từ, không đi với てしまった." },
+        { "content": "間に合って", "explanation": "間に合う = kịp, không đi với số phút trễ và しまった." },
+        { "content": "遅れて", "isCorrect": true },
+        { "content": "急いで", "explanation": "急ぐ = vội; 10分急いでしまった vô nghĩa." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "彼はその知らせを聞いて __がっかりした__。",
+      "explanation": "がっかりする = thất vọng, cảm thấy tiếc vì không như mong đợi, tức là 残念に思う.",
+      "options": [
+        { "content": "とても喜んだ", "explanation": "Vui mừng, ngược nghĩa." },
+        { "content": "とても驚いた", "explanation": "驚く = ngạc nhiên (びっくりする)." },
+        { "content": "とても怒った", "explanation": "怒る = tức giận." },
+        { "content": "残念に思った", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "来週の __予定__ を教えてください。",
+      "explanation": "予定 = dự định, lịch trình, tương đương スケジュール (schedule).",
+      "options": [
+        { "content": "スケジュール", "isCorrect": true },
+        { "content": "ニュース", "explanation": "ニュース = tin tức." },
+        { "content": "メニュー", "explanation": "メニュー = thực đơn." },
+        { "content": "アイディア", "explanation": "アイディア = ý tưởng." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "窓を（　　）まま、出かけてしまった。",
+      "explanation": "Vた＋まま = để nguyên trạng thái (mà làm việc khác). Để cửa sổ mở nguyên mà đi ra ngoài.",
+      "options": [
+        { "content": "開ける", "explanation": "まま đi với thể た (hoặc ない), không đi với thể từ điển ở đây." },
+        { "content": "開けて", "explanation": "Thể て không đi với まま." },
+        { "content": "開けた", "isCorrect": true },
+        { "content": "開けない", "explanation": "開けないまま = không mở mà để vậy, ngược nghĩa và không hợp ngữ cảnh lỡ quên." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "今日は本当に寒い。まるで冬の（　　）。",
+      "explanation": "まるで～ようだ = cứ như thể là… (so sánh ví von). まるで luôn đi với ようだ/みたいだ.",
+      "options": [
+        { "content": "そうだ", "explanation": "Nのそうだ không đúng ngữ pháp (truyền đạt thì là 冬だそうだ)." },
+        { "content": "ようだ", "isCorrect": true },
+        { "content": "らしい", "explanation": "Nらしい không có の (冬らしい = đúng chất mùa đông), và không đi với まるで." },
+        { "content": "はずだ", "explanation": "はずだ = chắc là (suy luận), không đi với まるで." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "先生のおっしゃる（　　）に、もう一度やってみます。",
+      "explanation": "Vる＋とおりに = làm đúng như. Làm lại theo đúng như lời thầy nói.",
+      "options": [
+        { "content": "とおり", "isCorrect": true },
+        { "content": "ため", "explanation": "ために = để, vì; \"vì thầy nói\" không hợp với もう一度やってみます." },
+        { "content": "ほど", "explanation": "ほどに = đến mức, không hợp." },
+        { "content": "あいだ", "explanation": "あいだに = trong khoảng thời gian, không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "あの店は値段が安い（　　）、サービスもいいので人気がある。",
+      "explanation": "～うえに = không những… mà còn (thêm điểm cùng chiều). Trợ từ も trong サービスも là dấu hiệu.",
+      "options": [
+        { "content": "のに", "explanation": "のに = vậy mà (trái ngược); rẻ và phục vụ tốt không trái ngược." },
+        { "content": "ために", "explanation": "ために = vì/để; giá rẻ không phải lý do dịch vụ tốt." },
+        { "content": "うえに", "isCorrect": true },
+        { "content": "くせに", "explanation": "くせに = vậy mà (chê trách), không hợp." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "私は去年から自転車で会社に通っている。始めた理由は、満員電車がいやだったからだ。毎朝、人に押されながら40分も立っているのは本当に疲れる。\n自転車にしてから、思っていなかったいいことがあった。一つは、体の調子がよくなったことだ。もう一つは、季節の変化に気づくようになったことだ。電車の中ではスマホばかり見ていたが、今は道の花や空の色を見ながら走っている。\nただ、雨の日だけは困る。そういう日は、やはり電車に乗るしかない。",
+      "content": "筆者が自転車で会社に通うようになった理由は何か。",
+      "explanation": "始めた理由は、満員電車がいやだったからだ: lý do bắt đầu là ghét tàu điện chật cứng.",
+      "options": [
+        { "content": "体の調子をよくしたかったから", "explanation": "Sức khỏe tốt lên là điều tốt ngoài dự kiến (思っていなかった) sau khi bắt đầu, không phải lý do." },
+        { "content": "満員電車に乗るのがいやだったから", "isCorrect": true },
+        { "content": "季節の変化を感じたかったから", "explanation": "Cũng là điều tốt nhận ra sau này, không phải lý do ban đầu." },
+        { "content": "電車でスマホを見るのに疲れたから", "explanation": "Bài không nói mệt vì nhìn điện thoại." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "私は去年から自転車で会社に通っている。始めた理由は、満員電車がいやだったからだ。毎朝、人に押されながら40分も立っているのは本当に疲れる。\n自転車にしてから、思っていなかったいいことがあった。一つは、体の調子がよくなったことだ。もう一つは、季節の変化に気づくようになったことだ。電車の中ではスマホばかり見ていたが、今は道の花や空の色を見ながら走っている。\nただ、雨の日だけは困る。そういう日は、やはり電車に乗るしかない。",
+      "content": "自転車通勤について、筆者はどう書いているか。",
+      "explanation": "思っていなかったいいことがあった: có những điều tốt mà trước khi bắt đầu tác giả không nghĩ tới (sức khỏe, cảm nhận mùa).",
+      "options": [
+        { "content": "雨の日も自転車で会社に行っている", "explanation": "Ngày mưa thì phải đi tàu (電車に乗るしかない)." },
+        { "content": "体の調子はあまり変わらなかった", "explanation": "Bài nói 体の調子がよくなった." },
+        { "content": "電車より時間がかかるので困っている", "explanation": "Bài không so sánh thời gian; chỉ khó khăn khi trời mưa." },
+        { "content": "始める前には考えていなかったよい点があった", "isCorrect": true }
+      ]
+    }
+  ]
+}
