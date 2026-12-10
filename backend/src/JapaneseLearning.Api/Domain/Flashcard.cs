@@ -1,6 +1,9 @@
 namespace JapaneseLearning.Api.Domain;
 
-/// <summary>Một từ người học đã chọn ghi nhớ, kèm trạng thái lặp lại ngắt quãng (SM-2).</summary>
+/// <summary>
+/// Một từ người học đang cần nhớ. Ôn chỉ có hai lựa chọn: "Chưa nhớ" → giữ thẻ (tăng <see cref="ForgotCount"/>),
+/// "Đã nhớ" → xoá thẻ. Từ vựng (<see cref="Vocabulary"/>) vẫn giữ lại để đồng bộ <c>content/</c> không tạo lại thẻ.
+/// </summary>
 public class Flashcard
 {
     public int Id { get; set; }
@@ -11,30 +14,8 @@ public class Flashcard
     public int? SourceQuestionId { get; set; }
     public Question? SourceQuestion { get; set; }
 
-    public int Repetitions { get; set; }
-    public double EaseFactor { get; set; } = Srs.DefaultEaseFactor;
-    public int IntervalDays { get; set; }
-    public int Lapses { get; set; }
-    public DateTime DueAt { get; set; }
+    /// <summary>Số lần ôn mà chọn "Chưa nhớ".</summary>
+    public int ForgotCount { get; set; }
     public DateTime? LastReviewedAt { get; set; }
     public DateTime CreatedAt { get; set; }
-
-    public List<ReviewLog> ReviewLogs { get; set; } = [];
-}
-
-public class ReviewLog
-{
-    public long Id { get; set; }
-    public int FlashcardId { get; set; }
-    public Flashcard Flashcard { get; set; } = null!;
-    public ReviewRating Rating { get; set; }
-    public int IntervalDays { get; set; }
-    public double EaseFactor { get; set; }
-    public DateTime ReviewedAt { get; set; }
-}
-
-public static class Srs
-{
-    public const double DefaultEaseFactor = 2.5;
-    public const double MinEaseFactor = 1.3;
 }

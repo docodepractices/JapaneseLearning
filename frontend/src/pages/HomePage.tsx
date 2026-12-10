@@ -17,18 +17,17 @@ export function HomePage() {
         <Card className="md:col-span-2">
           <div className="flex items-start justify-between gap-4">
             <div>
-              <p className="text-sm font-medium text-stone-500">Flashcard đến hạn ôn</p>
-              <p className="mt-1 text-5xl font-bold tracking-tight">{stats.data?.dueNow ?? '–'}</p>
+              <p className="text-sm font-medium text-stone-500">Flashcard cần nhớ</p>
+              <p className="mt-1 text-5xl font-bold tracking-tight">{stats.data?.total ?? '–'}</p>
             </div>
-            <LinkButton to="/flashcards/review" variant={stats.data?.dueNow ? 'primary' : 'secondary'}>
+            <LinkButton to="/flashcards/review" variant={stats.data?.total ? 'primary' : 'secondary'}>
               Ôn tập ngay →
             </LinkButton>
           </div>
-          <dl className="mt-6 grid grid-cols-4 gap-2 border-t border-stone-100 pt-4 text-center">
+          <dl className="mt-6 grid grid-cols-3 gap-2 border-t border-stone-100 pt-4 text-center">
             {[
-              ['Tổng số thẻ', stats.data?.total],
               ['Thẻ mới', stats.data?.new],
-              ['Đã nhớ lâu', stats.data?.mature],
+              ['Đang ôn, chưa nhớ', stats.data?.forgotten],
               ['Ôn hôm nay', stats.data?.reviewedToday],
             ].map(([label, value]) => (
               <div key={label as string}>

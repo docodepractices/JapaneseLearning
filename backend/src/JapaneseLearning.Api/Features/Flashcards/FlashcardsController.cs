@@ -10,8 +10,6 @@ namespace JapaneseLearning.Api.Features.Flashcards;
 [Route("api/flashcards")]
 public class FlashcardsController(AppDbContext db, TimeProvider clock) : ControllerBase
 {
-    public const int MatureIntervalDays = 21;
-
     private DateTime Now => clock.GetUtcNow().UtcDateTime;
 
     /// <summary>Danh sách toàn bộ flashcard (có tìm kiếm, phân trang).</summary>
@@ -37,18 +35,16 @@ public class FlashcardsController(AppDbContext db, TimeProvider clock) : Control
         return new PagedResult<FlashcardDto>(items, total, page, pageSize);
     }
 
-    /// <summary>Các thẻ đến hạn ôn (thẻ quá hạn lâu nhất trước).</summary>
-    [HttpGet("due")]
-    public async Task<IReadOnlyList<FlashcardDto>> Due(int limit = 20, CancellationToken ct = default)
-    {
-        var now = Now;
-        var items = await db.Flashcards.AsNoTracking()
-            .Where(c => c.DueAt <= now)
-            .OrderBy(c => c.DueAt).ThenBy(c => c.Id)
+    /// <summary>
+    /// Thẻ để ôn: mọi thẻ còn lại đều ôn được (không có lịch). Thẻ chưa ôn lần nào trước,
+    /// sau đó thẻ ôn lâu nhất (thẻ vừa chọn "Chưa nhớ" xuống cuối).
+    /// </summary>
+    [HttpGet("review")]
+    public async Task<IReadOnlyList<FlashcardDto>> ReviewQueue(int limit = 20, CancellationToken ct = default) =>
+        await db.Flashcards.AsNoTracking()
+            .OrderBy(c => c.LastReviewedAt != null).ThenBy(c => c.LastReviewedAt).ThenBy(c => c.Id)
             .Take(Math.Clamp(limit, 1, 200))
             .Select(FlashcardDto.Projection).ToListAsync(ct);
-        return items.Select(c => c.WithPreviews(now)).ToList();
-    }
 
     /// <param name="tzOffsetMinutes">Độ lệch múi giờ của client so với UTC theo phút (Việt Nam = 420), để xác định "hôm nay".</param>
     [HttpGet("stats")]
@@ -60,11 +56,9 @@ public class FlashcardsController(AppDbContext db, TimeProvider clock) : Control
         var cards = db.Flashcards.AsNoTracking();
         return new FlashcardStatsDto(
             Total: await cards.CountAsync(ct),
-            DueNow: await cards.CountAsync(c => c.DueAt <= now, ct),
             New: await cards.CountAsync(c => c.LastReviewedAt == null, ct),
-            Learning: await cards.CountAsync(c => c.LastReviewedAt != null && c.IntervalDays < MatureIntervalDays, ct),
-            Mature: await cards.CountAsync(c => c.IntervalDays >= MatureIntervalDays, ct),
-            ReviewedToday: await db.ReviewLogs.CountAsync(l => l.ReviewedAt >= startOfDay, ct));
+            Forgotten: await cards.CountAsync(c => c.ForgotCount > 0, ct),
+            ReviewedToday: await cards.CountAsync(c => c.LastReviewedAt >= startOfDay, ct));
     }
 
     [HttpGet("{id:int}")]
@@ -72,7 +66,7 @@ public class FlashcardsController(AppDbContext db, TimeProvider clock) : Control
     {
         var dto = await db.Flashcards.AsNoTracking().Where(c => c.Id == id)
             .Select(FlashcardDto.Projection).FirstOrDefaultAsync(ct);
-        return dto is null ? NotFound() : dto.WithPreviews(Now);
+        return dto is null ? NotFound() : dto;
     }
 
     /// <summary>Thêm từ vào bộ flashcard. Nếu đã có thì trả về thẻ hiện tại (idempotent).</summary>
@@ -95,7 +89,6 @@ public class FlashcardsController(AppDbContext db, TimeProvider clock) : Control
         {
             VocabularyId = req.VocabularyId,
             SourceQuestionId = sourceQuestionId,
-            DueAt = now, // thẻ mới học được ngay
             CreatedAt = now,
         };
         db.Flashcards.Add(card);
@@ -103,7 +96,7 @@ public class FlashcardsController(AppDbContext db, TimeProvider clock) : Control
         return CreatedAtAction(nameof(Get), new { id = card.Id }, await LoadAsync(card.Id, ct));
     }
 
-    /// <summary>Gỡ một từ khỏi bộ flashcard (theo id thẻ).</summary>
+    /// <summary>Gỡ một từ khỏi bộ flashcard (theo id thẻ). Khi ôn, chọn "Đã nhớ" cũng gọi API này.</summary>
     [HttpDelete("{id:int}")]
     public async Task<IActionResult> Delete(int id, CancellationToken ct)
     {
@@ -119,30 +112,19 @@ public class FlashcardsController(AppDbContext db, TimeProvider clock) : Control
         return deleted == 0 ? NotFound() : NoContent();
     }
 
-    /// <summary>Ghi nhận kết quả ôn một thẻ và tính lịch ôn tiếp theo bằng SM-2.</summary>
-    [HttpPost("{id:int}/review")]
-    public async Task<ActionResult<FlashcardDto>> Review(int id, ReviewRequest req, CancellationToken ct)
+    /// <summary>Ôn mà chưa nhớ: giữ thẻ, đếm thêm một lần, đưa xuống cuối hàng ôn.</summary>
+    [HttpPost("{id:int}/forgot")]
+    public async Task<ActionResult<FlashcardDto>> Forgot(int id, CancellationToken ct)
     {
         var card = await db.Flashcards.FindAsync([id], ct);
         if (card is null) return NotFound();
-
-        var now = Now;
-        var rating = req.Rating!.Value;
-        var result = Sm2Scheduler.Review(Sm2Scheduler.StateOf(card), rating, now);
-        Sm2Scheduler.Apply(card, result, now);
-        db.ReviewLogs.Add(new ReviewLog
-        {
-            FlashcardId = card.Id,
-            Rating = rating,
-            IntervalDays = card.IntervalDays,
-            EaseFactor = card.EaseFactor,
-            ReviewedAt = now,
-        });
+        card.ForgotCount++;
+        card.LastReviewedAt = Now;
         await db.SaveChangesAsync(ct);
         return await LoadAsync(id, ct);
     }
 
     private async Task<FlashcardDto> LoadAsync(int id, CancellationToken ct) =>
         (await db.Flashcards.AsNoTracking().Where(c => c.Id == id)
-            .Select(FlashcardDto.Projection).FirstAsync(ct)).WithPreviews(Now);
+            .Select(FlashcardDto.Projection).FirstAsync(ct));
 }

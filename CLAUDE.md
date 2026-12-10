@@ -9,8 +9,13 @@ App học tiếng Nhật cá nhân (luyện đề JLPT + flashcard). Người d�
 - Chọn đề theo tab N5–N1 (`components/ExamPicker.tsx`, `lib/exams.ts`); tab mặc định **N2**, nhớ lựa chọn trong localStorage. Trang Tổng quan gợi ý tối đa 8 đề theo thứ tự: đang làm dở → chưa làm → đã làm.
 - Đề JLPT do **Claude soạn** hoặc **chuyển từ nguồn người dùng tìm được** thành JSON, lưu trong `content/exams/` (xem quy trình).
   Đề mới chỉ gồm câu hỏi + giải thích, **không** gắn `vocabularies` (trường này vẫn được hỗ trợ, đề N5 mẫu còn dùng).
-- Từ vựng flashcard đến từ **từ mới người dùng tự ghi** khi làm đề (xem quy trình bên dưới), không gợi ý sẵn.
-- Flashcard ôn theo **SM-2**, 4 mức Again/Hard/Good/Easy.
+- Từ vựng flashcard đến từ **từ người dùng tự copy** trong đề rồi gửi qua chat (xem quy trình bên dưới), không gợi ý sẵn.
+  Đã **bỏ** tab "Từ mới" và ô ghi từ/nút "Copy … gửi Claude" khi làm đề (`/words` chuyển hướng về `/flashcards`); ô "Thêm từ bằng JSON" nằm cuối trang Flashcard.
+  Backend `WordNote`/`api/word-notes` vẫn giữ nhưng giao diện không dùng nữa.
+- **Mọi chữ trên trang đều phải bôi đen/copy được, kể cả khi bị khoá** (người dùng copy từ trong đề gửi Claude).
+  Nội dung bấm được (đáp án, ô chữ ghép câu, thẻ flashcard) dùng `Pressable` trong `ui.tsx` thay vì `<button>`; không dùng `select-none`.
+- Flashcard **không** chia mức/lịch ôn (đã bỏ SM-2): chỉ có **Chưa nhớ** (giữ thẻ, `ForgotCount` + 1, xuống cuối hàng) và **Đã nhớ** (xoá thẻ khỏi DB).
+  Mọi thẻ còn lại luôn ôn được; mỗi phiên hiện mỗi thẻ một lần. Xoá thẻ nhưng **giữ `Vocabulary`**, để đồng bộ `content/` không tạo lại thẻ (đồng bộ chỉ tạo thẻ cho từ mới); nhập lại từ qua `POST /api/vocabularies/import` thì thẻ được tạo lại.
 - Tìm kiếm tiếng Việt **không dấu**.
 - Sau khi nộp đề **bắt buộc sửa câu sai** tới khi đúng hết; điểm vẫn tính theo lần làm đầu.
   Lịch sử làm bài (Tổng quan + trang đề, component `AttemptHistoryItem`) hiện % = (đúng lần đầu + đã sửa) / tổng; bấm vào → sửa câu sai; đủ thì hiện "100% ✓". Không có thẻ nhắc "còn câu sai chưa sửa" riêng.
@@ -58,22 +63,16 @@ Người dùng có thể nhờ soạn đề, hoặc gửi đề tìm được �
 3. `cd backend && dotnet test`, rồi `POST /api/admin/content/sync` và kiểm tra `sentences` + `errors` rỗng.
 
 ### Thêm từ mới vào flashcard
-Người dùng ghi từ trong lúc làm đề (bôi đen hoặc gõ vào ô "Từ mới" dưới câu hỏi), rồi bấm "Copy … gửi Claude"
-ở trang `/words` hoặc trang kết quả. Đoạn dán vào chat có dạng:
-```
-Thêm các từ mới sau vào flashcard (POST /api/vocabularies/import, kèm noteId):
-1. 慎重 (noteId 12) — N2-0003 câu 4: 彼は何事にも慎重だ。
-```
+Người dùng copy thẳng từ/câu trong đề (có thể kèm mã đề, số câu) rồi dán vào chat, không theo định dạng cố định.
 1. Soạn đủ thông tin cho mỗi từ, **theo nghĩa trong câu ngữ cảnh**:
    - Bắt buộc: `term` (dạng từ điển; nếu người dùng ghi kana của một từ có Kanji thì dùng dạng Kanji), `reading` (kana), `meaning` (tiếng Việt).
    - Nên có: `romaji`, `hanViet` (VIẾT HOA, chỉ khi có Kanji), `wordType`, `level`, `example`/`exampleReading`/`exampleMeaning`.
    - Katakana ngoại lai: thêm `origin` (vd `"coffee"`; không phải tiếng Anh thì ghi `"Arbeit (tiếng Đức)"`).
-2. Lưu file `content/vocabularies/YYYY-MM-DD-mo-ta.json` (vd `2026-12-20-n2-0003.json`), dạng `{ "items": [ … ] }`, **không** ghi `noteId` vào file.
-3. Gọi `POST /api/vocabularies/import` với cùng danh sách, **mỗi item kèm `noteId`**, để từ vào flashcard và ghi chú được đánh dấu đã xử lý.
-   (Gọi sync thay cho bước này thì từ vẫn vào DB, nhưng ghi chú không được đánh dấu.)
+2. Lưu file `content/vocabularies/YYYY-MM-DD-mo-ta.json` (vd `2026-12-20-n2-0003.json`), dạng `{ "items": [ … ] }`.
+3. Gọi `POST /api/vocabularies/import` với cùng nội dung (hoặc `POST /api/admin/content/sync`) để từ vào flashcard.
 4. Báo lại bảng các từ đã thêm (từ, kana, nghĩa).
 
-Không gọi được API thì đưa JSON cho người dùng dán vào ô "Nhập từ vựng bằng JSON" ở trang `/words` (file trong `content/` vẫn phải lưu).
+Không gọi được API thì đưa JSON cho người dùng dán vào ô "Thêm từ bằng JSON" cuối trang `/flashcards` (file trong `content/` vẫn phải lưu).
 
 ## Chạy
 ```bash
@@ -90,15 +89,15 @@ cd frontend && npm run dev                                                   # :
 
 ## Backend (`backend/`, .NET 10, EF Core 10 + Npgsql)
 Cấu trúc theo feature: `src/JapaneseLearning.Api/{Domain,Data,Common,Features/*}`.
-- `Domain/`: Exam, Question (+QuestionOption, many-to-many Vocabulary qua bảng `QuestionVocabularies`), Vocabulary, Flashcard (+ReviewLog), ExamAttempt (+AttemptAnswer, RetryAnswer), PracticeAnswer.
+- `Domain/`: Exam, Question (+QuestionOption, many-to-many Vocabulary qua bảng `QuestionVocabularies`), Vocabulary, Flashcard, ExamAttempt (+AttemptAnswer, RetryAnswer), PracticeAnswer.
 - `Features/Exams`: ExamsController, AttemptsController (làm đề → nộp → `mistakes` sửa câu sai). Đáp án khi sửa câu sai xáo theo seed cố định.
 - `Features/Practice`: ôn câu sai theo lịch sử. `WeaknessTracker` (thuần, có test) gom sự kiện từ AttemptAnswer (chỉ lượt đã nộp), câu bỏ trống (tính sai tại `CompletedAt`), RetryAnswer, PracticeAnswer.
-- `Features/Flashcards`: `Sm2Scheduler` (thuần, có test), stats theo `tzOffsetMinutes`.
+- `Features/Flashcards`: `GET api/flashcards/review` (hàng ôn: thẻ chưa ôn trước, rồi thẻ ôn lâu nhất), `POST {id}/forgot` (chưa nhớ), `DELETE {id}` (đã nhớ); stats theo `tzOffsetMinutes`.
 - `Features/Vocabularies`: CRUD + tìm kiếm. `Vocabulary.SearchText` = romaji + Hán Việt + nghĩa + origin đã bỏ dấu, tự cập nhật trong `AppDbContext.SaveChanges*`.
 - `Features/Admin`: import/export đề JSON; `ContentSyncService` + `POST api/admin/content/sync` đồng bộ `content/` → DB (chạy cả lúc khởi động trong `DbSeeder`). Đề trùng mã thì bỏ qua; từ vựng upsert, chỉ tạo thẻ cho từ mới; file lỗi chỉ báo lỗi, không chặn.
 - `Features/Vocabularies/VocabularyUpserter`: upsert từ vựng theo (Term, Reading), trường null giữ giá trị cũ (dùng chung cho nhập đề và nhập từ).
 - `Features/Sentences`: trò ghép câu. `SentenceSet` (mã, loại, độ khó) → `Sentence` (+`SentenceResult` mỗi lần ghép xong), đồng bộ từ `content/sentences/` qua `SentenceImportService` (bộ upsert theo `Code`, câu theo `Text` = prefix + chunks + suffix; xoá câu/bộ không còn trong file chỉ khi mọi file hợp lệ). `Alternatives` lưu jsonb. API: `GET api/sentence-sets?level`, `GET api/sentence-sets/{id}`, `POST api/sentences/{id}/results`.
-- `Features/NewWords`: `WordNote` (từ ghi trong lúc làm đề, gắn câu hỏi + lượt làm) và `POST api/vocabularies/import` (`VocabularyImportService`, dùng chung với đồng bộ).
+- `Features/NewWords`: `WordNote` (từ ghi trong lúc làm đề — giao diện đã bỏ, chỉ còn API) và `POST api/vocabularies/import` (`VocabularyImportService`, dùng chung với đồng bộ).
 
 Quy ước:
 - Enum lưu dạng string trong DB và JSON (`JsonStringEnumConverter`).
@@ -115,8 +114,8 @@ Quy ước:
 - React Router 8 (`createBrowserRouter` từ `react-router`, `RouterProvider` từ `react-router/dom`), TanStack Query 5, oxlint.
 - TS bật `erasableSyntaxOnly` → **không dùng `enum`**, dùng union string.
 - `src/api/`: `types.ts` (khớp DTO backend), `client.ts`, `hooks.ts` (query keys trong `keys`).
-- `src/components/`: `ui.tsx` (Button, Card có `tone`, Badge…), `QuestionView` (phím 1–4), `VocabularyPanel` (nút "+ Ghi nhớ"), `NewWordsBox` (ô ghi từ mới, bôi đen để thêm nhanh; Esc thoát ô nhập), `RichText` (`__x__` → gạch chân), `Layout`.
-- `src/pages/`: Home, ExamList, ExamDetail, Attempt, Result, Mistakes, Practice, Words, Sentences (danh sách bộ), SentenceSet (tổng quan + chơi một bộ), FlashcardReview, FlashcardList, Admin.
+- `src/components/`: `ui.tsx` (Button, `Pressable` (vùng bấm vẫn copy được chữ), Card có `tone`, Badge…), `QuestionView` (phím 1–4), `VocabularyPanel` (nút "+ Ghi nhớ"), `VocabularyImportCard` (thêm từ bằng JSON, cuối trang Flashcard), `RichText` (`__x__` → gạch chân), `Layout`.
+- `src/pages/`: Home, ExamList, ExamDetail, Attempt, Result, Mistakes, Practice, Sentences (danh sách bộ), SentenceSet (tổng quan + chơi một bộ), FlashcardReview, FlashcardList, Admin.
 - `lib/sentenceGame.ts`: logic thuần của trò ghép câu (xáo ô, kiểm tra ô tiếp theo theo mọi thứ tự hợp lệ, gợi ý).
 - Thiết kế: nền giấy `#faf8f4`, mực `#1c1a17`, màu nhấn đỏ son `shu` (`#c2410c`); font Be Vietnam Pro + Noto Sans JP. Text tiếng Nhật đặt `lang="ja"`.
 - Khi thêm DTO/trường mới ở backend, nhớ cập nhật `types.ts`, `AttemptMappings.ToVocabularyDto`, `FlashcardDto.Projection`, export trong `ExamImportService`.

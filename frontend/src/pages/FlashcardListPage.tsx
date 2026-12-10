@@ -1,8 +1,9 @@
 import { useDeferredValue, useState } from 'react'
 import { useDeleteFlashcard, useFlashcards, useFlashcardStats } from '../api/hooks'
 import type { JlptLevel } from '../api/types'
+import { VocabularyImportCard } from '../components/VocabularyImportCard'
 import { Button, EmptyState, ErrorBox, LevelBadge, LinkButton, PageTitle, Spinner } from '../components/ui'
-import { LEVELS, formatInterval, formatOrigin } from '../lib/format'
+import { LEVELS, formatOrigin } from '../lib/format'
 
 const PAGE_SIZE = 24
 
@@ -10,7 +11,6 @@ export function FlashcardListPage() {
   const [q, setQ] = useState('')
   const [level, setLevel] = useState<JlptLevel | ''>('')
   const [page, setPage] = useState(1)
-  const [now] = useState(Date.now)
   const search = useDeferredValue(q)
   const { data, isLoading, error } = useFlashcards({ q: search, level: level || undefined, page, pageSize: PAGE_SIZE })
   const stats = useFlashcardStats()
@@ -21,8 +21,8 @@ export function FlashcardListPage() {
     <>
       <PageTitle
         title="Bộ flashcard"
-        subtitle={stats.data && `${stats.data.total} từ · ${stats.data.dueNow} thẻ đến hạn`}
-        actions={<LinkButton to="/flashcards/review">Ôn tập ({stats.data?.dueNow ?? 0})</LinkButton>}
+        subtitle={stats.data && `${stats.data.total} từ cần nhớ · bấm "Đã nhớ" khi ôn thì thẻ được xoá`}
+        actions={<LinkButton to="/flashcards/review">Ôn tập ({stats.data?.total ?? 0})</LinkButton>}
       />
 
       <div className="mb-5 flex flex-wrap gap-2">
@@ -54,14 +54,13 @@ export function FlashcardListPage() {
       {error && <ErrorBox error={error} />}
       {data?.total === 0 && (
         <EmptyState title={search ? 'Không tìm thấy từ phù hợp' : 'Chưa có từ nào'}>
-          {!search && 'Khi làm đề, bấm "+ Ghi nhớ" ở phần từ vựng để thêm vào đây.'}
+          {!search && 'Copy từ chưa biết trong đề gửi Claude, rồi dán JSON vào ô "Thêm từ bằng JSON" bên dưới.'}
         </EmptyState>
       )}
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {data?.items.map((c) => {
           const v = c.vocabulary
-          const due = new Date(c.dueAt).getTime() <= now
           return (
             <div key={c.id} className="group relative rounded-xl bg-white p-4 ring-1 ring-stone-200">
               <div className="flex items-start justify-between gap-2">
@@ -81,8 +80,8 @@ export function FlashcardListPage() {
               {v.origin && <p className="mt-1 text-xs italic text-stone-500">← {formatOrigin(v.origin)}</p>}
               <p className="mt-1 text-sm">{v.meaning}</p>
               <div className="mt-3 flex items-center justify-between text-xs">
-                <span className={due ? 'font-semibold text-shu-700' : 'text-stone-400'}>
-                  {c.lastReviewedAt === null ? 'Thẻ mới' : due ? 'Đến hạn ôn' : `Ôn lại sau ${formatInterval(c.dueAt)}`}
+                <span className={c.forgotCount > 0 ? 'font-semibold text-shu-700' : 'text-stone-400'}>
+                  {c.forgotCount > 0 ? `Chưa nhớ ${c.forgotCount} lần` : c.lastReviewedAt === null ? 'Thẻ mới' : 'Đã ôn'}
                 </span>
                 <button
                   onClick={() => confirm(`Bỏ "${v.term}" khỏi bộ flashcard?`) && remove.mutate(c.id)}
@@ -109,6 +108,10 @@ export function FlashcardListPage() {
           </Button>
         </div>
       )}
+
+      <div className="mt-10">
+        <VocabularyImportCard />
+      </div>
     </>
   )
 }

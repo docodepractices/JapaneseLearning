@@ -1,0 +1,79 @@
+{
+  "items": [
+    {
+      "term": "黙る", "reading": "だまる", "romaji": "damaru", "hanViet": "MẶC",
+      "meaning": "im lặng, không nói gì", "wordType": "Động từ nhóm 1", "level": "N3",
+      "example": "彼は黙って部屋を出ていった。", "exampleReading": "かれはだまってへやをでていった。",
+      "exampleMeaning": "Anh ấy lặng lẽ (không nói gì) rời khỏi phòng.",
+      "note": "黙って + động từ: làm gì đó mà không nói một lời."
+    },
+    {
+      "term": "祝日", "reading": "しゅくじつ", "romaji": "shukujitsu", "hanViet": "CHÚC NHẬT",
+      "meaning": "ngày lễ (quốc gia)", "wordType": "Danh từ", "level": "N3",
+      "example": "祝日は図書館が休みです。", "exampleReading": "しゅくじつはとしょかんがやすみです。",
+      "exampleMeaning": "Ngày lễ thư viện nghỉ."
+    },
+    {
+      "term": "休館", "reading": "きゅうかん", "romaji": "kyuukan", "hanViet": "HƯU QUÁN",
+      "meaning": "(thư viện, bảo tàng…) nghỉ, đóng cửa cả ngày", "wordType": "Danh từ (する)", "level": "N3",
+      "example": "毎週月曜日は休館です。", "exampleReading": "まいしゅうげつようびはきゅうかんです。",
+      "exampleMeaning": "Thứ Hai hằng tuần (thư viện) nghỉ.",
+      "note": "休館 = nghỉ cả ngày; 閉館 = đóng cửa lúc hết giờ trong ngày."
+    },
+    {
+      "term": "返却", "reading": "へんきゃく", "romaji": "henkyaku", "hanViet": "PHẢN KHƯỚC",
+      "meaning": "trả lại (đồ đã mượn)", "wordType": "Danh từ (する)", "level": "N2",
+      "example": "本の返却は二週間以内にお願いします。", "exampleReading": "ほんのへんきゃくはにしゅうかんいないにおねがいします。",
+      "exampleMeaning": "Vui lòng trả sách trong vòng hai tuần."
+    },
+    {
+      "term": "閉館", "reading": "へいかん", "romaji": "heikan", "hanViet": "BẾ QUÁN",
+      "meaning": "(thư viện, bảo tàng…) đóng cửa, hết giờ mở cửa", "wordType": "Danh từ (する)", "level": "N2",
+      "example": "図書館は午後8時に閉館します。", "exampleReading": "としょかんはごごはちじにへいかんします。",
+      "exampleMeaning": "Thư viện đóng cửa lúc 8 giờ tối.",
+      "note": "Trái nghĩa: 開館 (かいかん) mở cửa."
+    },
+    {
+      "term": "急ぐ", "reading": "いそぐ", "romaji": "isogu", "hanViet": "CẤP",
+      "meaning": "vội, khẩn trương", "wordType": "Động từ nhóm 1", "level": "N4",
+      "example": "急げば、9時の電車に間に合うと思います。", "exampleReading": "いそげば、くじのでんしゃにまにあうとおもいます。",
+      "exampleMeaning": "Nếu khẩn trương thì tôi nghĩ sẽ kịp chuyến tàu 9 giờ.",
+      "note": "急げば = thể điều kiện ～ば của 急ぐ (nếu vội/khẩn trương thì…)."
+    },
+    {
+      "term": "眠る", "reading": "ねむる", "romaji": "nemuru", "hanViet": "MIÊN",
+      "meaning": "ngủ", "wordType": "Động từ nhóm 1", "level": "N3",
+      "example": "試験の結果が気になって、よく眠れなかった。", "exampleReading": "しけんのけっかがきになって、よくねむれなかった。",
+      "exampleMeaning": "Lo về kết quả thi nên tôi không ngủ ngon được.",
+      "note": "眠れなかった = thể khả năng 眠れる (ngủ được) ở dạng quá khứ phủ định."
+    },
+    {
+      "term": "通う", "reading": "かよう", "romaji": "kayou", "hanViet": "THÔNG",
+      "meaning": "đi lại đều đặn (đi học, đi làm, đến một nơi thường xuyên)", "wordType": "Động từ nhóm 1", "level": "N4",
+      "example": "普段は電車で会社に通っています。", "exampleReading": "ふだんはでんしゃでかいしゃにかよっています。",
+      "exampleMeaning": "Thường ngày tôi đi làm bằng tàu điện.",
+      "note": "Thể て: 通って. Nơi đến dùng に: 学校に通う."
+    },
+    {
+      "term": "おっしゃる", "reading": "おっしゃる", "romaji": "ossharu",
+      "meaning": "nói (tôn kính ngữ của 言う)", "wordType": "Động từ nhóm 1 (tôn kính ngữ)", "level": "N4",
+      "example": "先生のおっしゃるとおりに、もう一度やってみます。", "exampleReading": "せんせいのおっしゃるとおりに、もういちどやってみます。",
+      "exampleMeaning": "Em sẽ thử làm lại một lần nữa đúng như thầy nói.",
+      "note": "Thể ます là おっしゃいます (không phải おっしゃります). Dùng cho hành động nói của người trên."
+    },
+    {
+      "term": "招く", "reading": "まねく", "romaji": "maneku", "hanViet": "CHIÊU",
+      "meaning": "mời (đến nhà, đến dự)", "wordType": "Động từ nhóm 1", "level": "N3",
+      "example": "週末、友達を家に招いてパーティーをした。", "exampleReading": "しゅうまつ、ともだちをいえにまねいてパーティーをした。",
+      "exampleMeaning": "Cuối tuần tôi mời bạn bè về nhà mở tiệc.",
+      "note": "Nghĩa mở rộng (N2): gây ra, dẫn đến — 誤解を招く (gây hiểu lầm)."
+    },
+    {
+      "term": "くたくた", "reading": "くたくた", "romaji": "kutakuta",
+      "meaning": "mệt rã rời, mệt lả", "wordType": "Trạng từ / tính từ な (từ tượng thái)", "level": "N3",
+      "example": "一日中歩いて、くたくたになった。", "exampleReading": "いちにちじゅうあるいて、くたくたになった。",
+      "exampleMeaning": "Đi bộ cả ngày nên tôi mệt rã rời.",
+      "note": "Hay dùng: くたくたになる / くたくただ. Gần nghĩa: へとへと."
+    }
+  ]
+}

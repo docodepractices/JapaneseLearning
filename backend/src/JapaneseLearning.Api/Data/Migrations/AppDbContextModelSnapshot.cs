@@ -153,23 +153,11 @@ namespace JapaneseLearning.Api.Data.Migrations
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("timestamp with time zone");
 
-                    b.Property<DateTime>("DueAt")
-                        .HasColumnType("timestamp with time zone");
-
-                    b.Property<double>("EaseFactor")
-                        .HasColumnType("double precision");
-
-                    b.Property<int>("IntervalDays")
-                        .HasColumnType("integer");
-
-                    b.Property<int>("Lapses")
+                    b.Property<int>("ForgotCount")
                         .HasColumnType("integer");
 
                     b.Property<DateTime?>("LastReviewedAt")
                         .HasColumnType("timestamp with time zone");
-
-                    b.Property<int>("Repetitions")
-                        .HasColumnType("integer");
 
                     b.Property<int?>("SourceQuestionId")
                         .HasColumnType("integer");
@@ -178,8 +166,6 @@ namespace JapaneseLearning.Api.Data.Migrations
                         .HasColumnType("integer");
 
                     b.HasKey("Id");
-
-                    b.HasIndex("DueAt");
 
                     b.HasIndex("SourceQuestionId");
 
@@ -320,40 +306,6 @@ namespace JapaneseLearning.Api.Data.Migrations
                     b.HasIndex("AttemptId", "QuestionId");
 
                     b.ToTable("RetryAnswers");
-                });
-
-            modelBuilder.Entity("JapaneseLearning.Api.Domain.ReviewLog", b =>
-                {
-                    b.Property<long>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("bigint");
-
-                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<long>("Id"));
-
-                    b.Property<double>("EaseFactor")
-                        .HasColumnType("double precision");
-
-                    b.Property<int>("FlashcardId")
-                        .HasColumnType("integer");
-
-                    b.Property<int>("IntervalDays")
-                        .HasColumnType("integer");
-
-                    b.Property<string>("Rating")
-                        .IsRequired()
-                        .HasMaxLength(10)
-                        .HasColumnType("character varying(10)");
-
-                    b.Property<DateTime>("ReviewedAt")
-                        .HasColumnType("timestamp with time zone");
-
-                    b.HasKey("Id");
-
-                    b.HasIndex("FlashcardId");
-
-                    b.HasIndex("ReviewedAt");
-
-                    b.ToTable("ReviewLogs");
                 });
 
             modelBuilder.Entity("JapaneseLearning.Api.Domain.Sentence", b =>
@@ -758,17 +710,6 @@ namespace JapaneseLearning.Api.Data.Migrations
                     b.Navigation("SelectedOption");
                 });
 
-            modelBuilder.Entity("JapaneseLearning.Api.Domain.ReviewLog", b =>
-                {
-                    b.HasOne("JapaneseLearning.Api.Domain.Flashcard", "Flashcard")
-                        .WithMany("ReviewLogs")
-                        .HasForeignKey("FlashcardId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("Flashcard");
-                });
-
             modelBuilder.Entity("JapaneseLearning.Api.Domain.Sentence", b =>
                 {
                     b.HasOne("JapaneseLearning.Api.Domain.SentenceSet", "Set")
@@ -842,11 +783,6 @@ namespace JapaneseLearning.Api.Data.Migrations
                     b.Navigation("Answers");
 
                     b.Navigation("RetryAnswers");
-                });
-
-            modelBuilder.Entity("JapaneseLearning.Api.Domain.Flashcard", b =>
-                {
-                    b.Navigation("ReviewLogs");
                 });
 
             modelBuilder.Entity("JapaneseLearning.Api.Domain.Question", b =>

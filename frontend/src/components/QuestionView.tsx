@@ -1,8 +1,8 @@
-import { useEffect, useRef } from 'react'
+import { useEffect } from 'react'
 import type { AnswerResult, Question } from '../api/types'
 import { SECTION_LABEL } from '../lib/format'
-import { NewWordsBox } from './NewWordsBox'
 import { RichText } from './RichText'
+import { Pressable } from './ui'
 import { VocabularyPanel } from './VocabularyPanel'
 
 interface Props {
@@ -12,16 +12,13 @@ interface Props {
   onAnswer?: (optionId: number) => void
   pending?: boolean
   header?: React.ReactNode
-  /** Hiện ô ghi từ mới (kèm lượt làm nếu có). */
-  wordNotes?: { attemptId?: number }
 }
 
 /**
  * Hiển thị một câu hỏi. Đáp án được đánh số theo thứ tự trong mảng options
  * (ở chế độ sửa câu sai, backend đã xáo thứ tự). Phím 1–4 để chọn nhanh.
  */
-export function QuestionView({ question, result, onAnswer, pending, header, wordNotes }: Props) {
-  const rootRef = useRef<HTMLDivElement>(null)
+export function QuestionView({ question, result, onAnswer, pending, header }: Props) {
   const canAnswer = !result && !!onAnswer && !pending
   const review = new Map(result?.options.map((o) => [o.id, o]))
 
@@ -40,7 +37,7 @@ export function QuestionView({ question, result, onAnswer, pending, header, word
   const section = SECTION_LABEL[question.section]
 
   return (
-    <div ref={rootRef}>
+    <div>
       <div className="mb-4 flex items-center gap-2 text-sm text-stone-500">
         {header}
         <span className="rounded-md bg-stone-100 px-2 py-0.5 font-medium text-stone-600">
@@ -76,12 +73,11 @@ export function QuestionView({ question, result, onAnswer, pending, header, word
             }
           }
           return (
-            <button
+            <Pressable
               key={opt.id}
-              type="button"
               disabled={!canAnswer}
-              onClick={() => onAnswer?.(opt.id)}
-              className={`group flex w-full items-start gap-3 rounded-xl p-4 text-left ring-1 transition-all disabled:cursor-default ${style}`}
+              onPress={() => onAnswer?.(opt.id)}
+              className={`group flex w-full items-start gap-3 rounded-xl p-4 text-left ring-1 transition-all ${style}`}
             >
               <span
                 className={`flex size-7 shrink-0 items-center justify-center rounded-full text-sm font-bold ${
@@ -89,7 +85,7 @@ export function QuestionView({ question, result, onAnswer, pending, header, word
                     ? 'bg-emerald-600 text-white'
                     : mark === '✗'
                       ? 'bg-rose-500 text-white'
-                      : 'bg-stone-100 text-stone-600 group-enabled:group-hover:bg-shu-600 group-enabled:group-hover:text-white'
+                      : `bg-stone-100 text-stone-600 ${canAnswer ? 'group-hover:bg-shu-600 group-hover:text-white' : ''}`
                 }`}
               >
                 {mark ?? i + 1}
@@ -100,7 +96,7 @@ export function QuestionView({ question, result, onAnswer, pending, header, word
                 </span>
                 {r?.explanation && <span className="mt-1 block text-sm text-stone-600">{r.explanation}</span>}
               </span>
-            </button>
+            </Pressable>
           )
         })}
       </div>
@@ -124,7 +120,6 @@ export function QuestionView({ question, result, onAnswer, pending, header, word
           />
         </>
       )}
-      {wordNotes && <NewWordsBox questionId={question.id} attemptId={wordNotes.attemptId} container={rootRef} />}
     </div>
   )
 }

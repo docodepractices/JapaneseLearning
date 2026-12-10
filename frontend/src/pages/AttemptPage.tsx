@@ -67,7 +67,6 @@ function AttemptView({ attempt }: { attempt: Attempt }) {
                 question={current.question}
                 result={null}
                 header={<QuestionNo n={index + 1} total={total} />}
-                wordNotes={{ attemptId: attempt.id }}
               />
               <p className="mt-4 rounded-lg bg-stone-100 p-3 text-sm text-stone-600">
                 Câu này bị bỏ trống. Xem đáp án trong phần{' '}
@@ -89,7 +88,6 @@ function AttemptView({ attempt }: { attempt: Attempt }) {
                   : (optionId) => answer.mutate({ questionId: current.question.id, selectedOptionId: optionId })
               }
               header={<QuestionNo n={index + 1} total={total} />}
-              wordNotes={{ attemptId: attempt.id }}
             />
           )}
           {answer.error && (

@@ -28,6 +28,7 @@
   html { background: var(--color-paper); color: var(--color-ink); }
   body { @apply antialiased; }
   :lang(ja), .jp { font-family: var(--font-jp); }
-  button { cursor: pointer; }
+  /* Mọi chữ đều bôi đen/copy được, kể cả trên nút (người dùng hay copy từ trong đề gửi Claude). */
+  button { cursor: pointer; user-select: text; }
   button:disabled { cursor: not-allowed; }
 }

@@ -49,7 +49,6 @@ public class VocabularyImportService(AppDbContext db, VocabularyUpserter upserte
                 {
                     VocabularyId = vocab.Id,
                     SourceQuestionId = notes.Select(n => n.QuestionId).FirstOrDefault(q => q != null),
-                    DueAt = now,
                     CreatedAt = now,
                 };
                 db.Flashcards.Add(card);

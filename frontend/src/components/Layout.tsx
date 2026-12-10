@@ -1,18 +1,16 @@
 import { NavLink, Outlet } from 'react-router'
-import { useFlashcardStats, useWordNotes } from '../api/hooks'
+import { useFlashcardStats } from '../api/hooks'
 
 const nav = [
   { to: '/', label: 'Tổng quan', end: true },
   { to: '/exams', label: 'Luyện đề' },
   { to: '/sentences', label: 'Ghép câu' },
   { to: '/flashcards', label: 'Flashcard' },
-  { to: '/words', label: 'Từ mới' },
   { to: '/admin', label: 'Quản lý đề' },
 ]
 
 export function Layout() {
   const { data: stats } = useFlashcardStats()
-  const { data: newWords } = useWordNotes()
 
   return (
     <div className="min-h-dvh">
@@ -37,11 +35,8 @@ export function Layout() {
                 }
               >
                 {n.label}
-                {n.to === '/words' && !!newWords?.length && (
-                  <span className="ml-1.5 rounded-full bg-stone-500 px-1.5 text-xs text-white">{newWords.length}</span>
-                )}
-                {n.to === '/flashcards' && !!stats?.dueNow && (
-                  <span className="ml-1.5 rounded-full bg-shu-600 px-1.5 text-xs text-white">{stats.dueNow}</span>
+                {n.to === '/flashcards' && !!stats?.total && (
+                  <span className="ml-1.5 rounded-full bg-shu-600 px-1.5 text-xs text-white">{stats.total}</span>
                 )}
               </NavLink>
             ))}

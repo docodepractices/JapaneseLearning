@@ -12,7 +12,6 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
     public DbSet<QuestionOption> QuestionOptions => Set<QuestionOption>();
     public DbSet<Vocabulary> Vocabularies => Set<Vocabulary>();
     public DbSet<Flashcard> Flashcards => Set<Flashcard>();
-    public DbSet<ReviewLog> ReviewLogs => Set<ReviewLog>();
     public DbSet<ExamAttempt> ExamAttempts => Set<ExamAttempt>();
     public DbSet<AttemptAnswer> AttemptAnswers => Set<AttemptAnswer>();
     public DbSet<RetryAnswer> RetryAnswers => Set<RetryAnswer>();
@@ -48,7 +47,6 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
         // Lưu enum dạng chuỗi ("N5", "Grammar"...) cho dễ đọc khi xem DB.
         builder.Properties<JlptLevel>().HaveConversion<string>().HaveMaxLength(4);
         builder.Properties<QuestionSection>().HaveConversion<string>().HaveMaxLength(20);
-        builder.Properties<ReviewRating>().HaveConversion<string>().HaveMaxLength(10);
         builder.Properties<SentenceDifficulty>().HaveConversion<string>().HaveMaxLength(10);
         builder.Properties<SentenceSetKind>().HaveConversion<string>().HaveMaxLength(20);
     }
@@ -95,13 +93,9 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
         b.Entity<Flashcard>(e =>
         {
             e.HasIndex(x => x.VocabularyId).IsUnique();
-            e.HasIndex(x => x.DueAt);
             e.HasOne(x => x.Vocabulary).WithOne(x => x.Flashcard).HasForeignKey<Flashcard>(x => x.VocabularyId).OnDelete(DeleteBehavior.Cascade);
             e.HasOne(x => x.SourceQuestion).WithMany().HasForeignKey(x => x.SourceQuestionId).OnDelete(DeleteBehavior.SetNull);
-            e.HasMany(x => x.ReviewLogs).WithOne(x => x.Flashcard).HasForeignKey(x => x.FlashcardId).OnDelete(DeleteBehavior.Cascade);
         });
-
-        b.Entity<ReviewLog>(e => e.HasIndex(x => x.ReviewedAt));
 
         b.Entity<ExamAttempt>(e =>
         {

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { useSentenceResult, useSentenceSet } from '../api/hooks'
 import type { Sentence, SentenceSetKind, SentenceSetSummary } from '../api/types'
-import { Button, Card, ErrorBox, ExamCode, LinkButton, ProgressBar, Spinner } from '../components/ui'
+import { Button, Card, ErrorBox, ExamCode, LinkButton, Pressable, ProgressBar, Spinner } from '../components/ui'
 import {
   DIFFICULTY_LABEL,
   KIND_LABEL,
@@ -337,9 +337,9 @@ function Round({
               const used = pickedIds.includes(t.id)
               const isWrong = wrong?.id === t.id
               return (
-                <button
+                <Pressable
                   key={isWrong ? `${t.id}-${wrong.n}` : t.id}
-                  onClick={() => choose(t)}
+                  onPress={() => choose(t)}
                   disabled={used}
                   className={`relative rounded-xl px-4 py-2.5 text-lg shadow-sm ring-1 transition-colors ${
                     used
@@ -351,7 +351,7 @@ function Round({
                 >
                   <span lang="ja">{t.text}</span>
                   {i < 9 && <span className="absolute top-0.5 right-1.5 text-[10px] text-stone-300">{i + 1}</span>}
-                </button>
+                </Pressable>
               )
             })}
           </div>

@@ -1,4 +1,4 @@
-import { createBrowserRouter } from 'react-router'
+import { createBrowserRouter, redirect } from 'react-router'
 import { Layout } from './components/Layout'
 import { AdminPage } from './pages/AdminPage'
 import { AttemptPage } from './pages/AttemptPage'
@@ -12,7 +12,6 @@ import { NotFoundPage } from './pages/NotFoundPage'
 import { PracticePage } from './pages/PracticePage'
 import { SentenceSetPage } from './pages/SentenceSetPage'
 import { SentencesPage } from './pages/SentencesPage'
-import { WordsPage } from './pages/WordsPage'
 import { ResultPage } from './pages/ResultPage'
 
 export const router = createBrowserRouter([
@@ -26,7 +25,8 @@ export const router = createBrowserRouter([
       { path: 'attempts/:id/result', Component: ResultPage },
       { path: 'attempts/:id/mistakes', Component: MistakesPage },
       { path: 'practice', Component: PracticePage },
-      { path: 'words', Component: WordsPage },
+      // Tab "Từ mới" cũ: phần nhập từ đã chuyển sang trang Flashcard.
+      { path: 'words', loader: () => redirect('/flashcards') },
       { path: 'sentences', Component: SentencesPage },
       { path: 'sentences/:id', Component: SentenceSetPage },
       { path: 'flashcards', Component: FlashcardListPage },

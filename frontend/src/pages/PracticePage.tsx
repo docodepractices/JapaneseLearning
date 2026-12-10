@@ -234,7 +234,6 @@ function Session({
           key={item.question.id}
           question={item.question}
           result={outcome?.result ?? null}
-          wordNotes={{}}
           pending={answer.isPending}
           onAnswer={(optionId) =>
             answer.mutate(

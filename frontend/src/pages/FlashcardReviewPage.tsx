@@ -1,42 +1,38 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
-import { useDueCards, useReviewCard } from '../api/hooks'
-import type { Flashcard, ReviewRating } from '../api/types'
-import { Card, ErrorBox, LevelBadge, LinkButton, ProgressBar, Spinner } from '../components/ui'
-import { RATING_LABEL, formatInterval, formatOrigin, hasKanji, kanaScript, percent } from '../lib/format'
+import { useReviewCard, useReviewQueue } from '../api/hooks'
+import type { Flashcard } from '../api/types'
+import { Card, ErrorBox, LevelBadge, LinkButton, Pressable, ProgressBar, Spinner } from '../components/ui'
+import { formatOrigin, hasKanji, kanaScript, percent } from '../lib/format'
 
 export function FlashcardReviewPage() {
-  const { data, isLoading, error, refetch, isFetching } = useDueCards()
+  const { data, isLoading, error, refetch, isFetching } = useReviewQueue()
 
   if (isLoading || isFetching) return <Spinner />
   if (error || !data) return <ErrorBox error={error} />
   return <ReviewSession key={data.map((c) => c.id).join(',')} initial={data} onReload={() => refetch()} />
 }
 
-const RATING_STYLE: Record<ReviewRating, string> = {
-  Again: 'bg-rose-50 text-rose-800 ring-rose-200 hover:bg-rose-100',
-  Hard: 'bg-amber-50 text-amber-800 ring-amber-200 hover:bg-amber-100',
-  Good: 'bg-emerald-50 text-emerald-800 ring-emerald-200 hover:bg-emerald-100',
-  Easy: 'bg-sky-50 text-sky-800 ring-sky-200 hover:bg-sky-100',
-}
-
+/**
+ * Một phiên ôn: mỗi thẻ hiện một lần. "Chưa nhớ" → giữ thẻ cho phiên sau; "Đã nhớ" → xoá thẻ khỏi database.
+ * Phím: Space/Enter lật thẻ, 1 = Chưa nhớ, 2 = Đã nhớ.
+ */
 function ReviewSession({ initial, onReload }: { initial: Flashcard[]; onReload: () => void }) {
   const [queue, setQueue] = useState(initial)
   const [flipped, setFlipped] = useState(false)
-  const [reviewed, setReviewed] = useState(0)
+  const [done, setDone] = useState({ remembered: 0, forgot: 0 })
   const review = useReviewCard()
   const card = queue[0]
 
-  const rate = (rating: ReviewRating) => {
+  const answer = (remembered: boolean) => {
     if (!card || review.isPending) return
     review.mutate(
-      { id: card.id, rating },
+      { id: card.id, remembered },
       {
-        onSuccess: (updated) => {
-          setReviewed((n) => n + 1)
+        onSuccess: () => {
+          setDone((d) => (remembered ? { ...d, remembered: d.remembered + 1 } : { ...d, forgot: d.forgot + 1 }))
           setFlipped(false)
-          // "Quên" → học lại cuối phiên (đến hạn lại sau 10 phút).
-          setQueue((q) => (rating === 'Again' ? [...q.slice(1), updated] : q.slice(1)))
+          setQueue((q) => q.slice(1))
         },
       },
     )
@@ -49,28 +45,37 @@ function ReviewSession({ initial, onReload }: { initial: Flashcard[]; onReload: 
         e.preventDefault()
         setFlipped(true)
       }
-      if (flipped) {
-        const rating = (Object.keys(RATING_LABEL) as ReviewRating[]).find((r) => RATING_LABEL[r].key === e.key)
-        if (rating) rate(rating)
-      }
+      if (flipped && (e.key === '1' || e.key === '2')) answer(e.key === '2')
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   })
 
   if (!card) {
+    const reviewed = done.remembered + done.forgot
     return (
       <Card className="mx-auto max-w-xl text-center">
         <p className="text-5xl">🌸</p>
-        <h1 className="mt-3 text-2xl font-bold">{reviewed > 0 ? 'Xong phiên ôn tập!' : 'Không có thẻ nào đến hạn'}</h1>
+        <h1 className="mt-3 text-2xl font-bold">{reviewed > 0 ? 'Xong phiên ôn tập!' : 'Không còn thẻ nào'}</h1>
         <p className="mt-2 text-stone-600">
-          {reviewed > 0 ? `Bạn đã ôn ${reviewed} lượt thẻ.` : 'Hãy làm đề và lưu thêm từ cần ghi nhớ nhé.'}
+          {reviewed > 0 ? (
+            <>
+              Đã nhớ <b className="text-emerald-700">{done.remembered}</b> từ (đã xoá khỏi bộ thẻ) · Chưa nhớ{' '}
+              <b className="text-rose-700">{done.forgot}</b> từ.
+            </>
+          ) : (
+            'Bạn đã nhớ hết. Copy từ chưa biết trong đề gửi Claude để thêm thẻ mới nhé.'
+          )}
         </p>
         <div className="mt-6 flex justify-center gap-3">
-          <LinkButton to="/exams">Luyện đề</LinkButton>
-          <button onClick={onReload} className="text-sm font-semibold text-shu-700 hover:underline">
-            Kiểm tra lại thẻ đến hạn
-          </button>
+          {done.forgot > 0 && (
+            <button onClick={onReload} className="text-sm font-semibold text-shu-700 hover:underline">
+              Ôn lại các từ chưa nhớ
+            </button>
+          )}
+          <LinkButton to="/flashcards" variant="secondary">
+            Bộ flashcard
+          </LinkButton>
         </div>
       </Card>
     )
@@ -78,7 +83,7 @@ function ReviewSession({ initial, onReload }: { initial: Flashcard[]; onReload: 
 
   const v = card.vocabulary
   const kanji = hasKanji(v.term)
-  const total = reviewed + queue.length
+  const total = initial.length
 
   return (
     <div className="mx-auto max-w-xl">
@@ -88,17 +93,20 @@ function ReviewSession({ initial, onReload }: { initial: Flashcard[]; onReload: 
           Còn <b className="text-ink">{queue.length}</b> thẻ
         </span>
       </div>
-      <ProgressBar value={percent(reviewed, total)} />
+      <ProgressBar value={percent(total - queue.length, total)} />
 
-      <button
-        type="button"
-        onClick={() => setFlipped(true)}
-        className="mt-6 block min-h-[22rem] w-full cursor-default rounded-3xl bg-white p-8 text-center shadow-sm ring-1 ring-stone-200"
+      <Pressable
+        onPress={() => setFlipped(true)}
+        className="mt-6 block min-h-[22rem] w-full rounded-3xl bg-white p-8 text-center shadow-sm ring-1 ring-stone-200"
       >
         <div className="flex justify-center gap-2">
           <LevelBadge level={v.level} />
           {v.wordType && <span className="text-xs text-stone-500">{v.wordType}</span>}
-          {card.lastReviewedAt === null && <span className="text-xs font-semibold text-shu-700">Thẻ mới</span>}
+          {card.forgotCount > 0 ? (
+            <span className="text-xs text-rose-700">Chưa nhớ {card.forgotCount} lần</span>
+          ) : (
+            card.lastReviewedAt === null && <span className="text-xs font-semibold text-shu-700">Thẻ mới</span>
+          )}
         </div>
         <p lang="ja" className="mt-8 text-6xl font-bold">
           {v.term}
@@ -158,22 +166,26 @@ function ReviewSession({ initial, onReload }: { initial: Flashcard[]; onReload: 
             )}
           </div>
         )}
-      </button>
+      </Pressable>
 
       {flipped && (
-        <div className="mt-4 grid grid-cols-4 gap-2">
-          {card.previews.map((p) => (
-            <button
-              key={p.rating}
-              disabled={review.isPending}
-              onClick={() => rate(p.rating)}
-              className={`rounded-xl py-3 ring-1 transition-colors ${RATING_STYLE[p.rating]}`}
-            >
-              <span className="block font-bold">{RATING_LABEL[p.rating].vi}</span>
-              <span className="block text-xs opacity-75">{formatInterval(p.dueAt)}</span>
-              <span className="hidden text-[10px] opacity-50 sm:block">phím {RATING_LABEL[p.rating].key}</span>
-            </button>
-          ))}
+        <div className="mt-4 grid grid-cols-2 gap-3">
+          <button
+            disabled={review.isPending}
+            onClick={() => answer(false)}
+            className="rounded-xl bg-rose-50 py-4 text-rose-800 ring-1 ring-rose-200 transition-colors hover:bg-rose-100"
+          >
+            <span className="block text-lg font-bold">Chưa nhớ</span>
+            <span className="block text-xs opacity-75">giữ lại để ôn tiếp · phím 1</span>
+          </button>
+          <button
+            disabled={review.isPending}
+            onClick={() => answer(true)}
+            className="rounded-xl bg-emerald-50 py-4 text-emerald-800 ring-1 ring-emerald-200 transition-colors hover:bg-emerald-100"
+          >
+            <span className="block text-lg font-bold">Đã nhớ</span>
+            <span className="block text-xs opacity-75">xoá thẻ khỏi bộ · phím 2</span>
+          </button>
         </div>
       )}
       {review.error && (

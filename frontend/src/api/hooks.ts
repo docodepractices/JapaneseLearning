@@ -19,11 +19,9 @@ import type {
   PracticeQuestion,
   PracticeSummary,
   QuestionSection,
-  ReviewRating,
   SentenceSetDetail,
   SentenceSetSummary,
   VocabularyImportResult,
-  WordNote,
 } from './types'
 
 export const keys = {
@@ -34,11 +32,10 @@ export const keys = {
   attemptResult: (id: number) => ['attempt', id, 'result'] as const,
   mistakes: (id: number) => ['attempt', id, 'mistakes'] as const,
   flashcards: (filter: object) => ['flashcards', 'list', filter] as const,
-  dueCards: ['flashcards', 'due'] as const,
+  reviewQueue: ['flashcards', 'review'] as const,
   stats: ['flashcards', 'stats'] as const,
   practiceSummary: (level?: JlptLevel) => ['practice', 'summary', level ?? 'all'] as const,
   practiceSession: (filter: object) => ['practice', 'session', filter] as const,
-  wordNotes: (filter: object) => ['word-notes', filter] as const,
   sentenceSets: (level?: JlptLevel) => ['sentence-sets', 'list', level ?? 'all'] as const,
   sentenceSet: (id: number) => ['sentence-sets', id] as const,
 }
@@ -168,10 +165,10 @@ export const useFlashcards = (filter: { q?: string; level?: JlptLevel; page?: nu
     placeholderData: (prev) => prev,
   })
 
-export const useDueCards = () =>
+export const useReviewQueue = () =>
   useQuery({
-    queryKey: keys.dueCards,
-    queryFn: () => api.get<Flashcard[]>('/flashcards/due?limit=100'),
+    queryKey: keys.reviewQueue,
+    queryFn: () => api.get<Flashcard[]>('/flashcards/review?limit=100'),
     // Phiên ôn tập tự quản lý hàng đợi; không tự tải lại giữa chừng.
     staleTime: Infinity,
     refetchOnWindowFocus: false,
@@ -205,11 +202,12 @@ export function useToggleFlashcard() {
   })
 }
 
+/** Ôn một thẻ: chưa nhớ → giữ thẻ (xuống cuối hàng); đã nhớ → xoá thẻ khỏi database. */
 export function useReviewCard() {
   const qc = useQueryClient()
   return useMutation({
-    mutationFn: (v: { id: number; rating: ReviewRating }) =>
-      api.post<Flashcard>(`/flashcards/${v.id}/review`, { rating: v.rating }),
+    mutationFn: (v: { id: number; remembered: boolean }) =>
+      v.remembered ? api.delete(`/flashcards/${v.id}`) : api.post(`/flashcards/${v.id}/forgot`),
     onSuccess: () => {
       qc.invalidateQueries({ queryKey: keys.stats })
       qc.invalidateQueries({ queryKey: ['flashcards', 'list'] })
@@ -282,38 +280,12 @@ export function useDeleteExam() {
 
 export const exportExam = (id: number) => api.get<unknown>(`/admin/exams/${id}/export`)
 
-// ---------- Từ mới ----------
-
-export const useWordNotes = (filter: { status?: 'pending' | 'processed' | 'all'; attemptId?: number } = {}) =>
-  useQuery({
-    queryKey: keys.wordNotes(filter),
-    queryFn: () => api.get<WordNote[]>(`/word-notes${qs(filter)}`),
-  })
-
-export function useAddWordNote() {
-  const qc = useQueryClient()
-  return useMutation({
-    mutationFn: (body: { text: string; questionId?: number; attemptId?: number }) =>
-      api.post<WordNote>('/word-notes', body),
-    onSuccess: () => qc.invalidateQueries({ queryKey: ['word-notes'] }),
-  })
-}
-
-export function useDeleteWordNote() {
-  const qc = useQueryClient()
-  return useMutation({
-    mutationFn: (id: number) => api.delete(`/word-notes/${id}`),
-    onSuccess: () => qc.invalidateQueries({ queryKey: ['word-notes'] }),
-  })
-}
+// ---------- Nhập từ vựng ----------
 
 export function useImportVocabularies() {
   const qc = useQueryClient()
   return useMutation({
     mutationFn: (body: unknown) => api.post<VocabularyImportResult>('/vocabularies/import', body),
-    onSuccess: () => {
-      qc.invalidateQueries({ queryKey: ['word-notes'] })
-      qc.invalidateQueries({ queryKey: ['flashcards'] })
-    },
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['flashcards'] }),
   })
 }

@@ -8,48 +8,27 @@ namespace JapaneseLearning.Api.Features.Flashcards;
 public record FlashcardDto(
     int Id,
     VocabularyDto Vocabulary,
-    int Repetitions,
-    double EaseFactor,
-    int IntervalDays,
-    int Lapses,
-    DateTime DueAt,
+    int ForgotCount,
     DateTime? LastReviewedAt,
     DateTime CreatedAt,
     int? SourceQuestionId,
     int? SourceExamId)
 {
-    /// <summary>Thời điểm ôn tiếp theo nếu chọn từng mức đánh giá (để hiển thị trên nút bấm).</summary>
-    public IReadOnlyList<ReviewPreview> Previews { get; init; } = [];
-
     public static readonly Expression<Func<Flashcard, FlashcardDto>> Projection = c => new FlashcardDto(
         c.Id,
         new VocabularyDto(
             c.Vocabulary.Id, c.Vocabulary.Term, c.Vocabulary.Reading, c.Vocabulary.Romaji, c.Vocabulary.HanViet,
             c.Vocabulary.Meaning, c.Vocabulary.WordType, c.Vocabulary.Level, c.Vocabulary.Example,
             c.Vocabulary.ExampleReading, c.Vocabulary.ExampleMeaning, c.Vocabulary.Origin, c.Vocabulary.Note, c.Id),
-        c.Repetitions, c.EaseFactor, c.IntervalDays, c.Lapses, c.DueAt, c.LastReviewedAt, c.CreatedAt,
+        c.ForgotCount, c.LastReviewedAt, c.CreatedAt,
         c.SourceQuestionId,
         c.SourceQuestion != null ? c.SourceQuestion.ExamId : null);
-
-    public FlashcardDto WithPreviews(DateTime nowUtc)
-    {
-        var state = new SrsState(Repetitions, EaseFactor, IntervalDays, Lapses);
-        return this with
-        {
-            Previews = Enum.GetValues<ReviewRating>()
-                .Select(r => new ReviewPreview(r, Sm2Scheduler.Review(state, r, nowUtc).DueAt))
-                .ToList(),
-        };
-    }
 }
-
-public record ReviewPreview(ReviewRating Rating, DateTime DueAt);
 
 public record AddFlashcardRequest([Range(1, int.MaxValue)] int VocabularyId, int? SourceQuestionId);
 
-public record ReviewRequest([Required] ReviewRating? Rating);
-
+/// <param name="Total">Số thẻ còn phải nhớ (thẻ đã nhớ bị xoá nên không tính).</param>
 /// <param name="New">Chưa ôn lần nào.</param>
-/// <param name="Learning">Đang học (khoảng cách &lt; 21 ngày).</param>
-/// <param name="Mature">Đã nhớ lâu (khoảng cách ≥ 21 ngày).</param>
-public record FlashcardStatsDto(int Total, int DueNow, int New, int Learning, int Mature, int ReviewedToday);
+/// <param name="Forgotten">Đã từng chọn "Chưa nhớ" (thẻ vẫn còn).</param>
+/// <param name="ReviewedToday">Số thẻ chọn "Chưa nhớ" trong hôm nay.</param>
+public record FlashcardStatsDto(int Total, int New, int Forgotten, int ReviewedToday);

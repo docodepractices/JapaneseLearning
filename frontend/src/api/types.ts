@@ -1,6 +1,5 @@
 export type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
 export type QuestionSection = 'Kanji' | 'Vocabulary' | 'Grammar' | 'Reading'
-export type ReviewRating = 'Again' | 'Hard' | 'Good' | 'Easy'
 
 export interface PagedResult<T> {
   items: T[]
@@ -136,24 +135,20 @@ export interface MistakeAnswerResult {
 export interface Flashcard {
   id: number
   vocabulary: Vocabulary
-  repetitions: number
-  easeFactor: number
-  intervalDays: number
-  lapses: number
-  dueAt: string
+  /** Số lần ôn chọn "Chưa nhớ". */
+  forgotCount: number
   lastReviewedAt: string | null
   createdAt: string
   sourceQuestionId: number | null
   sourceExamId: number | null
-  previews: { rating: ReviewRating; dueAt: string }[]
 }
 
 export interface FlashcardStats {
+  /** Số thẻ còn phải nhớ (thẻ đã nhớ bị xoá). */
   total: number
-  dueNow: number
   new: number
-  learning: number
-  mature: number
+  /** Đã từng chọn "Chưa nhớ" (thẻ vẫn còn). */
+  forgotten: number
   reviewedToday: number
 }
 
@@ -190,25 +185,6 @@ export interface PracticeAnswerResult {
   wrongCount: number
   correctStreak: number
   mastered: boolean
-}
-
-// ---------- Từ mới ghi trong lúc làm đề ----------
-
-export interface WordNote {
-  id: number
-  text: string
-  questionId: number | null
-  attemptId: number | null
-  examId: number | null
-  examCode: string | null
-  examTitle: string | null
-  level: JlptLevel | null
-  questionOrder: number | null
-  /** Nội dung câu hỏi chứa từ. */
-  context: string | null
-  createdAt: string
-  processedAt: string | null
-  vocabularyId: number | null
 }
 
 export interface VocabularyImportResult {

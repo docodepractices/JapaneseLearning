@@ -22,6 +22,49 @@ export function Button({
   return <button {...props} className={`${base} ${VARIANT[variant]} ${className}`} />
 }
 
+/** Chữ trong `el` đang được bôi đen (người dùng kéo chuột để copy, không phải bấm). */
+function selectingIn(el: HTMLElement) {
+  const sel = window.getSelection()
+  return !!sel && !sel.isCollapsed && sel.toString().trim() !== '' && !!sel.anchorNode && el.contains(sel.anchorNode)
+}
+
+/**
+ * Vùng bấm được nhưng vẫn bôi đen/copy chữ được, kể cả khi bị khoá. Dùng thay `<button>` cho nội dung cần copy
+ * (đáp án, ô chữ, thẻ flashcard): trình duyệt không cho bôi đen chữ trong `<button>`, nhất là khi `disabled`.
+ * Kéo chuột bôi đen không tính là bấm. Khoá thì có `aria-disabled` (style bằng `aria-disabled:`).
+ */
+export function Pressable({
+  onPress,
+  disabled = false,
+  className = '',
+  children,
+}: {
+  onPress: () => void
+  disabled?: boolean
+  className?: string
+  children: ReactNode
+}) {
+  return (
+    <div
+      role="button"
+      tabIndex={disabled ? -1 : 0}
+      aria-disabled={disabled || undefined}
+      onClick={(e) => {
+        if (!disabled && !selectingIn(e.currentTarget)) onPress()
+      }}
+      onKeyDown={(e) => {
+        if (disabled || e.target !== e.currentTarget || (e.key !== 'Enter' && e.key !== ' ')) return
+        e.preventDefault()
+        e.stopPropagation()
+        onPress()
+      }}
+      className={`select-text ${disabled ? '' : 'cursor-pointer'} ${className}`}
+    >
+      {children}
+    </div>
+  )
+}
+
 export function LinkButton({
   to,
   variant = 'primary',
