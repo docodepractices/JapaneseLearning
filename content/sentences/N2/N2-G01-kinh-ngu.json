@@ -1,0 +1,113 @@
+{
+  "code": "N2-G01",
+  "level": "N2",
+  "kind": "Conversation",
+  "difficulty": "Hard",
+  "title": "Kính ngữ trong công việc",
+  "description": "Tôn kính ngữ và khiêm nhường ngữ với khách hàng, đối tác. Ô nhiễu là những lỗi kính ngữ người Việt hay mắc (ご利用できます, gọi sếp mình là 社長 với khách…).",
+  "items": [
+    {
+      "context": "受付：お名前をうかがってもよろしいですか。",
+      "contextMeaning": "Cho phép tôi hỏi tên quý khách được không ạ?",
+      "meaning": "Tôi là Lê, ở công ty ABC ạ.",
+      "chunks": ["ABC社の", "レと", "申します。"],
+      "distractors": ["おっしゃいます。"],
+      "reading": "エービーシーしゃの レと もうします。",
+      "grammar": "〜と申します",
+      "note": "Tự giới thiệu: 申します (khiêm nhường của 言う). おっしゃる là tôn kính ngữ, không dùng cho bản thân."
+    },
+    {
+      "context": "客：この商品、使い方がよくわからないんですが。",
+      "contextMeaning": "Tôi không rõ cách dùng sản phẩm này lắm.",
+      "meaning": "Vậy để tôi giải thích cách sử dụng ạ.",
+      "chunks": ["では、", "使い方を", "ご説明", "いたします。"],
+      "distractors": ["なさいます。"],
+      "reading": "では、つかいかたを ごせつめい いたします。",
+      "grammar": "ご + N + いたします",
+      "note": "Hành động của mình làm cho khách: ご説明いたします (khiêm nhường). なさる là tôn kính ngữ của する, chỉ dùng cho hành động của khách."
+    },
+    {
+      "context": "部長：明日の会議の資料、もう見た？",
+      "contextMeaning": "Cậu xem tài liệu họp ngày mai chưa?",
+      "meaning": "Dạ, tôi đã xem rồi ạ.",
+      "chunks": ["はい、", "もう", "拝見", "しました。"],
+      "distractors": ["ご覧に"],
+      "reading": "はい、もう はいけん しました。",
+      "grammar": "拝見する (khiêm nhường của 見る)",
+      "note": "Mình xem thì dùng 拝見する. ご覧になる là tôn kính ngữ (người khác xem)."
+    },
+    {
+      "context": "取引先：資料をお送りいただけますか。",
+      "contextMeaning": "Anh có thể gửi tài liệu cho chúng tôi được không?",
+      "meaning": "Vâng ạ. Tôi sẽ gửi ngay bằng email.",
+      "chunks": ["かしこまりました。", "すぐに", "メールで", "お送りします。"],
+      "alternatives": [["かしこまりました。", "メールで", "すぐに", "お送りします。"]],
+      "distractors": ["お送りになります。"],
+      "reading": "かしこまりました。すぐに メールで おおくりします。",
+      "grammar": "お + Vます + します",
+      "note": "お送りします là khiêm nhường (mình gửi). お送りになります là tôn kính (người khác gửi), sai đối tượng."
+    },
+    {
+      "context": "客：社長さんはいらっしゃいますか。",
+      "contextMeaning": "Giám đốc có ở đây không ạ?",
+      "meaning": "Rất xin lỗi, hiện giờ anh Tanaka đang đi ra ngoài ạ.",
+      "chunks": ["申し訳ございません。", "あいにく", "田中は", "ただいま", "外出しております。"],
+      "alternatives": [["申し訳ございません。", "あいにく", "ただいま", "田中は", "外出しております。"]],
+      "distractors": ["田中社長は"],
+      "reading": "もうしわけございません。あいにく たなかは ただいま がいしゅつしております。",
+      "grammar": "Ngoài – trong (ウチ・ソト)",
+      "note": "Nói với người ngoài công ty về sếp mình: gọi tên trống (田中は), không thêm 社長 hay さん, và dùng khiêm nhường ngữ 〜ております."
+    },
+    {
+      "context": "部長：この件、君はどう思う？",
+      "contextMeaning": "Về việc này, cậu nghĩ sao?",
+      "meaning": "Tôi nghĩ có lẽ nên hỏi ý kiến khách hàng thêm một lần nữa ạ.",
+      "chunks": ["お客様の", "ご意見を", "もう一度", "伺った", "ほうが", "よいかと思います。"],
+      "alternatives": [["もう一度", "お客様の", "ご意見を", "伺った", "ほうが", "よいかと思います。"]],
+      "distractors": ["お聞きになった"],
+      "reading": "おきゃくさまの ごいけんを もういちど うかがった ほうが よいかと おもいます。",
+      "grammar": "伺う / 〜たほうがよいかと思います",
+      "note": "Mình đi hỏi khách nên dùng khiêm nhường 伺う. 〜かと思います làm câu đề xuất mềm hơn. お聞きになる là tôn kính, sai chủ thể."
+    },
+    {
+      "context": "取引先：来週、お時間をいただけますか。",
+      "contextMeaning": "Tuần sau anh có thể dành chút thời gian không?",
+      "meaning": "Nếu là chiều thứ Tư thì tôi sắp xếp được ạ.",
+      "chunks": ["水曜日の", "午後", "でしたら", "都合が", "つきます。"],
+      "distractors": ["都合を"],
+      "reading": "すいようびの ごご でしたら つごうが つきます。",
+      "grammar": "都合がつく",
+      "note": "都合がつく = sắp xếp được thời gian (cụm cố định, trợ từ が). でしたら là なら lịch sự."
+    },
+    {
+      "context": "上司：お客様、何かおっしゃってた？",
+      "contextMeaning": "Khách hàng có nói gì không?",
+      "meaning": "Dạ, khách nói rằng tuần sau sẽ liên lạc lại ạ.",
+      "chunks": ["来週", "改めて", "ご連絡", "くださる", "とのことです。"],
+      "distractors": ["いたす"],
+      "reading": "らいしゅう あらためて ごれんらく くださる とのことです。",
+      "grammar": "ご〜くださる / 〜とのことです",
+      "note": "Khách liên lạc cho mình: tôn kính ご連絡くださる. とのことです = truyền đạt lại lời người khác. いたす là khiêm nhường, không dùng cho hành động của khách."
+    },
+    {
+      "context": "客：駐車場はありますか。",
+      "contextMeaning": "Ở đây có bãi đỗ xe không?",
+      "meaning": "Có ạ, quý khách có thể sử dụng bãi đỗ xe phía sau tòa nhà.",
+      "chunks": ["はい、", "建物の", "裏の", "駐車場を", "ご利用いただけます。"],
+      "distractors": ["ご利用できます。"],
+      "reading": "はい、たてものの うらの ちゅうしゃじょうを ごりよう いただけます。",
+      "grammar": "ご〜いただけます",
+      "note": "ご利用できます là lỗi kính ngữ rất phổ biến (ご〜する là khiêm nhường, không dùng cho khách). Đúng: ご利用いただけます hoặc ご利用になれます."
+    },
+    {
+      "context": "部長：例の件、先方に伝えておいてくれた？",
+      "contextMeaning": "Chuyện đó cậu đã báo cho bên kia chưa?",
+      "meaning": "Xin lỗi, tôi vẫn chưa báo ạ. Tôi sẽ liên lạc ngay.",
+      "chunks": ["申し訳ありません、", "まだ", "お伝えして", "おりません。", "すぐに", "連絡いたします。"],
+      "distractors": ["お伝えになって"],
+      "reading": "もうしわけありません、まだ おつたえして おりません。すぐに れんらくいたします。",
+      "grammar": "お〜する / 〜ておりません",
+      "note": "Hành động của mình: お伝えする (khiêm nhường) + おりません (khiêm nhường của いません). お伝えになる là tôn kính, sai chủ thể."
+    }
+  ]
+}

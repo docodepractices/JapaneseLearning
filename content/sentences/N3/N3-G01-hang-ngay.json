@@ -1,0 +1,111 @@
+{
+  "code": "N3-G01",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Easy",
+  "title": "Hội thoại hằng ngày với bạn bè",
+  "description": "Văn nói thân mật (thể thường, 〜ちゃった, 〜んだ). Ô nhiễu chủ yếu là dạng lịch sự lẫn vào hoặc động từ dễ nhầm.",
+  "items": [
+    {
+      "context": "A：週末、何してたの？",
+      "contextMeaning": "Cuối tuần cậu làm gì thế?",
+      "meaning": "Mình ở nhà xem phim suốt.",
+      "chunks": ["ずっと", "家で", "映画を", "見てた。"],
+      "alternatives": [["家で", "ずっと", "映画を", "見てた。"]],
+      "distractors": ["見ました。"],
+      "reading": "ずっと いえで えいがを みてた。",
+      "grammar": "〜てた (= 〜ていた, văn nói)",
+      "note": "Bạn bè hỏi bằng thể thường (〜の？) thì trả lời bằng thể thường. 見ました là thể lịch sự, lệch văn phong. 見てた là dạng rút gọn của 見ていた."
+    },
+    {
+      "context": "A：このケーキ、食べてもいい？",
+      "contextMeaning": "Cái bánh này mình ăn được không?",
+      "meaning": "Ừ, mình để sẵn phần của cậu rồi đó.",
+      "chunks": ["うん、", "君の", "分も", "取っておいたよ。"],
+      "distractors": ["取っておきました。"],
+      "reading": "うん、きみの ぶんも とっておいたよ。",
+      "grammar": "〜ておく (làm sẵn)",
+      "note": "取っておく = để dành sẵn. Câu thân mật kết thúc bằng よ; 取っておきました là thể lịch sự, không hợp với うん."
+    },
+    {
+      "context": "A：駅まで遠い？",
+      "contextMeaning": "Ra ga có xa không?",
+      "meaning": "Không đâu, đi bộ chừng 5 phút thôi.",
+      "chunks": ["ううん、", "歩いて", "5分ぐらい", "だよ。"],
+      "distractors": ["です。"],
+      "reading": "ううん、あるいて ごふんぐらい だよ。",
+      "grammar": "N + だよ",
+      "note": "ううん = không (thân mật). Danh từ cuối câu thân mật dùng だ/だよ; です đi với はい/いいえ."
+    },
+    {
+      "context": "A：明日の飲み会、来られる？",
+      "contextMeaning": "Tiệc nhậu ngày mai cậu đến được không?",
+      "meaning": "Xin lỗi, mai mình có việc bận nên không đi được.",
+      "chunks": ["ごめん、", "明日は", "用事が", "あって", "行けないんだ。"],
+      "distractors": ["行かないんだ。"],
+      "reading": "ごめん、あしたは ようじが あって いけないんだ。",
+      "grammar": "〜て (lý do) + 〜んだ",
+      "note": "行けない = không thể đi (vì hoàn cảnh); 行かない = không đi (do mình không muốn), nghe như từ chối thẳng. 〜んだ dùng để giải thích lý do."
+    },
+    {
+      "context": "A：顔色が悪いけど、大丈夫？",
+      "contextMeaning": "Sắc mặt cậu kém quá, không sao chứ?",
+      "meaning": "Hình như mình hơi bị cảm.",
+      "chunks": ["ちょっと", "風邪を", "ひいた", "みたい。"],
+      "distractors": ["そう。"],
+      "reading": "ちょっと かぜを ひいた みたい。",
+      "grammar": "〜みたい (hình như)",
+      "note": "みたい = có vẻ, hình như (phán đoán từ cảm giác của mình). ひいたそう là \"nghe nói (ai đó) bị cảm\", không dùng cho bản thân."
+    },
+    {
+      "context": "A：この服、どう？",
+      "contextMeaning": "Bộ đồ này thế nào?",
+      "meaning": "Hợp với cậu lắm. Màu cũng đẹp nữa.",
+      "chunks": ["すごく", "似合ってる。", "色も", "きれいだね。"],
+      "distractors": ["似てる。"],
+      "reading": "すごく にあってる。いろも きれいだね。",
+      "grammar": "似合う (hợp)",
+      "note": "似合う = hợp, vừa với người mặc. 似ている = giống (ai/cái gì), không dùng để khen quần áo."
+    },
+    {
+      "context": "A：宿題、もう終わった？",
+      "contextMeaning": "Bài tập xong chưa?",
+      "meaning": "Chưa. Vẫn còn một nửa.",
+      "chunks": ["まだ。", "あと", "半分", "残ってる。"],
+      "distractors": ["残してる。"],
+      "reading": "まだ。あと はんぶん のこってる。",
+      "grammar": "自動詞 残る",
+      "note": "残る (tự động từ) = còn lại. 残す (tha động từ) = để lại, cần を và chủ thể cố ý."
+    },
+    {
+      "context": "A：どうして遅れたの？",
+      "contextMeaning": "Sao cậu đến muộn thế?",
+      "meaning": "Tàu bị dừng vì tai nạn đấy.",
+      "chunks": ["事故で", "電車が", "止まっちゃった", "んだ。"],
+      "distractors": ["止めちゃった"],
+      "reading": "じこで でんしゃが とまっちゃった んだ。",
+      "grammar": "〜ちゃった (= 〜てしまった)",
+      "note": "電車が止まる (tự động từ). 止める là tha động từ (ai đó dừng tàu lại). 〜ちゃった là dạng nói của 〜てしまった; 〜んだ để giải thích."
+    },
+    {
+      "context": "A：映画、面白かった？",
+      "contextMeaning": "Phim có hay không?",
+      "meaning": "Ừm… không hay như mình tưởng.",
+      "chunks": ["うーん、", "思った", "ほど", "面白くなかった。"],
+      "distractors": ["ばかり"],
+      "reading": "うーん、おもった ほど おもしろくなかった。",
+      "grammar": "〜ほど〜ない",
+      "note": "AほどBない = không B bằng A. 思ったほど〜ない = không… như đã nghĩ."
+    },
+    {
+      "context": "A：先に帰ってもいい？",
+      "contextMeaning": "Mình về trước được không?",
+      "meaning": "Được mà. Mình dọn dẹp xong rồi mới về.",
+      "chunks": ["いいよ。", "私は", "片付けて", "から", "帰る。"],
+      "distractors": ["帰って"],
+      "reading": "いいよ。わたしは かたづけて から かえる。",
+      "grammar": "〜てから",
+      "note": "Vてから = sau khi làm V rồi mới…. Câu kết thúc bằng thể từ điển 帰る (thân mật)."
+    }
+  ]
+}

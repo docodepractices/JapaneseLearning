@@ -9,8 +9,11 @@ content/
 ├── exams/
 │   ├── N5/ N4/ N3/ N2/ N1/
 │   │   └── N2-0001-tong-hop.json     ← tên file bắt đầu bằng mã đề
-└── vocabularies/
-    └── 2026-12-09-n2-0001.json        ← mỗi lần thêm từ là một file
+├── vocabularies/
+│   └── 2026-12-09-n2-0001.json        ← mỗi lần thêm từ là một file
+└── sentences/
+    └── N5/ N4/ N3/ N2/ N1/
+        └── N3-G01-hang-ngay.json      ← mỗi file một bộ câu ghép
 ```
 
 ## Đề thi — `exams/Nx/Nx-xxxx-ten-ngan.json`
@@ -56,5 +59,57 @@ content/
 ```
 Khi đồng bộ: từ được thêm hoặc cập nhật (khoá theo term + reading). Chỉ từ **mới xuất hiện trong DB** mới được
 tạo flashcard, nên thẻ bạn đã chủ động gỡ sẽ không bị thêm lại.
+
+## Bộ câu ghép — `sentences/Nx/Nx-Knn-ten-ngan.json`
+Dùng cho tab **Ghép câu**. Mỗi file là **một bộ**, chơi trọn bộ để không lặp lại câu đã làm.
+Mã bộ `Nx-Knn`: cấp độ + chữ cái loại + số thứ tự 2 chữ số trong cùng cấp và loại (vd `N3-G01`, `N3-J02`).
+Tên file bắt đầu bằng mã, thư mục = `level`.
+
+| `kind` | Chữ | Người học thấy | Bắt buộc |
+|---|---|---|---|
+| `Conversation` (giao tiếp) | G | câu của người kia (`context`) + nghĩa câu đáp | `context` |
+| `Jlpt` (文の文法2 ★) | J | `prefix` ＿ ＿ ★ ＿ `suffix`, nghĩa bị ẩn | đúng 4 `chunks`, `star` 0–3, `prefix`/`suffix`; **không** `distractors`/`alternatives` |
+| `Pattern` (mẫu câu) | M | nghĩa tiếng Việt, ghép cả câu | — |
+
+`difficulty` (`Easy` | `Medium` | `Hard`) do người soạn đánh giá cho cả bộ, **không chỉ theo độ dài**:
+- ngữ pháp: mẫu cơ bản của cấp đó → mẫu hay ra đề, nhiều mẫu lồng nhau, mệnh đề bổ nghĩa danh từ;
+- văn phong (bộ giao tiếp): thân mật → lịch sự → kính ngữ;
+- độ dài và mức dễ đặt nhầm chỗ của các ô. Dạng JLPT ★ là phần khó nhất của đề thi nên tối thiểu `Medium`.
+
+```json
+{
+  "code": "N3-J01",
+  "level": "N3",
+  "kind": "Jlpt",
+  "difficulty": "Medium",
+  "title": "Sắp xếp câu ★ – bộ 1",
+  "description": "…",
+  "items": [
+    {
+      "meaning": "Trong lúc đang gọi điện thì tàu đã đến mất.",
+      "prefix": "電話を",
+      "chunks": ["している", "うちに", "電車が", "来て"],
+      "suffix": "しまった。",
+      "star": 1,
+      "reading": "でんわを している うちに でんしゃが きて しまった。",
+      "grammar": "〜ているうちに",
+      "note": "giải thích tiếng Việt"
+    },
+    {
+      "context": "A：週末、何してたの？",
+      "contextMeaning": "Cuối tuần cậu làm gì thế?",
+      "meaning": "Mình ở nhà xem phim suốt.",
+      "chunks": ["ずっと", "家で", "映画を", "見てた。"],
+      "alternatives": [["家で", "ずっと", "映画を", "見てた。"]],
+      "distractors": ["見ました。"]
+    }
+  ]
+}
+```
+(ví dụ thứ hai là một câu của bộ `Conversation`, ghép chung chỉ để minh hoạ các trường)
+- `chunks`: các ô theo thứ tự đúng (2–14 ô); dấu câu dính vào ô trước. Câu đầy đủ = `prefix` + các ô + `suffix`, là khoá duy nhất.
+- `alternatives`: thứ tự khác **cũng đúng**, mỗi cái là hoán vị của `chunks`. Thiếu thì người học bấm thứ tự đúng vẫn bị báo sai.
+- `distractors`: ô nhiễu (sai ngữ pháp, sai văn phong, sai nghĩa), không trùng ô đúng.
+- Khi đồng bộ: upsert bộ theo mã, câu theo nội dung; chuyển câu sang bộ khác vẫn giữ lịch sử. Câu/bộ không còn trong file nào bị xoá (kèm kết quả chơi). Sửa chữ trong câu = câu mới.
 
 `cd backend && dotnet test` kiểm tra định dạng mọi file trong thư mục này.

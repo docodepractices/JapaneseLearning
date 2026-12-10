@@ -1,0 +1,110 @@
+{
+  "code": "N3-J01",
+  "level": "N3",
+  "kind": "Jlpt",
+  "difficulty": "Medium",
+  "title": "Sắp xếp câu ★ – bộ 1",
+  "description": "Dạng 文の文法2: mỗi câu một mẫu ngữ pháp N3 cốt lõi, câu ngắn. Mẹo: tìm mẫu ngữ pháp trước, ghép các ô dính chặt với nó, rồi mới xếp phần còn lại.",
+  "items": [
+    {
+      "meaning": "Tôi nghĩ cuốn sách này hơi quá khó để cho trẻ con đọc.",
+      "prefix": "この本は",
+      "chunks": ["子どもに", "読ませる", "には", "少し"],
+      "suffix": "難しすぎると思う。",
+      "star": 1,
+      "reading": "このほんは こどもに よませる には すこし むずかしすぎると おもう。",
+      "grammar": "Vる + には (để mà)",
+      "note": "Vるには = để làm V thì…; trước には là động từ thể từ điển (読ませる), sau には là đánh giá (少し難しすぎる). 子どもに đi với thể sai khiến 読ませる."
+    },
+    {
+      "meaning": "Trong lúc đang gọi điện thì tàu đã đến mất.",
+      "prefix": "電話を",
+      "chunks": ["している", "うちに", "電車が", "来て"],
+      "suffix": "しまった。",
+      "star": 1,
+      "reading": "でんわを している うちに でんしゃが きて しまった。",
+      "grammar": "〜ているうちに",
+      "note": "Vているうちに = trong lúc đang V thì (việc khác xảy ra lúc nào không hay). 電話を phải đi ngay với している; 来て nối với しまった."
+    },
+    {
+      "meaning": "Cô ấy không chỉ nấu ăn giỏi mà hát cũng hay.",
+      "prefix": "彼女は",
+      "chunks": ["料理が", "上手な", "だけで", "なく"],
+      "suffix": "、歌もうまい。",
+      "star": 2,
+      "reading": "かのじょは りょうりが じょうずな だけで なく、うたも うまい。",
+      "grammar": "〜だけでなく〜も",
+      "note": "AだけでなくBも = không chỉ A mà cả B. Tính từ đuôi な giữ な trước だけ (上手なだけ). も trong 歌も là dấu hiệu nhận ra mẫu này."
+    },
+    {
+      "meaning": "Thuốc này hãy cố gắng uống sau bữa ăn.",
+      "prefix": "この薬は",
+      "chunks": ["食事の", "後に", "飲む", "ように"],
+      "suffix": "してください。",
+      "star": 3,
+      "reading": "このくすりは しょくじの あとに のむ ように してください。",
+      "grammar": "Vる + ようにする",
+      "note": "Vるようにしてください = hãy cố gắng (tạo thói quen) làm V. ように đứng ngay trước して; 食事の後に bổ nghĩa cho 飲む."
+    },
+    {
+      "meaning": "Nghe nói ngày mai trời mưa nên mang ô theo thôi.",
+      "prefix": "明日は",
+      "chunks": ["雨が", "降る", "そうなので", "傘を"],
+      "suffix": "持っていこう。",
+      "star": 0,
+      "reading": "あしたは あめが ふる そうなので かさを もっていこう。",
+      "grammar": "Thể thường + そうだ (nghe nói)",
+      "note": "降るそうだ = nghe nói sẽ mưa (truyền đạt), khác 降りそうだ (trông có vẻ sắp mưa). Ô 傘を phải đứng ngay trước 持っていこう."
+    },
+    {
+      "meaning": "Tôi đã thái rau đúng như mẹ dặn, vậy mà vẫn không làm ngon được.",
+      "prefix": "母に",
+      "chunks": ["言われた", "とおりに", "野菜を", "切った"],
+      "suffix": "のに、うまくできなかった。",
+      "star": 1,
+      "reading": "ははに いわれた とおりに やさいを きった のに、うまく できなかった。",
+      "grammar": "Vた + とおりに",
+      "note": "Vたとおりに = đúng như đã V. 母に đi với bị động 言われた (được mẹ dặn). 切った đứng trước のに."
+    },
+    {
+      "meaning": "Anh ta miệng thì nói bận, vậy mà ngày nào cũng chơi game.",
+      "prefix": "彼は",
+      "chunks": ["忙しい", "と", "言い", "ながら"],
+      "suffix": "、毎日ゲームをしている。",
+      "star": 3,
+      "reading": "かれは いそがしい と いい ながら、まいにち ゲームを している。",
+      "grammar": "Vます + ながら (dù… nhưng)",
+      "note": "ながら ở đây mang nghĩa trái ngược: tuy nói… nhưng. と là trợ từ trích dẫn, đi sau nội dung 忙しい và trước 言い."
+    },
+    {
+      "meaning": "Bài này khó quá, tôi nghĩ mình không giải được.",
+      "prefix": "この問題は難しくて、",
+      "chunks": ["私には", "解け", "そうに", "ない"],
+      "suffix": "と思う。",
+      "star": 2,
+      "reading": "このもんだいは むずかしくて、わたしには とけ そうに ない と おもう。",
+      "grammar": "Vます + そうにない",
+      "note": "Vそうにない = có vẻ không thể V. 解け là thể khả năng 解ける bỏ る. 私には = đối với tôi."
+    },
+    {
+      "meaning": "Đúng lúc tôi đang chuẩn bị đi du lịch thì bạn gọi điện tới.",
+      "prefix": "旅行の",
+      "chunks": ["準備を", "している", "ところへ", "友達から"],
+      "suffix": "電話がかかってきた。",
+      "star": 2,
+      "reading": "りょこうの じゅんびを している ところへ ともだちから でんわが かかってきた。",
+      "grammar": "〜ているところへ",
+      "note": "Vているところへ/に = đúng lúc đang V thì (có người/việc đến). 旅行の bổ nghĩa cho 準備; 友達から đi với 電話がかかってきた."
+    },
+    {
+      "meaning": "Nhờ thầy dạy cho mà tôi đã thi đỗ.",
+      "prefix": "先生が",
+      "chunks": ["教えて", "くださった", "おかげで", "試験に"],
+      "suffix": "合格できました。",
+      "star": 0,
+      "reading": "せんせいが おしえて くださった おかげで しけんに ごうかく できました。",
+      "grammar": "〜てくださったおかげで",
+      "note": "〜てくださる = (người trên) làm cho mình. おかげで = nhờ. 試験に đi với 合格する."
+    }
+  ]
+}

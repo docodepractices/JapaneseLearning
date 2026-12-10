@@ -1,0 +1,100 @@
+{
+  "code": "N3-M01",
+  "level": "N3",
+  "kind": "Pattern",
+  "difficulty": "Medium",
+  "title": "Mẫu câu ngữ pháp 1",
+  "description": "Ghép cả câu tiếng Nhật từ nghĩa tiếng Việt, luyện các mẫu ngữ pháp thường gặp.",
+  "items": [
+    {
+      "meaning": "Trời có vẻ sắp mưa.",
+      "chunks": ["雨が","降り","そうだ。"],
+      "distractors": ["降る"],
+      "reading": "あめが ふり そうだ。",
+      "grammar": "V(ます) + そうだ (dáng vẻ)",
+      "note": "V bỏ ます + そうだ = có vẻ sắp… (nhìn thấy). V thể từ điển + そうだ lại là \"nghe nói\"."
+    },
+    {
+      "meaning": "Nhờ uống thuốc mà đã hạ sốt.",
+      "chunks": ["薬を","飲んだ","おかげで、","熱が下がった。"],
+      "distractors": ["せいで、"],
+      "reading": "くすりを のんだ おかげで、ねつが さがった。",
+      "grammar": "〜おかげで",
+      "note": "おかげで: nhờ… (kết quả tốt). せいで: tại vì… (kết quả xấu)."
+    },
+    {
+      "meaning": "Tôi đã lắp ráp theo đúng sách hướng dẫn.",
+      "chunks": ["説明書の","とおりに","組み立てた。"],
+      "distractors": ["ように"],
+      "reading": "せつめいしょの とおりに くみたてた。",
+      "grammar": "N の とおりに",
+      "note": "とおりに = làm đúng y như (chỉ dẫn, lời nói, bản vẽ)."
+    },
+    {
+      "meaning": "Hãy về trước khi trời tối.",
+      "chunks": ["暗く","ならない","うちに","帰ろう。"],
+      "distractors": ["なる"],
+      "reading": "くらく ならない うちに かえろう。",
+      "grammar": "〜ないうちに",
+      "note": "〜ないうちに = trong lúc chưa… (làm trước khi tình huống xấu xảy ra)."
+    },
+    {
+      "meaning": "Tiếng Nhật của tôi đã dần giỏi lên.",
+      "chunks": ["日本語が","上手に","なって","きた。"],
+      "distractors": ["いった。"],
+      "reading": "にほんごが じょうずに なって きた。",
+      "grammar": "〜てきた",
+      "note": "〜てくる: thay đổi diễn ra từ trước đến hiện tại. 〜ていく: thay đổi từ nay về sau."
+    },
+    {
+      "meaning": "Bị anh ấy nhờ nên tôi không thể từ chối.",
+      "chunks": ["彼に","頼まれて","断れなかった。"],
+      "distractors": ["頼んで"],
+      "reading": "かれに たのまれて ことわれなかった。",
+      "grammar": "受身 + て (nguyên nhân)",
+      "note": "頼まれる = bị/được nhờ; thể て nêu lý do cho vế sau."
+    },
+    {
+      "meaning": "Quán này rẻ mà lại ngon (so với giá).",
+      "chunks": ["この","店は","安い","わりに","おいしい。"],
+      "distractors": ["くせに"],
+      "reading": "この みせは やすい わりに おいしい。",
+      "grammar": "〜わりに",
+      "note": "わりに = so với… thì (khác với dự đoán). くせに mang ý chê trách người."
+    },
+    {
+      "meaning": "Bận đến mức không có cả thời gian ăn trưa.",
+      "chunks": ["忙しくて、","昼ご飯を","食べる","暇も","ない。"],
+      "distractors": ["食べた"],
+      "reading": "いそがしくて、ひるごはんを たべる ひまも ない。",
+      "grammar": "V る + 暇もない",
+      "note": "暇もない = không có cả thời gian để… (nhấn mạnh sự bận rộn)."
+    },
+    {
+      "meaning": "Hồi nhỏ tôi hay bơi ở con sông này.",
+      "chunks": ["子供の","ころ、","よく","この川で","泳いだ","ものだ。"],
+      "alternatives": [["子供の","ころ、","この川で","よく","泳いだ","ものだ。"]],
+      "distractors": ["ことだ。"],
+      "reading": "こどもの ころ、よく このかわで およいだ ものだ。",
+      "grammar": "〜たものだ",
+      "note": "V た + ものだ: hồi tưởng thói quen trong quá khứ (hay… lắm)."
+    },
+    {
+      "meaning": "Mỗi lần đi công tác, bố lại mua quà về.",
+      "chunks": ["父は","出張の","たびに","お土産を","買って","くる。"],
+      "alternatives": [["出張の","たびに","父は","お土産を","買って","くる。"]],
+      "distractors": ["うちに"],
+      "reading": "ちちは しゅっちょうの たびに おみやげを かって くる。",
+      "grammar": "N の たびに",
+      "note": "たびに = mỗi lần… thì đều…"
+    },
+    {
+      "meaning": "Đã bị cảm, lại còn làm mất cả ví.",
+      "chunks": ["風邪を","ひいた","上に、","財布まで","なくして","しまった。"],
+      "distractors": ["うちに、"],
+      "reading": "かぜを ひいた うえに、さいふまで なくして しまった。",
+      "grammar": "〜上に",
+      "note": "上に = không những… mà còn… (cộng thêm cùng chiều, ở đây là chuyện xui)."
+    }
+  ]
+}

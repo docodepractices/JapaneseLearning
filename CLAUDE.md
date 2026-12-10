@@ -16,6 +16,10 @@ App học tiếng Nhật cá nhân (luyện đề JLPT + flashcard). Người d�
   Lịch sử làm bài (Tổng quan + trang đề, component `AttemptHistoryItem`) hiện % = (đúng lần đầu + đã sửa) / tổng; bấm vào → sửa câu sai; đủ thì hiện "100% ✓". Không có thẻ nhắc "còn câu sai chưa sửa" riêng.
 - **Ôn câu sai theo lịch sử** (`/practice`): đã **ẩn khỏi giao diện** theo yêu cầu (không có trên menu và trang Tổng quan); backend + trang vẫn giữ, đừng thêm lại lối vào nếu người dùng không yêu cầu.
 - **Không** hiện furigana/hiragana trên đề thi. Mặt sau flashcard: từ có Kanji → kana, romaji, Hán Việt, nghĩa; từ chỉ có kana → nghĩa là chính; katakana ngoại lai → thêm từ gốc (`origin`, mặc định tiếng Anh).
+- **Ghép câu** (`/sentences`, tab "Ghép câu"): bấm ô chữ theo thứ tự tạo câu tiếng Nhật. Bấm sai → ô rung đỏ, báo sai, tính 1 lỗi, chọn tiếp; gợi ý ô tiếp theo cũng tính 1 lỗi.
+  - **Chơi theo bộ** (mã `Nx-Knn`, như đề thi) để không làm đi làm lại: danh sách hiện Chưa làm / Làm tiếp x/y / Xong (số câu không sai, còn sai); trong bộ: làm tiếp câu chưa chơi, ôn câu lần gần nhất còn sai, làm lại cả bộ.
+  - Hai trọng tâm người dùng yêu cầu: **giao tiếp** (bộ G: ghép câu đáp cho câu của người kia, chú ý văn phong thân mật/lịch sự/kính ngữ) và **JLPT 文の文法2 ★** (bộ J: đúng dạng đề, 4 ô, một ô ★, nghĩa ẩn). Ngoài ra bộ M (mẫu câu) là các câu soạn trước khi chia bộ.
+  - Độ khó (Dễ/Vừa/Khó) **do Claude đánh giá cho từng bộ**, không chỉ theo độ dài mà chủ yếu theo ngữ pháp dùng trong đề thi và văn phong (xem `content/README.md`). Cấp mặc định **N3**.
 - Chưa làm phần nghe (聴解). Đề mẫu: mới có 1 đề N5 (11 câu), sẽ thêm sau.
 
 ## Quy trình khi người dùng nhờ qua chat
@@ -42,6 +46,16 @@ Người dùng có thể nhờ soạn đề, hoặc gửi đề tìm được �
 3. Chạy `cd backend && dotnet test`: `ContentFilesTests` kiểm tra định dạng, mã đề, tên file.
 4. Gọi `POST /api/admin/content/sync` và kiểm tra `examsImported` có mã mới, `errors` rỗng.
 5. Muốn sửa một đề đã nhập: sửa file, nhờ người dùng xoá đề đó trong app (mất lịch sử làm đề đó), rồi đồng bộ lại.
+
+### Soạn câu cho trò Ghép câu
+1. Tạo file bộ mới `content/sentences/Nx/Nx-Knn-ten-ngan.json` (định dạng, loại G/J/M, tiêu chí độ khó: `content/README.md`); số thứ tự = số lớn nhất của cùng cấp + loại cộng 1. Mỗi bộ ~10 câu. Không thêm câu vào bộ người dùng đã làm xong — tạo bộ mới.
+   - Bộ G: `context` là câu tự nhiên của người kia (có ghi vai: 課長：, 客：, A：), câu đáp đúng văn phong; ô nhiễu nhắm vào lỗi văn phong/kính ngữ.
+   - Bộ J: viết sát đề thật — 4 ô chỉ xếp được **một** thứ tự đúng (kiểm tra kỹ trạng từ, chủ ngữ có thể đảo chỗ không), `star` rải đều 0–3, `note` nêu mẹo tìm thứ tự.
+2. Câu phải tự nhiên, chỉ có một nghĩa khớp với `meaning`. Chia ô theo cụm (文節), trợ từ dính vào từ trước.
+   **Liệt kê đủ `alternatives`** cho mọi thứ tự khác cũng tự nhiên (vd đảo chủ đề/thời gian); câu quá tự do trật tự thì chọn câu khác.
+   `distractors` (0–2 ô): dạng sai ngữ pháp hoặc mẫu dễ nhầm (おかげで↔せいで), không được là cách nói cũng đúng nghĩa.
+   Có `reading`, `grammar`, `note` (tiếng Việt, giải thích mẫu ngữ pháp và vì sao ô nhiễu sai).
+3. `cd backend && dotnet test`, rồi `POST /api/admin/content/sync` và kiểm tra `sentences` + `errors` rỗng.
 
 ### Thêm từ mới vào flashcard
 Người dùng ghi từ trong lúc làm đề (bôi đen hoặc gõ vào ô "Từ mới" dưới câu hỏi), rồi bấm "Copy … gửi Claude"
@@ -83,6 +97,7 @@ Cấu trúc theo feature: `src/JapaneseLearning.Api/{Domain,Data,Common,Features
 - `Features/Vocabularies`: CRUD + tìm kiếm. `Vocabulary.SearchText` = romaji + Hán Việt + nghĩa + origin đã bỏ dấu, tự cập nhật trong `AppDbContext.SaveChanges*`.
 - `Features/Admin`: import/export đề JSON; `ContentSyncService` + `POST api/admin/content/sync` đồng bộ `content/` → DB (chạy cả lúc khởi động trong `DbSeeder`). Đề trùng mã thì bỏ qua; từ vựng upsert, chỉ tạo thẻ cho từ mới; file lỗi chỉ báo lỗi, không chặn.
 - `Features/Vocabularies/VocabularyUpserter`: upsert từ vựng theo (Term, Reading), trường null giữ giá trị cũ (dùng chung cho nhập đề và nhập từ).
+- `Features/Sentences`: trò ghép câu. `SentenceSet` (mã, loại, độ khó) → `Sentence` (+`SentenceResult` mỗi lần ghép xong), đồng bộ từ `content/sentences/` qua `SentenceImportService` (bộ upsert theo `Code`, câu theo `Text` = prefix + chunks + suffix; xoá câu/bộ không còn trong file chỉ khi mọi file hợp lệ). `Alternatives` lưu jsonb. API: `GET api/sentence-sets?level`, `GET api/sentence-sets/{id}`, `POST api/sentences/{id}/results`.
 - `Features/NewWords`: `WordNote` (từ ghi trong lúc làm đề, gắn câu hỏi + lượt làm) và `POST api/vocabularies/import` (`VocabularyImportService`, dùng chung với đồng bộ).
 
 Quy ước:
@@ -101,7 +116,8 @@ Quy ước:
 - TS bật `erasableSyntaxOnly` → **không dùng `enum`**, dùng union string.
 - `src/api/`: `types.ts` (khớp DTO backend), `client.ts`, `hooks.ts` (query keys trong `keys`).
 - `src/components/`: `ui.tsx` (Button, Card có `tone`, Badge…), `QuestionView` (phím 1–4), `VocabularyPanel` (nút "+ Ghi nhớ"), `NewWordsBox` (ô ghi từ mới, bôi đen để thêm nhanh; Esc thoát ô nhập), `RichText` (`__x__` → gạch chân), `Layout`.
-- `src/pages/`: Home, ExamList, ExamDetail, Attempt, Result, Mistakes, Practice, Words, FlashcardReview, FlashcardList, Admin.
+- `src/pages/`: Home, ExamList, ExamDetail, Attempt, Result, Mistakes, Practice, Words, Sentences (danh sách bộ), SentenceSet (tổng quan + chơi một bộ), FlashcardReview, FlashcardList, Admin.
+- `lib/sentenceGame.ts`: logic thuần của trò ghép câu (xáo ô, kiểm tra ô tiếp theo theo mọi thứ tự hợp lệ, gợi ý).
 - Thiết kế: nền giấy `#faf8f4`, mực `#1c1a17`, màu nhấn đỏ son `shu` (`#c2410c`); font Be Vietnam Pro + Noto Sans JP. Text tiếng Nhật đặt `lang="ja"`.
 - Khi thêm DTO/trường mới ở backend, nhớ cập nhật `types.ts`, `AttemptMappings.ToVocabularyDto`, `FlashcardDto.Projection`, export trong `ExamImportService`.
 

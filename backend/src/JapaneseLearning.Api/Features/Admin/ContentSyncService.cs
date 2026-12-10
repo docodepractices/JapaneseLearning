@@ -2,6 +2,7 @@ using System.Text.Json;
 using JapaneseLearning.Api.Common;
 using JapaneseLearning.Api.Data;
 using JapaneseLearning.Api.Features.NewWords;
+using JapaneseLearning.Api.Features.Sentences;
 using Microsoft.EntityFrameworkCore;
 
 namespace JapaneseLearning.Api.Features.Admin;
@@ -17,6 +18,7 @@ public record ContentSyncResult(
     int VocabulariesCreated,
     int VocabulariesUpdated,
     int FlashcardsAdded,
+    SentenceSyncResult Sentences,
     IReadOnlyList<string> Errors);
 
 /// <summary>
@@ -26,6 +28,8 @@ public record ContentSyncResult(
 /// Đề chưa có mã trong DB sẽ được nhập; đề đã có thì bỏ qua (không ghi đè lịch sử làm bài).</item>
 /// <item><c>content/vocabularies/*.json</c> — định dạng <see cref="VocabularyImportRequest"/>. Upsert từ vựng;
 /// chỉ tạo flashcard cho từ mới xuất hiện trong DB.</item>
+/// <item><c>content/sentences/Nx/Nx-Knn-*.json</c> — định dạng <see cref="SentenceSetFile"/>, mỗi file một bộ câu ghép.
+/// Upsert bộ theo mã, câu theo câu tiếng Nhật; câu/bộ không còn trong file nào thì bị xoá (chỉ khi mọi file hợp lệ).</item>
 /// </list>
 /// File lỗi được báo trong <see cref="ContentSyncResult.Errors"/>, không chặn các file khác.
 /// </summary>
@@ -33,6 +37,7 @@ public class ContentSyncService(
     AppDbContext db,
     ExamImportService exams,
     VocabularyImportService vocabularies,
+    SentenceImportService sentences,
     IConfiguration config,
     IHostEnvironment env)
 {
@@ -43,7 +48,7 @@ public class ContentSyncService(
     {
         var root = Root;
         if (root is null || !Directory.Exists(root))
-            return new ContentSyncResult(null, [], 0, 0, 0, 0, 0, []);
+            return new ContentSyncResult(null, [], 0, 0, 0, 0, 0, new SentenceSyncResult(0, 0, 0, 0), []);
 
         var errors = new List<string>();
         var imported = new List<string>();
@@ -106,7 +111,52 @@ public class ContentSyncService(
             }
         }
 
-        return new ContentSyncResult(root, imported, unchanged, vocabFiles, created, updated, cards, errors);
+        var sentenceResult = await SyncSentencesAsync(root, errors, ct);
+
+        return new ContentSyncResult(root, imported, unchanged, vocabFiles, created, updated, cards, sentenceResult, errors);
+    }
+
+    private async Task<SentenceSyncResult> SyncSentencesAsync(string root, List<string> errors, CancellationToken ct)
+    {
+        var files = new List<(string, SentenceSetFile)>();
+        var allValid = true;
+        foreach (var file in Files(root, "sentences"))
+        {
+            var name = Path.GetRelativePath(root, file);
+            try
+            {
+                var req = await ReadAsync<SentenceSetFile>(file, ct);
+                var problems = ModelValidator.Validate(req).Concat(SentenceImportService.Validate(req)).ToList();
+                var folder = new DirectoryInfo(Path.GetDirectoryName(file)!).Name;
+                if (req.Level is { } level && level.ToString() != folder)
+                    problems.Add($"Level {level} không khớp thư mục {folder}.");
+                if (req.Code is { } code && !Path.GetFileName(file).StartsWith(code + "-"))
+                    problems.Add($"Tên file phải bắt đầu bằng mã bộ \"{code}-\".");
+                if (problems.Count > 0)
+                {
+                    allValid = false;
+                    errors.Add($"{name}: {string.Join("; ", problems)}");
+                    continue;
+                }
+                files.Add((name, req));
+            }
+            catch (Exception ex) when (ex is JsonException or IOException)
+            {
+                allValid = false;
+                errors.Add($"{name}: {ex.Message}");
+            }
+        }
+
+        try
+        {
+            return await sentences.SyncAsync(files, removeMissing: allValid, errors, ct);
+        }
+        catch (DbUpdateException ex)
+        {
+            db.ChangeTracker.Clear();
+            errors.Add($"sentences: {ex.Message}");
+            return new SentenceSyncResult(files.Count, 0, 0, 0);
+        }
     }
 
     private static IEnumerable<string> Files(string root, string folder)

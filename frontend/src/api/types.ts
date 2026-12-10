@@ -227,5 +227,56 @@ export interface ContentSyncResult {
   vocabulariesCreated: number
   vocabulariesUpdated: number
   flashcardsAdded: number
+  sentences: { sets: number; created: number; updated: number; removed: number }
   errors: string[]
+}
+
+// ---------- Ghép câu ----------
+
+/** Conversation = giao tiếp (G), Jlpt = sắp xếp câu ★ (J), Pattern = mẫu câu (M). */
+export type SentenceSetKind = 'Conversation' | 'Jlpt' | 'Pattern'
+/** Độ khó do người soạn đánh giá theo ngữ pháp, văn phong và độ dài. */
+export type SentenceDifficulty = 'Easy' | 'Medium' | 'Hard'
+
+export interface Sentence {
+  id: number
+  order: number
+  text: string
+  meaning: string
+  chunks: string[]
+  alternatives: string[][]
+  distractors: string[]
+  prefix: string | null
+  suffix: string | null
+  /** Vị trí ô ★ (dạng JLPT). */
+  star: number | null
+  context: string | null
+  contextMeaning: string | null
+  reading: string | null
+  grammar: string | null
+  note: string | null
+  playCount: number
+  lastMistakes: number | null
+}
+
+export interface SentenceSetSummary {
+  id: number
+  code: string
+  level: JlptLevel
+  kind: SentenceSetKind
+  difficulty: SentenceDifficulty
+  title: string
+  description: string | null
+  total: number
+  /** Đã ghép ít nhất một lần. */
+  played: number
+  /** Lần gần nhất không sai. */
+  perfect: number
+  /** Lần gần nhất còn sai. */
+  pending: number
+}
+
+export interface SentenceSetDetail {
+  set: SentenceSetSummary
+  sentences: Sentence[]
 }

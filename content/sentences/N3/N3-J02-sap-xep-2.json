@@ -1,0 +1,109 @@
+{
+  "code": "N3-J02",
+  "level": "N3",
+  "kind": "Jlpt",
+  "difficulty": "Hard",
+  "title": "Sắp xếp câu ★ – bộ 2",
+  "description": "Dạng 文の文法2 khó hơn: mẫu hay ra đề (〜からといって〜とは限らない, 〜てからでないと, 〜にしては…), mệnh đề bổ nghĩa danh từ, ô dễ đặt nhầm chỗ.",
+  "items": [
+    {
+      "meaning": "Không phải cứ giá đắt là chất lượng tốt.",
+      "chunks": ["値段が", "高い", "からといって", "品質が"],
+      "suffix": "いいとは限らない。",
+      "star": 2,
+      "reading": "ねだんが たかい からといって ひんしつが いいとは かぎらない。",
+      "grammar": "〜からといって〜とは限らない",
+      "note": "からといって = chỉ vì… mà; thường đi với とは限らない / わけではない ở cuối câu. 品質が là chủ ngữ của いい nên đứng cuối."
+    },
+    {
+      "meaning": "Đang giữa cuộc họp thì điện thoại reo lên, thật xấu hổ.",
+      "prefix": "会議の",
+      "chunks": ["最中に", "携帯電話が", "鳴り", "出して"],
+      "suffix": "、とても恥ずかしかった。",
+      "star": 1,
+      "reading": "かいぎの さいちゅうに けいたいでんわが なり だして、とても はずかしかった。",
+      "grammar": "Nの最中に / Vます + 出す",
+      "note": "最中に = đúng lúc đang giữa chừng. 鳴り出す = bắt đầu reo (Vます + 出す = bắt đầu đột ngột)."
+    },
+    {
+      "meaning": "Nhân tiện ra ga, tôi ghé bưu điện gửi thư rồi về.",
+      "prefix": "駅へ",
+      "chunks": ["行く", "ついでに", "郵便局に", "寄って"],
+      "suffix": "手紙を出してきた。",
+      "star": 3,
+      "reading": "えきへ いく ついでに ゆうびんきょくに よって てがみを だしてきた。",
+      "grammar": "Vる + ついでに",
+      "note": "ついでに = nhân tiện (làm A thì làm luôn B). 郵便局に寄る = ghé bưu điện; 寄って nối với 手紙を出してきた."
+    },
+    {
+      "meaning": "Căn hộ này xa ga vậy mà tiền thuê lại đắt.",
+      "prefix": "このアパートは",
+      "chunks": ["駅から", "遠い", "わりに", "家賃が"],
+      "suffix": "高い。",
+      "star": 1,
+      "reading": "このアパートは えきから とおい わりに やちんが たかい。",
+      "grammar": "〜わりに",
+      "note": "わりに = so với… thì (trái với dự đoán). 駅から đi với 遠い; 家賃が là chủ ngữ của 高い."
+    },
+    {
+      "meaning": "Tôi hối hận vì đáng lẽ nên đi bệnh viện sớm hơn.",
+      "prefix": "もっと",
+      "chunks": ["早く", "病院に", "行けば", "よかった"],
+      "suffix": "と後悔している。",
+      "star": 3,
+      "reading": "もっと はやく びょういんに いけば よかった と こうかい している。",
+      "grammar": "〜ばよかった",
+      "note": "Vばよかった = giá mà đã V (hối tiếc). もっと bổ nghĩa cho 早く nên phải đứng ngay trước nó."
+    },
+    {
+      "meaning": "Nghe nói nhà hàng này phải đặt trước rồi mới vào được.",
+      "prefix": "このレストランは",
+      "chunks": ["予約", "して", "からでないと", "入れない"],
+      "suffix": "そうだ。",
+      "star": 1,
+      "reading": "このレストランは よやく して からでないと はいれない そうだ。",
+      "grammar": "〜てからでないと〜ない",
+      "note": "Vてからでないと〜ない = nếu chưa V thì không thể…. Vế sau luôn là phủ định/khó khăn (入れない)."
+    },
+    {
+      "meaning": "Đứa em trai hồi nhỏ ghét rau, giờ đây ngày nào cũng làm salad.",
+      "prefix": "子どものころは",
+      "chunks": ["野菜が", "嫌いだった", "弟が", "今では"],
+      "suffix": "毎日サラダを作っている。",
+      "star": 2,
+      "reading": "こどもの ころは やさいが きらいだった おとうとが いまでは まいにち サラダを つくっている。",
+      "grammar": "Mệnh đề bổ nghĩa danh từ",
+      "note": "子どものころは野菜が嫌いだった là mệnh đề bổ nghĩa cho 弟. 今では đối lập với 子どものころは, đặt sau chủ ngữ 弟が."
+    },
+    {
+      "meaning": "Mỗi tối tôi đều cố viết nhật ký xong rồi mới đi ngủ.",
+      "prefix": "私は毎晩、",
+      "chunks": ["日記を", "書いて", "から", "寝る"],
+      "suffix": "ことにしている。",
+      "star": 0,
+      "reading": "わたしは まいばん、にっきを かいて から ねる ことに している。",
+      "grammar": "〜ことにしている",
+      "note": "Vることにしている = tự đặt quy tắc, thói quen cho mình. Vてから = sau khi V. 寝る đứng ngay trước ことにしている."
+    },
+    {
+      "meaning": "Không cần lo lắng đến thế đâu. Chắc chắn sẽ ổn thôi.",
+      "prefix": "そんなに",
+      "chunks": ["心配", "する", "ことは", "ない"],
+      "suffix": "よ。きっと大丈夫だ。",
+      "star": 1,
+      "reading": "そんなに しんぱい する ことは ない よ。きっと だいじょうぶだ。",
+      "grammar": "Vる + ことはない",
+      "note": "Vることはない = không cần phải V (khuyên nhủ, trấn an). そんなに đi với 心配する."
+    },
+    {
+      "meaning": "So với trận đấu đầu tiên thì tuyển thủ đó đã cố gắng rất tốt.",
+      "prefix": "あの選手は",
+      "chunks": ["初めての", "試合", "にしては", "よく"],
+      "suffix": "がんばった。",
+      "star": 2,
+      "reading": "あの せんしゅは はじめての しあい にしては よく がんばった。",
+      "grammar": "N + にしては",
+      "note": "にしては = so với (tiêu chuẩn thông thường của N) thì… (bất ngờ). よく bổ nghĩa cho がんばった nên đứng cuối."
+    }
+  ]
+}

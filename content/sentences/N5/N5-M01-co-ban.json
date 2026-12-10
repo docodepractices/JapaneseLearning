@@ -1,0 +1,61 @@
+{
+  "code": "N5-M01",
+  "level": "N5",
+  "kind": "Pattern",
+  "difficulty": "Easy",
+  "title": "Mẫu câu cơ bản 1",
+  "description": "Ghép cả câu tiếng Nhật từ nghĩa tiếng Việt, luyện các mẫu ngữ pháp thường gặp.",
+  "items": [
+    {
+      "meaning": "Mỗi sáng tôi uống cà phê.",
+      "chunks": ["私は","毎朝","コーヒーを","飲みます。"],
+      "alternatives": [["毎朝","私は","コーヒーを","飲みます。"]],
+      "distractors": ["コーヒーに"],
+      "reading": "わたしは まいあさ コーヒーを のみます。",
+      "grammar": "N を V ます",
+      "note": "Tân ngữ trực tiếp dùng trợ từ を."
+    },
+    {
+      "meaning": "Cái túi này rất đắt.",
+      "chunks": ["この","かばんは","とても","高いです。"],
+      "distractors": ["その"],
+      "reading": "この かばんは とても たかいです。",
+      "grammar": "この N は Adj です",
+      "note": "この = này (gần người nói), その = đó (gần người nghe)."
+    },
+    {
+      "meaning": "Trước nhà ga có một ngân hàng lớn.",
+      "chunks": ["駅の","前に","大きい","銀行が","あります。"],
+      "alternatives": [["大きい","銀行が","駅の","前に","あります。"]],
+      "distractors": ["います。"],
+      "reading": "えきの まえに おおきい ぎんこうが あります。",
+      "grammar": "N に N が あります",
+      "note": "Đồ vật, nơi chốn dùng あります; người, động vật dùng います."
+    },
+    {
+      "meaning": "Chủ nhật tôi đã đi xem phim cùng gia đình.",
+      "chunks": ["日曜日に","家族と","映画を","見に","行きました。"],
+      "alternatives": [["家族と","日曜日に","映画を","見に","行きました。"]],
+      "distractors": ["見て"],
+      "reading": "にちようびに かぞくと えいがを みに いきました。",
+      "grammar": "V(ます) に 行く",
+      "note": "Bỏ ます rồi thêm に 行く để nói mục đích đi: 見に行く = đi (để) xem."
+    },
+    {
+      "meaning": "Tiếng Nhật khó nhưng thú vị.",
+      "chunks": ["日本語は","難しいですが、","おもしろいです。"],
+      "distractors": ["難しくて、"],
+      "reading": "にほんごは むずかしいですが、おもしろいです。",
+      "grammar": "〜が (nhưng)",
+      "note": "が nối hai vế tương phản. 難しくて chỉ nối hai tính chất cùng chiều."
+    },
+    {
+      "meaning": "Anh Tanaka là người cao và hiền.",
+      "chunks": ["田中さんは","背が","高くて","優しい","人です。"],
+      "distractors": ["高い"],
+      "reading": "たなかさんは せが たかくて やさしい ひとです。",
+      "grammar": "Adj い → くて",
+      "note": "Nối hai tính từ đuôi い: bỏ い thêm くて (高い → 高くて)."
+    }
+  ]
+}

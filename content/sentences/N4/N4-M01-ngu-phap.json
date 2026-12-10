@@ -1,0 +1,109 @@
+{
+  "code": "N4-M01",
+  "level": "N4",
+  "kind": "Pattern",
+  "difficulty": "Easy",
+  "title": "Mẫu câu ngữ pháp N4",
+  "description": "Ghép cả câu tiếng Nhật từ nghĩa tiếng Việt, luyện các mẫu ngữ pháp thường gặp.",
+  "items": [
+    {
+      "meaning": "Cửa sổ đang mở.",
+      "chunks": ["窓が","開いて","います。"],
+      "distractors": ["開けて"],
+      "reading": "まどが あいて います。",
+      "grammar": "自動詞 + ている",
+      "note": "Tự động từ 開く + ている diễn tả trạng thái. 開ける là tha động từ, cần を."
+    },
+    {
+      "meaning": "Tôi đã được thầy xem bài tập cho.",
+      "chunks": ["先生に","宿題を","見て","もらいました。"],
+      "alternatives": [["宿題を","先生に","見て","もらいました。"]],
+      "distractors": ["くれました。"],
+      "reading": "せんせいに しゅくだいを みて もらいました。",
+      "grammar": "〜てもらう",
+      "note": "Người làm giúp đi với に + てもらう. てくれる thì người làm giúp là chủ ngữ (先生が)."
+    },
+    {
+      "meaning": "Ngày mai có thể sẽ mưa.",
+      "chunks": ["明日は","雨が","降る","かもしれません。"],
+      "distractors": ["降った"],
+      "reading": "あしたは あめが ふる かもしれません。",
+      "grammar": "〜かもしれない",
+      "note": "Phỏng đoán khả năng (khoảng 50%). Chuyện ngày mai nên dùng thể từ điển 降る."
+    },
+    {
+      "meaning": "Tôi lỡ ngủ mà không tắt đèn.",
+      "chunks": ["電気を","消さないで","寝て","しまいました。"],
+      "distractors": ["消さなくて"],
+      "reading": "でんきを けさないで ねて しまいました。",
+      "grammar": "〜ないで / 〜てしまう",
+      "note": "〜ないで = mà không làm…; 〜てしまう = lỡ làm (tiếc nuối)."
+    },
+    {
+      "meaning": "Khi đến ga thì hãy gọi điện cho tôi.",
+      "chunks": ["駅に","着いたら、","電話を","ください。"],
+      "distractors": ["着くと、"],
+      "reading": "えきに ついたら、でんわを ください。",
+      "grammar": "〜たら",
+      "note": "Vế sau là lời nhờ vả/yêu cầu thì dùng たら, không dùng と."
+    },
+    {
+      "meaning": "Tôi bị em trai ăn mất cái bánh.",
+      "chunks": ["弟に","ケーキを","食べられて","しまいました。"],
+      "alternatives": [["ケーキを","弟に","食べられて","しまいました。"]],
+      "distractors": ["食べさせて"],
+      "reading": "おとうとに ケーキを たべられて しまいました。",
+      "grammar": "受身 (bị động gây phiền)",
+      "note": "Bị động gián tiếp: người gây ra hành động đi với に, người nói chịu thiệt."
+    },
+    {
+      "meaning": "Mẹ bắt tôi dọn phòng.",
+      "chunks": ["母は","私に","部屋を","掃除させました。"],
+      "alternatives": [["母は","部屋を","私に","掃除させました。"]],
+      "distractors": ["掃除されました。"],
+      "reading": "ははは わたしに へやを そうじさせました。",
+      "grammar": "使役 (thể sai khiến)",
+      "note": "A は B に N を V(さ)せる = A bắt B làm gì."
+    },
+    {
+      "meaning": "Anh có thể chỉ cho tôi cách đọc chữ Hán này được không?",
+      "chunks": ["この","漢字の","読み方を","教えて","いただけませんか。"],
+      "distractors": ["あげませんか。"],
+      "reading": "この かんじの よみかたを おしえて いただけませんか。",
+      "grammar": "〜ていただけませんか",
+      "note": "Cách nhờ vả lịch sự. V(ます)+方 = cách làm."
+    },
+    {
+      "meaning": "Trước khi đi Nhật, bạn nên học thuộc hiragana.",
+      "chunks": ["日本へ","行く","前に、","ひらがなを","覚えた","ほうが","いいですよ。"],
+      "distractors": ["行った"],
+      "reading": "にほんへ いく まえに、ひらがなを おぼえた ほうが いいですよ。",
+      "grammar": "〜前に / 〜たほうがいい",
+      "note": "Trước 前に luôn là thể từ điển. Khuyên nên làm: thể た + ほうがいい."
+    },
+    {
+      "meaning": "Quyển sách mua hôm qua đã được đặt sẵn trên bàn.",
+      "chunks": ["昨日","買った","本は","机の","上に","置いて","あります。"],
+      "distractors": ["います。"],
+      "reading": "きのう かった ほんは つくえの うえに おいて あります。",
+      "grammar": "〜てある",
+      "note": "Tha động từ + てある: trạng thái do ai đó cố ý tạo ra và còn giữ nguyên."
+    },
+    {
+      "meaning": "Vì sức khỏe, tôi cố gắng đi bộ mỗi ngày.",
+      "chunks": ["健康の","ために、","毎日","歩く","ように","して","います。"],
+      "distractors": ["歩いて"],
+      "reading": "けんこうの ために、まいにち あるく ように して います。",
+      "grammar": "〜ために / 〜ようにしている",
+      "note": "N の ために = vì, để; V る ようにしている = cố gắng duy trì thói quen."
+    },
+    {
+      "meaning": "Nếu trời mưa thì trận đấu sẽ bị hủy.",
+      "chunks": ["雨が","降ったら、","試合は","中止に","なります。"],
+      "distractors": ["降ったり"],
+      "reading": "あめが ふったら、しあいは ちゅうしに なります。",
+      "grammar": "〜たら (điều kiện)",
+      "note": "〜たら = nếu/khi. 〜たり là liệt kê hành động, không dùng để nói điều kiện."
+    }
+  ]
+}

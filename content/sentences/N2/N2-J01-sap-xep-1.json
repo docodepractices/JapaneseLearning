@@ -1,0 +1,110 @@
+{
+  "code": "N2-J01",
+  "level": "N2",
+  "kind": "Jlpt",
+  "difficulty": "Hard",
+  "title": "Sắp xếp câu ★ – bộ 1",
+  "description": "Dạng 文の文法2 N2: mẫu ngữ pháp N2 hay ra đề (だけあって, 次第で, 〜て初めて, をめぐって…), có câu hai mẫu lồng nhau.",
+  "items": [
+    {
+      "meaning": "Anh ấy đúng là con trai giám đốc, kiến thức về kinh doanh rất phong phú.",
+      "prefix": "彼は",
+      "chunks": ["社長の", "息子", "だけあって", "経営の"],
+      "suffix": "知識が豊富だ。",
+      "star": 2,
+      "reading": "かれは しゃちょうの むすこ だけあって けいえいの ちしきが ほうふだ。",
+      "grammar": "〜だけあって",
+      "note": "だけあって = đúng là… nên (kết quả xứng với địa vị/nỗ lực). 経営の bổ nghĩa cho 知識."
+    },
+    {
+      "meaning": "Dù bận đến đâu thì cũng không có lý nào lại không liên lạc nổi một lần.",
+      "prefix": "いくら",
+      "chunks": ["忙しい", "からといって", "連絡", "ひとつ"],
+      "suffix": "できないはずがない。",
+      "star": 1,
+      "reading": "いくら いそがしい からといって れんらく ひとつ できない はずが ない。",
+      "grammar": "いくら〜からといって / N ひとつ〜ない",
+      "note": "いくら〜からといって = dù… đến đâu đi nữa. Nひとつできない = đến N cũng không làm được (nhấn mạnh việc nhỏ)."
+    },
+    {
+      "meaning": "Công việc này phải là người có kinh nghiệm mới đảm nhận được.",
+      "prefix": "この仕事は",
+      "chunks": ["経験の", "ある", "人で", "なければ"],
+      "suffix": "務まらない。",
+      "star": 3,
+      "reading": "このしごとは けいけんの ある ひとで なければ つとまらない。",
+      "grammar": "Nでなければ〜ない",
+      "note": "Nでなければ〜ない = nếu không phải N thì không thể. 経験のある là mệnh đề bổ nghĩa cho 人 (の thay cho が)."
+    },
+    {
+      "meaning": "Đồ ăn đã mất công nấu rồi, hãy ăn khi còn nóng nhé.",
+      "prefix": "せっかく",
+      "chunks": ["作った", "料理", "なのだから", "冷めない"],
+      "suffix": "うちに食べてください。",
+      "star": 2,
+      "reading": "せっかく つくった りょうり なのだから さめない うちに たべてください。",
+      "grammar": "せっかく〜のだから / 〜ないうちに",
+      "note": "せっかく〜のだから = đã mất công… thì (nên tận dụng). 冷めないうちに = trong khi chưa nguội."
+    },
+    {
+      "meaning": "Đi làm rồi tôi mới hiểu được công ơn của bố mẹ.",
+      "prefix": "社会人に",
+      "chunks": ["なって", "初めて", "親の", "ありがたさが"],
+      "suffix": "わかった。",
+      "star": 2,
+      "reading": "しゃかいじんに なって はじめて おやの ありがたさが わかった。",
+      "grammar": "〜て初めて",
+      "note": "Vて初めて = phải đến khi V thì mới (nhận ra). 親の bổ nghĩa cho ありがたさ (danh từ của ありがたい)."
+    },
+    {
+      "meaning": "Tôi định tùy kết quả kỳ thi mà quyết định có học lên hay không.",
+      "prefix": "試験の",
+      "chunks": ["結果", "次第で", "進学する", "かどうか"],
+      "suffix": "を決めるつもりだ。",
+      "star": 1,
+      "reading": "しけんの けっか しだいで しんがくする かどうか を きめる つもりだ。",
+      "grammar": "N次第で",
+      "note": "N次第で = tùy theo N mà (quyết định). かどうか đứng trước を決める."
+    },
+    {
+      "meaning": "Bài nói của trưởng phòng đã dài lại còn lặp đi lặp lại cùng một chuyện.",
+      "prefix": "部長の",
+      "chunks": ["話は", "長い", "上に", "同じことの"],
+      "suffix": "繰り返しが多い。",
+      "star": 3,
+      "reading": "ぶちょうの はなしは ながい うえに おなじ ことの くりかえしが おおい。",
+      "grammar": "〜上に",
+      "note": "上に = không những… mà còn (cùng chiều, ở đây là chê). 同じことの bổ nghĩa cho 繰り返し."
+    },
+    {
+      "meaning": "Xoay quanh việc giáo dục con cái, ý kiến của bố mẹ đang đối lập nhau.",
+      "prefix": "子どもの",
+      "chunks": ["教育を", "めぐって", "両親の", "意見が"],
+      "suffix": "対立している。",
+      "star": 1,
+      "reading": "こどもの きょういくを めぐって りょうしんの いけんが たいりつ している。",
+      "grammar": "Nをめぐって",
+      "note": "をめぐって = xoay quanh (vấn đề gây tranh cãi), hay đi với 対立, 議論, 争い."
+    },
+    {
+      "meaning": "Bộ phim này càng xem càng có phát hiện mới.",
+      "prefix": "この映画は",
+      "chunks": ["見れば", "見る", "ほど", "新しい"],
+      "suffix": "発見がある。",
+      "star": 1,
+      "reading": "この えいがは みれば みる ほど あたらしい はっけんが ある。",
+      "grammar": "〜ば〜ほど",
+      "note": "Vば Vる ほど = càng… càng…. Thứ tự cố định: thể ば trước, thể từ điển sau, rồi ほど."
+    },
+    {
+      "meaning": "Dù bị nhờ thế nào, việc không làm được thì nên từ chối là không làm được.",
+      "prefix": "どんなに",
+      "chunks": ["頼まれ", "ても", "できない", "ことは"],
+      "suffix": "できないと断るべきだ。",
+      "star": 3,
+      "reading": "どんなに たのまれ ても できない ことは できないと ことわる べきだ。",
+      "grammar": "どんなに〜ても / 〜べきだ",
+      "note": "どんなに〜ても = dù… thế nào đi nữa. できないことは できない = cái không làm được thì là không làm được (lặp để nhấn mạnh)."
+    }
+  ]
+}

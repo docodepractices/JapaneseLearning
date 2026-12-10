@@ -1,0 +1,99 @@
+{
+  "code": "N2-M02",
+  "level": "N2",
+  "kind": "Pattern",
+  "difficulty": "Hard",
+  "title": "Mẫu câu ngữ pháp 2",
+  "description": "Ghép cả câu tiếng Nhật từ nghĩa tiếng Việt, luyện các mẫu ngữ pháp thường gặp.",
+  "items": [
+    {
+      "meaning": "Nhân dịp chuyển nhà, tôi đã thay toàn bộ đồ đạc.",
+      "chunks": ["引っ越しを","きっかけに、","家具を","全部","買い替えた。"],
+      "distractors": ["もとに、"],
+      "reading": "ひっこしを きっかけに、かぐを ぜんぶ かいかえた。",
+      "grammar": "N を きっかけに",
+      "note": "をきっかけに = nhân dịp, lấy… làm cơ hội (để bắt đầu thay đổi)."
+    },
+    {
+      "meaning": "Mặc dù bận nhưng cô ấy vẫn đến giúp tôi.",
+      "chunks": ["彼女は","忙しい","にもかかわらず、","手伝いに","来て","くれた。"],
+      "distractors": ["にしては、"],
+      "reading": "かのじょは いそがしい にもかかわらず、てつだいに きて くれた。",
+      "grammar": "〜にもかかわらず",
+      "note": "にもかかわらず = mặc dù… (trang trọng hơn のに)."
+    },
+    {
+      "meaning": "Dù trời có mưa hay không thì trận đấu vẫn diễn ra theo kế hoạch.",
+      "chunks": ["雨が","降ろうと","降るまいと、","試合は","予定通り","行われる。"],
+      "distractors": ["降らなくても、"],
+      "reading": "あめが ふろうと ふるまいと、しあいは よていどおり おこなわれる。",
+      "grammar": "〜うと〜まいと",
+      "note": "V ý chí + と + V る + まいと = dù có… hay không thì."
+    },
+    {
+      "meaning": "Trưởng phòng mới nghiêm khắc, nhưng mặt khác lại rất biết chăm lo cho cấp dưới.",
+      "chunks": ["新しい","部長は","厳しい","反面、","部下の","面倒見が","いい。"],
+      "distractors": ["あまり、"],
+      "reading": "あたらしい ぶちょうは きびしい はんめん、ぶかの めんどうみが いい。",
+      "grammar": "〜反面",
+      "note": "反面 = mặt khác (hai tính chất trái ngược của cùng một đối tượng)."
+    },
+    {
+      "meaning": "Càng quen với cuộc sống ở Nhật, bạn bè cũng dần nhiều lên.",
+      "chunks": ["日本の","生活に","慣れる","につれて、","友達も","増えて","きた。"],
+      "distractors": ["に限って、"],
+      "reading": "にほんの せいかつに なれる につれて、ともだちも ふえて きた。",
+      "grammar": "〜につれて",
+      "note": "につれて = cùng với… thì… (thay đổi song song)."
+    },
+    {
+      "meaning": "Khi học ngoại ngữ, điều quan trọng là duy trì mỗi ngày.",
+      "chunks": ["外国語を","学ぶ","うえで、","大切なのは","毎日","続ける","ことだ。"],
+      "distractors": ["うえに、"],
+      "reading": "がいこくごを まなぶ うえで、たいせつなのは まいにち つづける ことだ。",
+      "grammar": "V る + うえで",
+      "note": "うえで = trong quá trình/khi làm… (thì điều cần thiết là). うえに = hơn nữa."
+    },
+    {
+      "meaning": "Nếu kinh tế cứ ngày càng xấu đi thế này thì chỉ còn cách đóng cửa tiệm.",
+      "chunks": ["このまま","景気が","悪く","なる","一方だと、","店を","閉める","しかない。"],
+      "distractors": ["ばかりに、"],
+      "reading": "このまま けいきが わるく なる いっぽうだと、みせを しめる しかない。",
+      "grammar": "〜一方だ / 〜しかない",
+      "note": "一方だ = ngày càng… (một chiều, thường xấu). しかない = chỉ còn cách."
+    },
+    {
+      "meaning": "Nếu không có sự hợp tác của anh ấy, dự án này có lẽ đã không thành công.",
+      "chunks": ["彼の","協力","なしには、","この","プロジェクトは","成功","しなかった","だろう。"],
+      "distractors": ["ことなく、"],
+      "reading": "かれの きょうりょく なしには、この プロジェクトは せいこう しなかった だろう。",
+      "grammar": "N なしには",
+      "note": "なしには〜ない = nếu không có… thì không thể…"
+    },
+    {
+      "meaning": "Dựa trên kết quả cuộc họp, đã quyết định xem xét lại kế hoạch năm tới.",
+      "chunks": ["会議の","結果を","踏まえて、","来年度の","計画を","見直す","ことに","なった。"],
+      "distractors": ["めぐって、"],
+      "reading": "かいぎの けっかを ふまえて、らいねんどの けいかくを みなおす ことに なった。",
+      "grammar": "〜を踏まえて / 〜ことになった",
+      "note": "を踏まえて = dựa trên, căn cứ vào. ことになる = được quyết định (không do riêng mình)."
+    },
+    {
+      "meaning": "Giải thích bao nhiêu lần cũng không được hiểu cho, nên tôi đang bế tắc.",
+      "chunks": ["何度","説明","しても","わかって","もらえない","ので、","途方に","暮れて","いる。"],
+      "distractors": ["したら"],
+      "reading": "なんど せつめい しても わかって もらえない ので、とほうに くれて いる。",
+      "grammar": "何度〜ても",
+      "note": "何度〜ても = dù bao nhiêu lần… cũng. 途方に暮れる = bế tắc, không biết làm sao."
+    },
+    {
+      "meaning": "Nghe nói giám đốc sẽ đến nên nhân viên tất bật dọn dẹp từ sáng.",
+      "chunks": ["社長が","来る","というので、","社員は","朝から","掃除に","追われて","いた。"],
+      "alternatives": [["社長が","来る","というので、","朝から","社員は","掃除に","追われて","いた。"]],
+      "distractors": ["としたら、"],
+      "reading": "しゃちょうが くる というので、しゃいんは あさから そうじに おわれて いた。",
+      "grammar": "〜というので / 〜に追われる",
+      "note": "というので = vì nghe nói…; に追われる = tất bật, bị cuốn vào (công việc)."
+    }
+  ]
+}

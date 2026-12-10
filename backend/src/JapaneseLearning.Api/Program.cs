@@ -2,6 +2,7 @@ using System.Text.Json.Serialization;
 using JapaneseLearning.Api.Data;
 using JapaneseLearning.Api.Features.Admin;
 using JapaneseLearning.Api.Features.NewWords;
+using JapaneseLearning.Api.Features.Sentences;
 using JapaneseLearning.Api.Features.Vocabularies;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
@@ -15,6 +16,7 @@ builder.Services.AddSingleton(TimeProvider.System);
 builder.Services.AddScoped<ExamImportService>();
 builder.Services.AddScoped<VocabularyUpserter>();
 builder.Services.AddScoped<VocabularyImportService>();
+builder.Services.AddScoped<SentenceImportService>();
 builder.Services.AddScoped<ContentSyncService>();
 
 builder.Services.AddControllers()

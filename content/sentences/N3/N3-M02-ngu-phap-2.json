@@ -1,0 +1,100 @@
+{
+  "code": "N3-M02",
+  "level": "N3",
+  "kind": "Pattern",
+  "difficulty": "Hard",
+  "title": "Mẫu câu ngữ pháp 2",
+  "description": "Ghép cả câu tiếng Nhật từ nghĩa tiếng Việt, luyện các mẫu ngữ pháp thường gặp.",
+  "items": [
+    {
+      "meaning": "Một khi đã trở thành giám đốc thì tôi muốn làm công ty lớn mạnh.",
+      "chunks": ["社長に","なった","からには、","会社を","大きく","したい。"],
+      "distractors": ["ばかりに、"],
+      "reading": "しゃちょうに なった からには、かいしゃを おおきく したい。",
+      "grammar": "〜からには",
+      "note": "からには = một khi đã… thì (quyết tâm, nghĩa vụ)."
+    },
+    {
+      "meaning": "Không có lẽ nào anh ấy lại quên lời hứa.",
+      "chunks": ["彼が","約束を","忘れる","はずが","ない。"],
+      "distractors": ["べき"],
+      "reading": "かれが やくそくを わすれる はずが ない。",
+      "grammar": "〜はずがない",
+      "note": "はずがない = chắc chắn không thể (người nói tin chắc dựa trên căn cứ)."
+    },
+    {
+      "meaning": "Anh ấy vừa mới đến Nhật nên vẫn chưa nói được tiếng Nhật.",
+      "chunks": ["彼は","日本に","来た","ばかりで、","まだ","日本語が","話せない。"],
+      "distractors": ["来る"],
+      "reading": "かれは にほんに きた ばかりで、まだ にほんごが はなせない。",
+      "grammar": "〜たばかり",
+      "note": "V た + ばかり = vừa mới (cảm giác của người nói là chưa lâu)."
+    },
+    {
+      "meaning": "Khi tôi bàn với trưởng phòng thì được bảo hãy chờ đến tuần sau.",
+      "chunks": ["部長に","相談した","ところ、","来週まで","待つ","ように","言われた。"],
+      "distractors": ["ことに"],
+      "reading": "ぶちょうに そうだんした ところ、らいしゅうまで まつ ように いわれた。",
+      "grammar": "〜たところ / 〜ように言われる",
+      "note": "たところ = sau khi làm thử thì (kết quả là…). V る ように言う = bảo ai làm gì."
+    },
+    {
+      "meaning": "Có du học hay không thì tôi định bàn kỹ với bố mẹ rồi mới quyết.",
+      "chunks": ["留学する","かどうか、","両親と","よく","相談してから","決める","つもりだ。"],
+      "alternatives": [["留学する","かどうか、","よく","両親と","相談してから","決める","つもりだ。"]],
+      "distractors": ["か"],
+      "reading": "りゅうがくする かどうか、りょうしんと よく そうだんしてから きめる つもりだ。",
+      "grammar": "〜かどうか",
+      "note": "かどうか = có… hay không (câu hỏi có/không lồng trong câu)."
+    },
+    {
+      "meaning": "Món mẹ nấu cho thì vẻ ngoài chưa bàn, chứ hương vị thì tuyệt nhất.",
+      "chunks": ["母が","作って","くれた","料理は","見た目は","ともかく、","味は","最高だった。"],
+      "distractors": ["もちろん、"],
+      "reading": "ははが つくって くれた りょうりは みためは ともかく、あじは さいこうだった。",
+      "grammar": "N は ともかく",
+      "note": "はともかく = tạm gác chuyện… sang một bên (điều quan trọng là vế sau)."
+    },
+    {
+      "meaning": "Theo dự báo thời tiết, ngày mai sẽ mưa lớn do ảnh hưởng của bão.",
+      "chunks": ["天気予報に","よると、","明日は","台風の","影響で","大雨が","降る","そうだ。"],
+      "alternatives": [["明日は","天気予報に","よると、","台風の","影響で","大雨が","降る","そうだ。"]],
+      "distractors": ["降り"],
+      "reading": "てんきよほうに よると、あしたは たいふうの えいきょうで おおあめが ふる そうだ。",
+      "grammar": "〜によると〜そうだ",
+      "note": "によると nêu nguồn tin, đi với そうだ truyền đạt (V thể thường + そうだ)."
+    },
+    {
+      "meaning": "Một khi đã quyết làm thì không thể bỏ dở giữa chừng.",
+      "chunks": ["一度","やると","決めた","以上、","途中で","やめる","わけには","いかない。"],
+      "distractors": ["はずには"],
+      "reading": "いちど やると きめた いじょう、とちゅうで やめる わけには いかない。",
+      "grammar": "〜以上 / 〜わけにはいかない",
+      "note": "以上 = một khi đã… thì; わけにはいかない = không thể (vì lý do đạo lý, hoàn cảnh)."
+    },
+    {
+      "meaning": "Cô ấy có vẻ mặt như sắp bật khóc đến nơi.",
+      "chunks": ["彼女は","今にも","泣き","出し","そうな","顔を","して","いた。"],
+      "distractors": ["泣いた"],
+      "reading": "かのじょは いまにも なき だし そうな かおを して いた。",
+      "grammar": "今にも〜そうだ",
+      "note": "今にも + V(ます)そうだ = sắp… đến nơi. 泣き出す = bật khóc. 顔をする = có vẻ mặt."
+    },
+    {
+      "meaning": "Khi mệt thì đừng cố quá, nên đi ngủ sớm.",
+      "chunks": ["疲れて","いる","ときは、","無理を","しないで","早めに","寝た","ほうが","いい。"],
+      "distractors": ["寝ない"],
+      "reading": "つかれて いる ときは、むりを しないで はやめに ねた ほうが いい。",
+      "grammar": "〜ないで / 〜たほうがいい",
+      "note": "無理をする = cố quá sức. Lời khuyên nên làm: V た + ほうがいい."
+    },
+    {
+      "meaning": "Anh ta trẻ vậy mà mới leo cầu thang thôi đã kêu mệt.",
+      "chunks": ["彼は","若い","くせに、","階段を","上る","だけで","疲れた","と","言う。"],
+      "distractors": ["ために、"],
+      "reading": "かれは わかい くせに、かいだんを のぼる だけで つかれた と いう。",
+      "grammar": "〜くせに",
+      "note": "くせに = vậy mà (chê trách, bất mãn với người khác)."
+    }
+  ]
+}

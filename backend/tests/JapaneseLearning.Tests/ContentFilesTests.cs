@@ -3,6 +3,7 @@ using JapaneseLearning.Api.Common;
 using JapaneseLearning.Api.Data;
 using JapaneseLearning.Api.Features.Admin;
 using JapaneseLearning.Api.Features.NewWords;
+using JapaneseLearning.Api.Features.Sentences;
 
 namespace JapaneseLearning.Tests;
 
@@ -54,6 +55,44 @@ public class ContentFilesTests
             .Select(f => JsonSerializer.Deserialize<ExamImportRequest>(File.ReadAllText(f), DbSeeder.JsonOptions)!.Code)
             .ToList();
         Assert.Equal(codes.Count, codes.Distinct().Count());
+    }
+
+    public static TheoryData<string> SentenceFiles()
+    {
+        var dir = Path.Combine(Root, "sentences");
+        var files = Directory.Exists(dir) ? Files("sentences").Select(f => Path.GetRelativePath(Root, f)).ToList() : [];
+        return files.Count > 0 ? new(files) : new(["<none>"]);
+    }
+
+    private static SentenceSetFile ReadSentences(string path) =>
+        JsonSerializer.Deserialize<SentenceSetFile>(File.ReadAllText(path), DbSeeder.JsonOptions)!;
+
+    [Theory]
+    [MemberData(nameof(SentenceFiles))]
+    public void Sentence_set_file_is_valid(string relativePath)
+    {
+        if (relativePath == "<none>") return;
+        var path = Path.Combine(Root, relativePath);
+        var file = ReadSentences(path);
+
+        Assert.Empty(ModelValidator.Validate(file));
+        Assert.Empty(SentenceImportService.Validate(file));
+        // Quy ước: content/sentences/N3/N3-G01-ten-ngan.json
+        Assert.StartsWith(file.Code + "-", Path.GetFileName(path));
+        Assert.Equal(file.Level.ToString(), new DirectoryInfo(Path.GetDirectoryName(path)!).Name);
+    }
+
+    [Fact]
+    public void Sentence_sets_and_sentences_are_unique()
+    {
+        var dir = Path.Combine(Root, "sentences");
+        if (!Directory.Exists(dir)) return;
+        var files = Files("sentences").Select(ReadSentences).ToList();
+        var codes = files.Select(f => f.Code).ToList();
+        Assert.Equal(codes.Count, codes.Distinct().Count());
+        var duplicates = files.SelectMany(f => f.Items.Select(SentenceImportService.TextOf))
+            .GroupBy(t => t).Where(g => g.Count() > 1).Select(g => g.Key);
+        Assert.Empty(duplicates);
     }
 
     [Theory]

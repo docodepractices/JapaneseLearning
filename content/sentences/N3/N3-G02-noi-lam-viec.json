@@ -1,0 +1,111 @@
+{
+  "code": "N3-G02",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Medium",
+  "title": "Giao tiếp lịch sự nơi làm việc",
+  "description": "Trả lời cấp trên, đồng nghiệp, khách bằng thể lịch sự và kính ngữ cơ bản (ございます, 参ります). Ô nhiễu là kính ngữ dùng sai đối tượng.",
+  "items": [
+    {
+      "context": "課長：この資料、明日までにできる？",
+      "contextMeaning": "Tài liệu này mai xong được không?",
+      "meaning": "Vâng, tôi sẽ hoàn thành sẵn trong hôm nay ạ.",
+      "chunks": ["はい、", "今日中に", "仕上げて", "おきます。"],
+      "distractors": ["おきましょうか。"],
+      "reading": "はい、きょうじゅうに しあげて おきます。",
+      "grammar": "〜ておきます",
+      "note": "今日中に = trong hôm nay. 〜ておきます = sẽ làm sẵn. 〜ておきましょうか là đề nghị (\"để tôi làm nhé?\"), không phải trả lời cam kết."
+    },
+    {
+      "context": "同僚：田中さん、今日はお休みですか。",
+      "contextMeaning": "Hôm nay anh Tanaka nghỉ à?",
+      "meaning": "Nghe nói anh ấy bị sốt nên nghỉ ạ.",
+      "chunks": ["熱が", "出た", "ので", "休む", "そうです。"],
+      "distractors": ["休みそうです。"],
+      "reading": "ねつが でた ので やすむ そうです。",
+      "grammar": "〜そうです (truyền đạt)",
+      "note": "Thể thường + そうです = nghe nói. 休みそうです (V bỏ ます + そう) = trông có vẻ sắp nghỉ, sai nghĩa."
+    },
+    {
+      "context": "客：すみません、お手洗いはどこですか。",
+      "contextMeaning": "Xin lỗi, nhà vệ sinh ở đâu ạ?",
+      "meaning": "Ở cuối hành lang này ạ.",
+      "chunks": ["この", "廊下の", "突き当たりに", "ございます。"],
+      "distractors": ["いらっしゃいます。"],
+      "reading": "この ろうかの つきあたりに ございます。",
+      "grammar": "ございます (= あります, lịch sự)",
+      "note": "Nhân viên nói với khách: ございます là dạng lịch sự của あります (đồ vật, nơi chốn). いらっしゃいます là tôn kính của います, chỉ dùng cho người."
+    },
+    {
+      "context": "先輩：手伝おうか？",
+      "contextMeaning": "Để anh giúp nhé?",
+      "meaning": "Dạ không sao ạ. Em tự làm được nên…",
+      "chunks": ["いえ、", "大丈夫です。", "自分で", "できますので。"],
+      "distractors": ["できたので。"],
+      "reading": "いえ、だいじょうぶです。じぶんで できますので。",
+      "grammar": "〜ので (lý do, lịch sự)",
+      "note": "Từ chối nhẹ nhàng với tiền bối: 大丈夫です + lý do bằng 〜ますので. できたので (quá khứ) không hợp vì việc chưa làm."
+    },
+    {
+      "context": "課長：会議は何時からだっけ？",
+      "contextMeaning": "Cuộc họp mấy giờ bắt đầu nhỉ?",
+      "meaning": "Dạ, dự kiến bắt đầu từ 2 giờ chiều ạ.",
+      "chunks": ["午後", "2時から", "の", "予定です。"],
+      "distractors": ["予約です。"],
+      "reading": "ごご にじから の よていです。",
+      "grammar": "N の 予定です",
+      "note": "予定 = dự kiến, lịch trình. 予約 = đặt trước (phòng, bàn), không dùng cho giờ họp."
+    },
+    {
+      "context": "同僚：この書類、どこに出せばいいですか。",
+      "contextMeaning": "Giấy tờ này nộp ở đâu thì được?",
+      "meaning": "Cứ để sẵn trên bàn trưởng phòng là được ạ.",
+      "chunks": ["部長の", "机の", "上に", "置いておけば", "いいですよ。"],
+      "distractors": ["置いてあれば"],
+      "reading": "ぶちょうの つくえの うえに おいておけば いいですよ。",
+      "grammar": "〜ておけばいい",
+      "note": "〜ば いい = chỉ cần… là được (lời khuyên). 置いておく = đặt sẵn. 置いてあれば = nếu đã được đặt sẵn (trạng thái), không phải chỉ dẫn hành động."
+    },
+    {
+      "context": "取引先：では、来週の木曜日はいかがですか。",
+      "contextMeaning": "Vậy thứ Năm tuần sau thì sao ạ?",
+      "meaning": "Nếu là thứ Năm thì không có vấn đề gì ạ.",
+      "chunks": ["木曜日", "でしたら", "問題", "ございません。"],
+      "distractors": ["いたしません。"],
+      "reading": "もくようび でしたら もんだい ございません。",
+      "grammar": "〜でしたら / ございません",
+      "note": "でしたら = なら (lịch sự). 問題ございません là dạng trang trọng của 問題ありません. いたしません là khiêm nhường của しません, không đi với 問題."
+    },
+    {
+      "context": "先輩：新しい仕事にはもう慣れた？",
+      "contextMeaning": "Quen với công việc mới chưa?",
+      "meaning": "Dạ, nhờ mọi người mà em đã quen nhiều rồi ạ.",
+      "chunks": ["はい、", "皆さんの", "おかげで", "だいぶ", "慣れてきました。"],
+      "distractors": ["せいで"],
+      "reading": "はい、みなさんの おかげで だいぶ なれてきました。",
+      "grammar": "〜おかげで / 〜てきました",
+      "note": "おかげで = nhờ (kết quả tốt, kèm lòng biết ơn). せいで = tại vì (kết quả xấu). だいぶ = khá nhiều; 〜てきた = thay đổi dần đến hiện tại."
+    },
+    {
+      "context": "課長：明日、少し早めに来てもらえる？",
+      "contextMeaning": "Mai cậu đến sớm một chút được không?",
+      "meaning": "Vâng, tôi hiểu rồi ạ. Tôi sẽ đến lúc 8 giờ.",
+      "chunks": ["はい、", "かしこまりました。", "8時に", "参ります。"],
+      "distractors": ["いらっしゃいます。"],
+      "reading": "はい、かしこまりました。はちじに まいります。",
+      "grammar": "参ります (khiêm nhường của 来る/行く)",
+      "note": "Nói về hành động của mình với cấp trên dùng khiêm nhường ngữ 参ります. いらっしゃる là tôn kính ngữ, chỉ dùng cho hành động của người khác."
+    },
+    {
+      "context": "同僚：昨日はどうして来なかったんですか。",
+      "contextMeaning": "Hôm qua sao chị không đến vậy?",
+      "meaning": "Con tôi đột nhiên bị sốt nên tôi phải nghỉ ạ.",
+      "chunks": ["子どもが", "急に", "熱を出して", "休まなければ", "ならなかったんです。"],
+      "alternatives": [["急に", "子どもが", "熱を出して", "休まなければ", "ならなかったんです。"]],
+      "distractors": ["休まなくても"],
+      "reading": "こどもが きゅうに ねつをだして やすまなければ ならなかったんです。",
+      "grammar": "〜なければならなかった",
+      "note": "〜なければならない = phải; quá khứ: ならなかった. 〜んです để giải thích lý do. 休まなくても = không nghỉ cũng được, ngược nghĩa."
+    }
+  ]
+}

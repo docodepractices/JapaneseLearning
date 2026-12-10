@@ -1,5 +1,7 @@
+using System.Text.Json;
 using JapaneseLearning.Api.Domain;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.ChangeTracking;
 
 namespace JapaneseLearning.Api.Data;
 
@@ -16,6 +18,9 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
     public DbSet<RetryAnswer> RetryAnswers => Set<RetryAnswer>();
     public DbSet<PracticeAnswer> PracticeAnswers => Set<PracticeAnswer>();
     public DbSet<WordNote> WordNotes => Set<WordNote>();
+    public DbSet<SentenceSet> SentenceSets => Set<SentenceSet>();
+    public DbSet<Sentence> Sentences => Set<Sentence>();
+    public DbSet<SentenceResult> SentenceResults => Set<SentenceResult>();
 
     public override int SaveChanges(bool acceptAllChangesOnSuccess)
     {
@@ -44,7 +49,15 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
         builder.Properties<JlptLevel>().HaveConversion<string>().HaveMaxLength(4);
         builder.Properties<QuestionSection>().HaveConversion<string>().HaveMaxLength(20);
         builder.Properties<ReviewRating>().HaveConversion<string>().HaveMaxLength(10);
+        builder.Properties<SentenceDifficulty>().HaveConversion<string>().HaveMaxLength(10);
+        builder.Properties<SentenceSetKind>().HaveConversion<string>().HaveMaxLength(20);
     }
+
+    // Danh sách lồng nhau (thứ tự ghép thay thế) lưu dạng jsonb.
+    private static readonly ValueComparer<List<List<string>>> NestedListComparer = new(
+        (a, b) => JsonSerializer.Serialize(a, (JsonSerializerOptions?)null) == JsonSerializer.Serialize(b, (JsonSerializerOptions?)null),
+        v => JsonSerializer.Serialize(v, (JsonSerializerOptions?)null).GetHashCode(),
+        v => v.Select(x => x.ToList()).ToList());
 
     protected override void OnModelCreating(ModelBuilder b)
     {
@@ -111,6 +124,41 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
             e.HasOne(x => x.Attempt).WithMany().HasForeignKey(x => x.AttemptId).OnDelete(DeleteBehavior.SetNull);
             e.HasOne(x => x.Vocabulary).WithMany().HasForeignKey(x => x.VocabularyId).OnDelete(DeleteBehavior.SetNull);
         });
+
+        b.Entity<SentenceSet>(e =>
+        {
+            e.Property(x => x.Code).HasMaxLength(10);
+            e.Property(x => x.Title).HasMaxLength(200);
+            e.Property(x => x.Description).HasMaxLength(500);
+            e.Property(x => x.Source).HasMaxLength(200);
+            e.HasIndex(x => x.Code).IsUnique();
+            e.HasIndex(x => x.Level);
+            e.HasMany(x => x.Sentences).WithOne(x => x.Set).HasForeignKey(x => x.SetId).OnDelete(DeleteBehavior.Cascade);
+        });
+
+        b.Entity<Sentence>(e =>
+        {
+            e.Property(x => x.Text).HasMaxLength(300);
+            e.Property(x => x.Meaning).HasMaxLength(300);
+            e.Property(x => x.Prefix).HasMaxLength(200);
+            e.Property(x => x.Suffix).HasMaxLength(200);
+            e.Property(x => x.Context).HasMaxLength(300);
+            e.Property(x => x.ContextMeaning).HasMaxLength(300);
+            e.Property(x => x.Reading).HasMaxLength(300);
+            e.Property(x => x.Grammar).HasMaxLength(100);
+            e.Property(x => x.Note).HasMaxLength(1000);
+            e.Property(x => x.Alternatives)
+                .HasColumnType("jsonb")
+                .HasConversion(
+                    v => JsonSerializer.Serialize(v, (JsonSerializerOptions?)null),
+                    v => JsonSerializer.Deserialize<List<List<string>>>(v, (JsonSerializerOptions?)null) ?? new List<List<string>>(),
+                    NestedListComparer);
+            e.HasIndex(x => x.Text).IsUnique();
+            e.HasIndex(x => new { x.SetId, x.Order });
+            e.HasMany(x => x.Results).WithOne(x => x.Sentence).HasForeignKey(x => x.SentenceId).OnDelete(DeleteBehavior.Cascade);
+        });
+
+        b.Entity<SentenceResult>(e => e.HasIndex(x => new { x.SentenceId, x.CompletedAt }));
 
         b.Entity<PracticeAnswer>(e =>
         {

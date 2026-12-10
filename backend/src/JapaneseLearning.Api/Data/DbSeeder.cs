@@ -34,9 +34,10 @@ public static class DbSeeder
             logger.LogWarning("Không tìm thấy thư mục content (cấu hình Content:Path) — bỏ qua đồng bộ đề và từ vựng.");
         else
             logger.LogInformation(
-                "Đồng bộ content: nhập {Imported} đề mới ({Codes}), {Unchanged} đề đã có; {VocabFiles} file từ vựng, {Created} từ mới, {Cards} thẻ mới",
+                "Đồng bộ content: nhập {Imported} đề mới ({Codes}), {Unchanged} đề đã có; {VocabFiles} file từ vựng, {Created} từ mới, {Cards} thẻ mới; câu ghép: {SentenceCreated} mới, {SentenceUpdated} cập nhật, {SentenceRemoved} xoá",
                 sync.ExamsImported.Count, string.Join(", ", sync.ExamsImported), sync.ExamsUnchanged,
-                sync.VocabularyFiles, sync.VocabulariesCreated, sync.FlashcardsAdded);
+                sync.VocabularyFiles, sync.VocabulariesCreated, sync.FlashcardsAdded,
+                sync.Sentences.Created, sync.Sentences.Updated, sync.Sentences.Removed);
         foreach (var error in sync.Errors) logger.LogWarning("Lỗi file content: {Error}", error);
     }
 }

@@ -146,7 +146,8 @@ function SyncCard() {
         <div>
           <h2 className="font-bold">Thư mục content</h2>
           <p className="text-sm text-stone-500">
-            Đề (<code>content/exams/Nx/</code>) và từ vựng (<code>content/vocabularies/</code>) lưu dạng JSON trong source code,
+            Đề (<code>content/exams/Nx/</code>), từ vựng (<code>content/vocabularies/</code>) và câu ghép
+            (<code>content/sentences/Nx/</code>) lưu dạng JSON trong source code,
             tự đồng bộ khi khởi động backend. Bấm để đồng bộ ngay sau khi thêm file.
           </p>
         </div>
@@ -167,6 +168,7 @@ function SyncCard() {
             <p className="rounded-lg bg-emerald-50 p-3 text-emerald-800 ring-1 ring-emerald-200">
               {r.examsImported.length ? `Nhập ${r.examsImported.length} đề mới: ${r.examsImported.join(', ')}` : 'Không có đề mới'} ·{' '}
               {r.examsUnchanged} đề đã có · {r.vocabularyFiles} file từ vựng ({r.vocabulariesCreated} từ mới, {r.flashcardsAdded} thẻ mới)
+              {' '}· câu ghép: {r.sentences.sets} bộ, {r.sentences.created} câu mới, {r.sentences.updated} cập nhật, {r.sentences.removed} xoá
             </p>
           )}
           {r.errors.map((e) => (

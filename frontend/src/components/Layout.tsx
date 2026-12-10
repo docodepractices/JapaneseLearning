@@ -4,6 +4,7 @@ import { useFlashcardStats, useWordNotes } from '../api/hooks'
 const nav = [
   { to: '/', label: 'Tổng quan', end: true },
   { to: '/exams', label: 'Luyện đề' },
+  { to: '/sentences', label: 'Ghép câu' },
   { to: '/flashcards', label: 'Flashcard' },
   { to: '/words', label: 'Từ mới' },
   { to: '/admin', label: 'Quản lý đề' },

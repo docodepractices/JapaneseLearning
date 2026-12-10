@@ -20,6 +20,8 @@ import type {
   PracticeSummary,
   QuestionSection,
   ReviewRating,
+  SentenceSetDetail,
+  SentenceSetSummary,
   VocabularyImportResult,
   WordNote,
 } from './types'
@@ -37,6 +39,8 @@ export const keys = {
   practiceSummary: (level?: JlptLevel) => ['practice', 'summary', level ?? 'all'] as const,
   practiceSession: (filter: object) => ['practice', 'session', filter] as const,
   wordNotes: (filter: object) => ['word-notes', filter] as const,
+  sentenceSets: (level?: JlptLevel) => ['sentence-sets', 'list', level ?? 'all'] as const,
+  sentenceSet: (id: number) => ['sentence-sets', id] as const,
 }
 
 // ---------- Đề thi ----------
@@ -239,7 +243,32 @@ export function useSyncContent() {
     onSuccess: () => {
       qc.invalidateQueries({ queryKey: ['exams'] })
       qc.invalidateQueries({ queryKey: ['flashcards'] })
+      qc.invalidateQueries({ queryKey: ['sentence-sets'] })
     },
+  })
+}
+
+// ---------- Ghép câu ----------
+
+export const useSentenceSets = (level?: JlptLevel) =>
+  useQuery({
+    queryKey: keys.sentenceSets(level),
+    queryFn: () => api.get<SentenceSetSummary[]>(`/sentence-sets${qs({ level })}`),
+  })
+
+export const useSentenceSet = (id: number) =>
+  useQuery({
+    queryKey: keys.sentenceSet(id),
+    queryFn: () => api.get<SentenceSetDetail>(`/sentence-sets/${id}`),
+    // Hàng đợi câu của lượt chơi giữ trong state, không cần tự tải lại khi quay lại cửa sổ.
+    refetchOnWindowFocus: false,
+  })
+
+export function useSentenceResult() {
+  const qc = useQueryClient()
+  return useMutation({
+    mutationFn: (v: { id: number; mistakes: number }) => api.post<void>(`/sentences/${v.id}/results`, { mistakes: v.mistakes }),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['sentence-sets'] }),
   })
 }
 

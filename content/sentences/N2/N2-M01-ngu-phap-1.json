@@ -1,0 +1,98 @@
+{
+  "code": "N2-M01",
+  "level": "N2",
+  "kind": "Pattern",
+  "difficulty": "Medium",
+  "title": "Mẫu câu ngữ pháp 1",
+  "description": "Ghép cả câu tiếng Nhật từ nghĩa tiếng Việt, luyện các mẫu ngữ pháp thường gặp.",
+  "items": [
+    {
+      "meaning": "Sau bao nỗ lực, cuối cùng ước mơ đã thành hiện thực.",
+      "chunks": ["努力した","末に、","ついに","夢が叶った。"],
+      "distractors": ["あげく、"],
+      "reading": "どりょくした すえに、ついに ゆめが かなった。",
+      "grammar": "〜た末に",
+      "note": "末に = sau một quá trình dài (kết quả thường tốt). あげく thường đi với kết quả xấu."
+    },
+    {
+      "meaning": "Câu chuyện của anh ta thật khó tin.",
+      "chunks": ["彼の","話は","信じ","がたい。"],
+      "distractors": ["っぽい。"],
+      "reading": "かれの はなしは しんじ がたい。",
+      "grammar": "V(ます) + がたい",
+      "note": "がたい = rất khó (về mặt tâm lý) để… (信じがたい, 許しがたい)."
+    },
+    {
+      "meaning": "Đó là ý tưởng chỉ trẻ con mới có.",
+      "chunks": ["子供","ならではの","発想だ。"],
+      "distractors": ["ばかりの"],
+      "reading": "こども ならではの はっそうだ。",
+      "grammar": "N ならではの",
+      "note": "ならではの = chỉ có ở…, đặc trưng của… (ý khen)."
+    },
+    {
+      "meaning": "Lo lắng quá đến mức đêm cũng không ngủ được.",
+      "chunks": ["心配の","あまり、","夜も","眠れなかった。"],
+      "distractors": ["わりに、"],
+      "reading": "しんぱいの あまり、よるも ねむれなかった。",
+      "grammar": "N の あまり",
+      "note": "あまり = vì quá… nên (dẫn đến kết quả không bình thường)."
+    },
+    {
+      "meaning": "Anh ta là thủ phạm ư, tôi không thể tin được.",
+      "chunks": ["彼が","犯人だ","なんて、","信じられない。"],
+      "distractors": ["ばかり"],
+      "reading": "かれが はんにんだ なんて、しんじられない。",
+      "grammar": "〜なんて",
+      "note": "なんて = (cái việc)… ư! – thể hiện ngạc nhiên, khó tin."
+    },
+    {
+      "meaning": "Không phải cứ vì không có kinh nghiệm mà phải bỏ cuộc.",
+      "chunks": ["経験が","ない","からといって、","あきらめる","ことはない。"],
+      "distractors": ["ものの、"],
+      "reading": "けいけんが ない からといって、あきらめる ことはない。",
+      "grammar": "〜からといって / 〜ことはない",
+      "note": "からといって = chỉ vì… mà (không hẳn). ことはない = không cần phải."
+    },
+    {
+      "meaning": "Chính vì giá cao nên chất lượng cũng tốt.",
+      "chunks": ["値段が","高い","だけに、","品質も","いい。"],
+      "distractors": ["だけで、"],
+      "reading": "ねだんが たかい だけに、ひんしつも いい。",
+      "grammar": "〜だけに",
+      "note": "だけに = đúng là vì… nên (kết quả tương xứng với lý do)."
+    },
+    {
+      "meaning": "Với tư cách là người đi làm, giữ đúng giờ là chuyện đương nhiên.",
+      "chunks": ["社会人","として、","時間を","守るのは","当然だ。"],
+      "distractors": ["について、"],
+      "reading": "しゃかいじん として、じかんを まもるのは とうぜんだ。",
+      "grammar": "N として",
+      "note": "として = với tư cách là, với vai trò là."
+    },
+    {
+      "meaning": "Càng tìm hiểu lại càng thấy không hiểu.",
+      "chunks": ["調べれば","調べる","ほど、","わからなく","なる。"],
+      "distractors": ["調べた"],
+      "reading": "しらべれば しらべる ほど、わからなく なる。",
+      "grammar": "〜ば〜ほど",
+      "note": "V ば + V る + ほど = càng… càng…"
+    },
+    {
+      "meaning": "Anh ta chẳng những không xin lỗi mà ngược lại còn nổi giận.",
+      "chunks": ["彼は","謝る","どころか、","逆に","怒り出した。"],
+      "distractors": ["ばかりか、"],
+      "reading": "かれは あやまる どころか、ぎゃくに おこりだした。",
+      "grammar": "〜どころか",
+      "note": "どころか = không những không… mà ngược lại. ばかりか = không chỉ… mà còn (cùng chiều)."
+    },
+    {
+      "meaning": "Xét từ thực lực của cô ấy thì có vô địch cũng không có gì lạ.",
+      "chunks": ["彼女の","実力","からすると、","優勝しても","おかしくない。"],
+      "distractors": ["にしては、"],
+      "reading": "かのじょの じつりょく からすると、ゆうしょうしても おかしくない。",
+      "grammar": "〜からすると / 〜てもおかしくない",
+      "note": "からすると = xét từ góc độ…; てもおかしくない = có… cũng không lạ."
+    }
+  ]
+}
