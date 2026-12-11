@@ -1,0 +1,112 @@
+{
+  "code": "N3-G03",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Medium",
+  "title": "Báo cáo công việc với cấp trên",
+  "description": "Báo cáo tiến độ, kết quả, sự cố và xin hỗ trợ với 課長・部長・リーダー bằng thể lịch sự. Ô nhiễu nhắm vào せい/おかげ, kính ngữ dùng cho chính mình, và mẫu dễ nhầm.",
+  "items": [
+    {
+      "context": "課長：例の資料、どうなってる？",
+      "contextMeaning": "Tài liệu hôm trước sao rồi?",
+      "meaning": "Xin lỗi anh, tôi sẽ nộp trước 3 giờ hôm nay ạ.",
+      "chunks": ["すみません、", "今日の", "3時までに", "提出します。"],
+      "distractors": ["提出してください。"],
+      "reading": "すみません、きょうの さんじまでに ていしゅつします。",
+      "grammar": "〜までに (hạn chót)",
+      "note": "までに = trước (mốc thời gian), dùng cho hạn chót. 提出してください là nhờ người khác nộp, sai vai: người báo cáo phải tự cam kết."
+    },
+    {
+      "context": "部長：テストの結果はどう？",
+      "contextMeaning": "Kết quả test thế nào?",
+      "meaning": "Hiện tại chưa phát hiện vấn đề gì đặc biệt ạ.",
+      "chunks": ["今のところ、", "特に", "問題は", "見つかって", "いません。"],
+      "alternatives": [["今のところ、", "問題は", "特に", "見つかって", "いません。"]],
+      "distractors": ["ありません。"],
+      "reading": "いまのところ、とくに もんだいは みつかって いません。",
+      "grammar": "今のところ / 〜ていません",
+      "note": "今のところ = tính đến hiện tại. 見つかる là tự động từ → 見つかっていません (chưa phát hiện ra). 見つかってありません sai: てある chỉ đi với tha động từ."
+    },
+    {
+      "context": "課長：進捗はどう？",
+      "contextMeaning": "Tiến độ sao rồi?",
+      "meaning": "Đang chậm hơn kế hoạch khoảng 2 ngày ạ.",
+      "chunks": ["予定より", "2日ほど", "遅れて", "います。"],
+      "alternatives": [["2日ほど", "予定より", "遅れて", "います。"]],
+      "distractors": ["遅くて"],
+      "reading": "よていより ふつかほど おくれて います。",
+      "grammar": "〜より / 遅れる",
+      "note": "遅れる = bị trễ (so với hạn, kế hoạch). 遅い là tính từ \"chậm\", không ghép với います thành trạng thái bị trễ. ほど = khoảng (lượng)."
+    },
+    {
+      "context": "リーダー：何か困ってることある？",
+      "contextMeaning": "Có gì đang vướng mắc không?",
+      "meaning": "Thật ra là có chỗ trong đặc tả em chưa hiểu rõ ạ…",
+      "chunks": ["実は、", "仕様で", "よく", "わからない", "ところが", "あるんですが…。"],
+      "distractors": ["あるんですから。"],
+      "reading": "じつは、しようで よく わからない ところが あるんですが…。",
+      "grammar": "実は〜んですが (mở lời xin tư vấn)",
+      "note": "実は〜んですが… là cách mở đầu mềm mỏng khi trình bày vấn đề, để người kia hỏi tiếp. 〜んですから mang ý trách móc/khẳng định lý do, không hợp khi nhờ giúp."
+    },
+    {
+      "context": "部長：お客様への連絡は済んだ？",
+      "contextMeaning": "Đã liên lạc với khách hàng chưa?",
+      "meaning": "Vâng, sáng nay tôi đã liên lạc bằng email rồi ạ.",
+      "chunks": ["はい、", "今朝、", "メールで", "ご連絡いたしました。"],
+      "distractors": ["ご連絡になりました。"],
+      "reading": "はい、けさ、メールで ごれんらくいたしました。",
+      "grammar": "ご〜いたします (khiêm nhường)",
+      "note": "Việc mình làm → khiêm nhường ご連絡いたしました. ご〜になる là tôn kính, chỉ dùng cho hành động của người khác (部長がご連絡になった)."
+    },
+    {
+      "context": "課長：会議の資料、印刷しておいてくれる？",
+      "contextMeaning": "In sẵn giúp tài liệu họp nhé?",
+      "meaning": "Vâng, tôi sửa xong số liệu rồi sẽ in ạ.",
+      "chunks": ["はい、", "データを", "修正してから", "印刷します。"],
+      "distractors": ["修正しながら"],
+      "reading": "はい、データを しゅうせいしてから いんさつします。",
+      "grammar": "〜てから (làm xong A rồi mới B)",
+      "note": "てから nhấn mạnh thứ tự: sửa xong rồi mới in. ながら = vừa… vừa…, không thể vừa sửa số liệu vừa in."
+    },
+    {
+      "context": "部長：今回のミスの原因は何だったの？",
+      "contextMeaning": "Nguyên nhân của lỗi lần này là gì?",
+      "meaning": "Là do tôi kiểm tra chưa kỹ ạ.",
+      "chunks": ["私の", "確認が", "足りなかった", "せいです。"],
+      "distractors": ["おかげです。"],
+      "reading": "わたしの かくにんが たりなかった せいです。",
+      "grammar": "〜せいだ (nguyên nhân dẫn đến kết quả xấu)",
+      "note": "せい dùng khi kết quả xấu (lỗi, sự cố). おかげ dùng khi kết quả tốt (nhờ có ~). Thừa nhận lỗi về mình là cách báo cáo được đánh giá cao ở công ty Nhật."
+    },
+    {
+      "context": "課長：明日の打ち合わせ、出られる？",
+      "contextMeaning": "Cuộc họp ngày mai cậu tham dự được không?",
+      "meaning": "Xin lỗi anh, mai tôi có lịch đến chỗ khách hàng nên không tham dự được ạ.",
+      "chunks": ["すみません、", "明日は", "お客様先に", "行く", "予定が", "あるので、", "出席できません。"],
+      "distractors": ["あるのに、"],
+      "reading": "すみません、あしたは おきゃくさまさきに いく よていが あるので、しゅっせきできません。",
+      "grammar": "〜予定がある / 〜ので (lý do lịch sự)",
+      "note": "ので nêu lý do nhẹ nhàng, hợp khi từ chối với cấp trên. のに = vậy mà (bất mãn, trái ý), sai nghĩa. お客様先 = chỗ (công ty) khách hàng."
+    },
+    {
+      "context": "部長：報告書、読んだよ。よく書けてたね。",
+      "contextMeaning": "Tôi đọc báo cáo rồi. Viết tốt đấy.",
+      "meaning": "Cảm ơn anh ạ. Là nhờ anh đã cho lời khuyên ạ.",
+      "chunks": ["ありがとうございます。", "部長が", "アドバイスして", "くださった", "おかげです。"],
+      "distractors": ["せいです。", "いただいた"],
+      "reading": "ありがとうございます。ぶちょうが アドバイスして くださった おかげです。",
+      "grammar": "〜てくださったおかげです",
+      "note": "Kết quả tốt → おかげ. Chủ ngữ là 部長が nên dùng くださる (người trên làm cho mình). いただく phải đi với 部長に (部長にアドバイスしていただいた)."
+    },
+    {
+      "context": "課長：その件、来週までに終わりそう？",
+      "contextMeaning": "Việc đó tuần sau xong kịp không?",
+      "meaning": "Một mình tôi thì hơi khó, anh có thể cho ai đó giúp tôi được không ạ?",
+      "chunks": ["一人では", "少し", "難しいので、", "誰か", "手伝って", "いただけませんか。"],
+      "distractors": ["あげませんか。"],
+      "reading": "ひとりでは すこし むずかしいので、だれか てつだって いただけませんか。",
+      "grammar": "〜ていただけませんか (nhờ lịch sự)",
+      "note": "ていただけませんか = nhờ một cách lịch sự. てあげませんか là rủ \"mình giúp người ta nhé\", sai chiều. Nói 少し難しい thay vì できません là cách từ chối mềm."
+    }
+  ]
+}

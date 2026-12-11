@@ -1,0 +1,111 @@
+{
+  "code": "N3-G04",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Hard",
+  "title": "Thảo luận dự án IT",
+  "description": "Trao đổi với khách hàng, director, designer, senior về sửa màn hình, thêm tính năng, lỗi, release. Kính ngữ với khách (お〜します, いたします), ước lượng thời gian, かどうか, てある.",
+  "items": [
+    {
+      "context": "お客様：トップ画面のボタンを、もう少し大きくしてほしいんですが。",
+      "contextMeaning": "Tôi muốn nút ở màn hình chính to hơn một chút.",
+      "meaning": "Vâng, tôi hiểu rồi ạ. Tôi sẽ sửa và gửi ảnh chụp màn hình cho anh/chị.",
+      "chunks": ["かしこまりました。", "修正して、", "スクリーンショットを", "お送りします。"],
+      "distractors": ["送ってあげます。"],
+      "reading": "かしこまりました。しゅうせいして、スクリーンショットを おおくりします。",
+      "grammar": "かしこまりました / お〜します",
+      "note": "Với khách: かしこまりました (= わかりました, rất lịch sự) và khiêm nhường お送りします. てあげます với khách là thất lễ vì mang ý \"làm ơn cho\"."
+    },
+    {
+      "context": "先輩：この機能、いつリリースする予定？",
+      "contextMeaning": "Tính năng này định release khi nào?",
+      "meaning": "Dự định release vào cuối tháng, sau khi test xong ạ.",
+      "chunks": ["テストが", "終わったら、", "月末に", "リリースする", "予定です。"],
+      "distractors": ["終わるまで、"],
+      "reading": "テストが おわったら、げつまつに リリースする よていです。",
+      "grammar": "〜たら (sau khi) / 〜予定です",
+      "note": "終わったら = khi đã xong thì. 終わるまで = cho đến khi xong (trong suốt thời gian đó), không hợp với hành động release một lần."
+    },
+    {
+      "context": "ディレクター：検索機能を追加できないかな？",
+      "contextMeaning": "Có thêm được chức năng tìm kiếm không nhỉ?",
+      "meaning": "Làm được ạ, nhưng tôi nghĩ sẽ mất khoảng 1 tuần.",
+      "chunks": ["できますが、", "1週間ほど", "かかると", "思います。"],
+      "distractors": ["かかるそうです。"],
+      "reading": "できますが、いっしゅうかんほど かかると おもいます。",
+      "grammar": "〜と思います (ước lượng của mình)",
+      "note": "Ước lượng của chính mình → と思います. そうです là truyền đạt điều nghe được, sai khi tự ước tính công việc."
+    },
+    {
+      "context": "同僚：ログイン画面でエラーが出るって、報告があったよ。",
+      "contextMeaning": "Có báo cáo là màn hình đăng nhập bị lỗi đấy.",
+      "meaning": "Tôi sẽ kiểm tra ngay xem có tái hiện được không.",
+      "chunks": ["再現", "できるか", "どうか、", "すぐ", "確認します。"],
+      "distractors": ["確認してみてください。"],
+      "reading": "さいげん できるか どうか、すぐ かくにんします。",
+      "grammar": "〜かどうか (có ~ hay không)",
+      "note": "再現 (さいげん) = tái hiện lỗi. 〜かどうか確認する = kiểm tra xem có ~ hay không. 確認してみてください là bảo người khác kiểm tra, sai vai."
+    },
+    {
+      "context": "お客様：入力フォームの項目を、減らすことはできますか。",
+      "contextMeaning": "Có thể giảm bớt các mục trong form nhập không?",
+      "meaning": "Vâng, chúng tôi sẽ xóa các mục không bắt buộc ạ.",
+      "chunks": ["はい、", "必須ではない", "項目を", "削除いたします。"],
+      "distractors": ["削除なさいます。"],
+      "reading": "はい、ひっすではない こうもくを さくじょいたします。",
+      "grammar": "〜いたします (khiêm nhường của します)",
+      "note": "Việc bên mình làm cho khách → いたします. なさる là tôn kính, chỉ dùng cho hành động của khách. 必須 (ひっす) = bắt buộc."
+    },
+    {
+      "context": "先輩：コードレビュー、終わった？",
+      "contextMeaning": "Review code xong chưa?",
+      "meaning": "Mới xem được một nửa thôi ạ, nhưng em sẽ làm xong trước chiều nay.",
+      "chunks": ["まだ", "半分しか", "見て", "いませんが、", "今日の午後までに", "終わらせます。"],
+      "distractors": ["半分だけ"],
+      "reading": "まだ はんぶんしか みて いませんが、きょうの ごごまでに おわらせます。",
+      "grammar": "〜しか〜ない / 終わらせる",
+      "note": "しか + phủ định = chỉ mới ~. 半分だけ見ていません lại thành \"chỉ một nửa là chưa xem\", sai nghĩa. 終わらせる = làm cho xong (chủ động hoàn thành)."
+    },
+    {
+      "context": "デザイナー：スマホだと、レイアウトが崩れちゃうみたい。",
+      "contextMeaning": "Hình như trên điện thoại bố cục bị vỡ.",
+      "meaning": "Có thể là do CSS nên mình sửa thử xem nhé.",
+      "chunks": ["CSSの", "問題", "かもしれないので、", "直して", "みます。"],
+      "distractors": ["みせます。"],
+      "reading": "CSSの もんだい かもしれないので、なおして みます。",
+      "grammar": "〜かもしれない / 〜てみる",
+      "note": "てみます = thử làm. てみせます = làm cho xem / quyết làm bằng được, sai sắc thái. レイアウトが崩れる = vỡ layout."
+    },
+    {
+      "context": "ディレクター：その仕様変更、スケジュールに影響ある？",
+      "contextMeaning": "Thay đổi đặc tả đó có ảnh hưởng tới lịch không?",
+      "meaning": "Nếu thêm tính năng này thì release có thể bị trễ khoảng 3 ngày ạ.",
+      "chunks": ["この機能を", "追加すると、", "リリースが", "3日ほど", "遅れる", "かもしれません。"],
+      "alternatives": [["この機能を", "追加すると、", "3日ほど", "リリースが", "遅れる", "かもしれません。"]],
+      "distractors": ["追加しても、"],
+      "reading": "このきのうを ついかすると、リリースが みっかほど おくれる かもしれません。",
+      "grammar": "〜と (điều kiện → kết quả tất yếu)",
+      "note": "追加すると = hễ thêm thì (kéo theo) trễ. 追加しても = dù có thêm thì vẫn…, ngược logic. Khi báo rủi ro lịch, nói rõ con số (3日ほど) để director quyết định."
+    },
+    {
+      "context": "お客様：前のデザインに戻すことはできますか。",
+      "contextMeaning": "Có thể quay lại thiết kế cũ không?",
+      "meaning": "Vâng, chúng tôi đã lưu sẵn phiên bản trước nên có thể quay lại ngay ạ.",
+      "chunks": ["はい、", "以前の", "バージョンを", "保存して", "ありますので、", "すぐに", "戻せます。"],
+      "distractors": ["おきますので、"],
+      "reading": "はい、いぜんの バージョンを ほぞんして ありますので、すぐに もどせます。",
+      "grammar": "〜てある (trạng thái đã được làm sẵn)",
+      "note": "保存してあります = đã được lưu sẵn (kết quả còn đó), nên mới quay lại ngay được. 保存しておきます là sẽ lưu (tương lai), mâu thuẫn với すぐに戻せます."
+    },
+    {
+      "context": "部長：新しいシステムを導入する目的を、説明してくれる？",
+      "contextMeaning": "Giải thích mục đích đưa hệ thống mới vào được không?",
+      "meaning": "Là để giảm công sức nhập liệu thủ công ạ.",
+      "chunks": ["手作業での", "入力の", "手間を", "減らす", "ためです。"],
+      "distractors": ["ようです。"],
+      "reading": "てさぎょうでの にゅうりょくの てまを へらす ためです。",
+      "grammar": "〜ためです (mục đích)",
+      "note": "Vる + ためです = là để ~ (nêu mục đích). ようです = có vẻ (phỏng đoán), sai khi giải thích mục đích. 手間 (てま) = công sức, thời gian bỏ ra."
+    }
+  ]
+}
