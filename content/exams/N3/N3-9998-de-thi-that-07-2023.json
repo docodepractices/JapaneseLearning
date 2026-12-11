@@ -1,0 +1,832 @@
+{
+  "code": "N3-9998",
+  "title": "Đề thi thật tháng 7/2023",
+  "description": "Đề JLPT thật kỳ tháng 7/2023 (bản đánh máy lại của Yuuki Bùi – Tôi Yêu Ngoại Ngữ Group): 言語知識・文字語彙 (30 phút) + 文法・読解 (70 phút); chưa có phần nghe. Câu hỏi và phương án giữ nguyên đề; đã sửa lỗi gõ của bản đánh máy (vd 連転→運転, 野葉→野菜, 2,网円→2,000円); \"約○年前\" ở 問題6 bị thiếu số trong bản gốc. Đáp án và giải thích do Claude tự giải (chưa đối chiếu đáp án chính thức).",
+  "level": "N3",
+  "durationMinutes": 100,
+  "questions": [
+    {
+      "section": "Kanji",
+      "content": "毎日__復習__したので、よくできるようになった。",
+      "explanation": "復習 đọc là「ふくしゅう」(PHỤC TẬP): ôn tập. 復 = ふく (往復 おうふく), 習 = しゅう (練習 れんしゅう).",
+      "options": [
+        { "content": "ふうしゅう", "explanation": "復 đọc ふく, không kéo dài thành ふう." },
+        { "content": "れんしゅう", "explanation": "れんしゅう là 練習 (luyện tập)." },
+        { "content": "ふくしゅう", "isCorrect": true },
+        { "content": "れいしゅう", "explanation": "Không có từ này; 復 = ふく." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "__小型__のラジオが欲しいです。",
+      "explanation": "小型 đọc là「こがた」(TIỂU HÌNH): cỡ nhỏ. 小 = こ, 型 = がた (biến âm từ かた). Đối lại 大型 (おおがた).",
+      "options": [
+        { "content": "こかた", "explanation": "型 biến âm thành がた khi ghép: こがた." },
+        { "content": "しょうがた", "explanation": "小 trong từ này đọc こ, không phải しょう." },
+        { "content": "こがた", "isCorrect": true },
+        { "content": "しょうかた", "explanation": "Sai cả hai: こ + がた." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "理由もないのに、人を__疑って__はいけない。",
+      "explanation": "疑う đọc là「うたがう」(NGHI): nghi ngờ.",
+      "options": [
+        { "content": "きらって", "explanation": "きらう viết là 嫌う: ghét." },
+        { "content": "こわがって", "explanation": "こわがる viết là 怖がる: sợ." },
+        { "content": "しかって", "explanation": "しかる viết là 叱る: mắng." },
+        { "content": "うたがって", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "ここから先は道が__細く__なっている。",
+      "explanation": "細い đọc là「ほそい」(TẾ): hẹp, mảnh. (細かい thì đọc こまかい.)",
+      "options": [
+        { "content": "ひろく", "explanation": "ひろい viết là 広い: rộng." },
+        { "content": "ふとく", "explanation": "ふとい viết là 太い: to, mập." },
+        { "content": "せまく", "explanation": "せまい viết là 狭い: chật hẹp." },
+        { "content": "ほそく", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "川井さんは明日、__退院__するそうです。",
+      "explanation": "退院 đọc là「たいいん」(THOÁI VIỆN): xuất viện. Đối lại 入院 (にゅういん).",
+      "options": [
+        { "content": "たいいん", "isCorrect": true },
+        { "content": "たんいん", "explanation": "退 đọc たい." },
+        { "content": "だいいん", "explanation": "退 không có dấu ゛." },
+        { "content": "だんいん", "explanation": "Sai: 退 = たい." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "パーティーには__夫婦__で参加します。",
+      "explanation": "夫婦 đọc là「ふうふ」(PHU PHỤ): vợ chồng. 夫 đọc ふう (kéo dài), 婦 = ふ (主婦 しゅふ).",
+      "options": [
+        { "content": "ふうふう", "explanation": "婦 đọc ふ (ngắn)." },
+        { "content": "ふうふ", "isCorrect": true },
+        { "content": "ふふう", "explanation": "Kéo dài sai chỗ: ふう + ふ." },
+        { "content": "ふふ", "explanation": "夫 trong từ này đọc ふう (dài)." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "__留守__の間に誰か来たようだ。",
+      "explanation": "留守 đọc là「るす」(LƯU THỦ): vắng nhà. Cách đọc đặc biệt: 留 = る, 守 = す.",
+      "options": [
+        { "content": "るしゅ", "explanation": "守 trong 留守 đọc す." },
+        { "content": "るす", "isCorrect": true },
+        { "content": "りゅうす", "explanation": "留 trong từ này đọc る (りゅう trong 留学)." },
+        { "content": "りゅうしゅ", "explanation": "Sai cả hai." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "これは、とても__高価__な花瓶だそうです。",
+      "explanation": "高価 đọc là「こうか」(CAO GIÁ): đắt tiền. 価 = か (価格 かかく).",
+      "options": [
+        { "content": "こうか", "isCorrect": true },
+        { "content": "ごうか", "explanation": "ごうか là 豪華 (xa hoa); 高 = こう." },
+        { "content": "こうが", "explanation": "価 đọc か, không có dấu ゛." },
+        { "content": "ごうが", "explanation": "Sai cả hai." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "彼は__たんき__だ。",
+      "explanation": "たんき viết là 短気 (ĐOẢN KHÍ): nóng tính, dễ nổi nóng. 短い (みじかい) = ngắn.",
+      "options": [
+        { "content": "男気", "explanation": "男気 (おとこぎ): khí phách nam nhi." },
+        { "content": "単気", "explanation": "単 (たん, ĐƠN) đọc giống nhưng không có từ 単気." },
+        { "content": "短気", "isCorrect": true },
+        { "content": "断気", "explanation": "Không có từ 断気." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "上田さんは少し__しんぱい__しているようだ。",
+      "explanation": "しんぱい viết là 心配 (TÂM PHỐI): lo lắng. 配 = ぱい/はい (配達 はいたつ).",
+      "options": [
+        { "content": "心酔", "explanation": "心酔 (しんすい): say mê, ngưỡng mộ." },
+        { "content": "心配", "isCorrect": true },
+        { "content": "信配", "explanation": "信 (しん, TÍN) đọc giống nhưng sai chữ." },
+        { "content": "信酔", "explanation": "Sai cả hai chữ." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "次はこれを__やいて__ください。",
+      "explanation": "やく viết là 焼く (THIÊU): nướng, đốt.",
+      "options": [
+        { "content": "焼いて", "isCorrect": true },
+        { "content": "燃いて", "explanation": "燃 dùng trong 燃える (もえる, cháy)/燃やす, không đọc やく." },
+        { "content": "煙いて", "explanation": "煙 (けむり): khói." },
+        { "content": "炊いて", "explanation": "炊く (たく): nấu cơm." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "明日、__かならず__来てください。",
+      "explanation": "かならず viết là 必ず (TẤT): nhất định, chắc chắn.",
+      "options": [
+        { "content": "確ず", "explanation": "確 dùng trong 確か (たしか), không có 確ず." },
+        { "content": "要ず", "explanation": "要 dùng trong 要る (いる), không có 要ず." },
+        { "content": "必ず", "isCorrect": true },
+        { "content": "直ず", "explanation": "Không có 直ず." }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "私の学校は__せいふく__がありません。",
+      "explanation": "せいふく viết là 制服 (CHẾ PHỤC): đồng phục. 制 = せい (制度), 服 = ふく (洋服).",
+      "options": [
+        { "content": "清衣", "explanation": "Sai cả hai chữ; 衣 đọc い." },
+        { "content": "制衣", "explanation": "衣 đọc い (衣服 いふく), không phải ふく." },
+        { "content": "清服", "explanation": "清 (せい, THANH: trong sạch) sai chữ." },
+        { "content": "制服", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Kanji",
+      "content": "探していた__やっきょく__が、やっと見つかりました。",
+      "explanation": "やっきょく viết là 薬局 (DƯỢC CỤC): hiệu thuốc. 薬 = やく → やっ, 局 = きょく (郵便局).",
+      "options": [
+        { "content": "薬局", "isCorrect": true },
+        { "content": "薬曲", "explanation": "曲 (きょく) = bài hát, sai chữ." },
+        { "content": "楽局", "explanation": "楽 (らく/がく) nhìn giống 薬 nhưng thiếu bộ 艹." },
+        { "content": "楽曲", "explanation": "楽曲 (がっきょく): tác phẩm âm nhạc." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "雨が降ってきましたが、私の家は近いので、傘がなくても（　　）です。",
+      "explanation": "平気 (へいき): không sao, chẳng hề gì. 〜なくても平気 = không có ~ cũng không sao.",
+      "options": [
+        { "content": "平気", "isCorrect": true },
+        { "content": "安全", "explanation": "安全 (あんぜん): an toàn (khỏi nguy hiểm), không hợp với chuyện mưa." },
+        { "content": "正常", "explanation": "正常 (せいじょう): bình thường (máy móc, chỉ số)." },
+        { "content": "十分", "explanation": "十分 (じゅうぶん): đủ; 〜なくても十分 không tự nhiên." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "仕事で疲れているときは、夕飯を作るのが（　　）ので、外食することが多い。",
+      "explanation": "めんどうくさい: phiền, ngại làm. Mệt nên ngại nấu, hay ăn ngoài.",
+      "options": [
+        { "content": "だらしない", "explanation": "だらしない: luộm thuộm, bê bối (tính cách)." },
+        { "content": "めんどうくさい", "isCorrect": true },
+        { "content": "くわしい", "explanation": "くわしい: chi tiết, am hiểu." },
+        { "content": "にくらしい", "explanation": "にくらしい: đáng ghét." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "ゆうべはほとんど寝ていないので、今日は眠くて何度も（　　）が出てしまう。",
+      "explanation": "あくび: cái ngáp. Buồn ngủ → ngáp. あくびが出る = ngáp.",
+      "options": [
+        { "content": "しゃっくり", "explanation": "しゃっくり: nấc cụt." },
+        { "content": "くしゃみ", "explanation": "くしゃみ: hắt hơi." },
+        { "content": "せき", "explanation": "せき: ho." },
+        { "content": "あくび", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "「私の国の社会問題」という（　　）で、レポートを書くことになった。",
+      "explanation": "テーマ (Thema): chủ đề. 「〜」というテーマで書く = viết theo chủ đề ~.",
+      "options": [
+        { "content": "デザイン", "explanation": "デザイン (design): thiết kế." },
+        { "content": "テーマ", "isCorrect": true },
+        { "content": "サイン", "explanation": "サイン (sign): chữ ký, ký hiệu." },
+        { "content": "ルール", "explanation": "ルール (rule): quy tắc." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "この季節は、昼と夜の気温の（　　）が大きい。",
+      "explanation": "差 (さ, SAI): chênh lệch. 気温の差が大きい = chênh lệch nhiệt độ lớn.",
+      "options": [
+        { "content": "台", "explanation": "台 (だい): bệ, đơn vị đếm máy móc." },
+        { "content": "段", "explanation": "段 (だん): bậc." },
+        { "content": "差", "isCorrect": true },
+        { "content": "列", "explanation": "列 (れつ): hàng, dãy." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "（　　）して、鍵をかけないで家を出てしまった。",
+      "explanation": "うっかり: lơ đễnh, sơ ý. Đi với lỗi vô ý + てしまう.",
+      "options": [
+        { "content": "はっきり", "explanation": "はっきり: rõ ràng." },
+        { "content": "しっかり", "explanation": "しっかり: chắc chắn, cẩn thận — ngược nghĩa." },
+        { "content": "ぴったり", "explanation": "ぴったり: vừa khít." },
+        { "content": "うっかり", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "まだ空席が少しあるので、今なら予約は（　　）です。",
+      "explanation": "可能 (かのう): có thể. Còn chỗ trống nên bây giờ vẫn đặt được.",
+      "options": [
+        { "content": "完全", "explanation": "完全 (かんぜん): hoàn toàn." },
+        { "content": "無駄", "explanation": "無駄 (むだ): vô ích." },
+        { "content": "可能", "isCorrect": true },
+        { "content": "平等", "explanation": "平等 (びょうどう): bình đẳng." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "私のパソコンは古いので、（　　）が遅いです。",
+      "explanation": "動作 (どうさ): hoạt động, thao tác (của máy móc). パソコンの動作が遅い = máy chạy chậm.",
+      "options": [
+        { "content": "行動", "explanation": "行動 (こうどう): hành động (của người)." },
+        { "content": "活動", "explanation": "活動 (かつどう): hoạt động (câu lạc bộ, xã hội)." },
+        { "content": "動作", "isCorrect": true },
+        { "content": "運動", "explanation": "運動 (うんどう): vận động, thể dục." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "来週の説明会は、今日の12時が申し込みの（　　）だ。",
+      "explanation": "期限 (きげん): hạn chót. 申し込みの期限 = hạn đăng ký. Một mốc thời gian (12 giờ) → 期限.",
+      "options": [
+        { "content": "期限", "isCorrect": true },
+        { "content": "期間", "explanation": "期間 (きかん): khoảng thời gian (từ… đến…), không phải một mốc." },
+        { "content": "日程", "explanation": "日程 (にってい): lịch trình." },
+        { "content": "日常", "explanation": "日常 (にちじょう): thường ngày." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "外国で生活するのは楽しいが、ときどき国の料理が（　　）なる。",
+      "explanation": "恋しい (こいしい): nhớ nhung, thèm (thứ ở xa). 国の料理が恋しくなる = nhớ món ăn quê nhà.",
+      "options": [
+        { "content": "恋しく", "isCorrect": true },
+        { "content": "親しく", "explanation": "親しい (したしい): thân thiết (giữa người với người)." },
+        { "content": "苦しく", "explanation": "苦しい (くるしい): đau khổ, khó chịu." },
+        { "content": "貧しく", "explanation": "貧しい (まずしい): nghèo." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "夫とは、3年間（　　）から結婚しました。",
+      "explanation": "付き合う (つきあう): hẹn hò, quen nhau. 3年間付き合ってから結婚 = quen nhau 3 năm rồi cưới.",
+      "options": [
+        { "content": "取り囲んで", "explanation": "取り囲む: bao vây." },
+        { "content": "引き受けて", "explanation": "引き受ける: nhận làm (việc)." },
+        { "content": "思いついて", "explanation": "思いつく: chợt nghĩ ra." },
+        { "content": "付き合って", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "その部屋にある家具の__サイズ__を聞いてきてください。",
+      "explanation": "サイズ (size): kích thước ≈ 大きさ.",
+      "options": [
+        { "content": "重さ", "explanation": "重さ: trọng lượng." },
+        { "content": "数", "explanation": "数: số lượng." },
+        { "content": "形", "explanation": "形: hình dạng." },
+        { "content": "大きさ", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "この部分を__暗記__してください。",
+      "explanation": "暗記する (あんき, ÁM KÝ): học thuộc lòng ≈ 覚える.",
+      "options": [
+        { "content": "読んで", "explanation": "読む: đọc." },
+        { "content": "書いて", "explanation": "書く: viết." },
+        { "content": "覚えて", "isCorrect": true },
+        { "content": "教えて", "explanation": "教える: dạy." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "伊藤さんは魚を料理するのが__得意な__ようだ。",
+      "explanation": "得意 (とくい): giỏi, sở trường ≈ とても上手な. Lưu ý: 得意 là giỏi, không phải thích (好き).",
+      "options": [
+        { "content": "あまり好きじゃない", "explanation": "Ngược nghĩa và sai trục (thích/không thích)." },
+        { "content": "あまり上手じゃない", "explanation": "Ngược nghĩa (苦手)." },
+        { "content": "とても好きな", "explanation": "得意 là giỏi, không phải thích." },
+        { "content": "とても上手な", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "誰にでも__欠点__はあると思う。",
+      "explanation": "欠点 (けってん, KHIẾM ĐIỂM): khuyết điểm ≈ よくないところ.",
+      "options": [
+        { "content": "つまらないところ", "explanation": "Chỗ nhàm chán." },
+        { "content": "よくないところ", "isCorrect": true },
+        { "content": "間違えるところ", "explanation": "Chỗ hay nhầm." },
+        { "content": "忘れるところ", "explanation": "Chỗ hay quên." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "そんなに__どならないで__ください。",
+      "explanation": "どなる (怒鳴る): quát tháo, la lớn ≈ 大声で怒る.",
+      "options": [
+        { "content": "大声で怒らないで", "isCorrect": true },
+        { "content": "強く押さないで", "explanation": "押す: đẩy." },
+        { "content": "たくさん食べないで", "explanation": "Không liên quan." },
+        { "content": "早く歩かないで", "explanation": "Không liên quan." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "「進歩」の使い方として最もよいものはどれか。",
+      "explanation": "進歩 (しんぽ, TIẾN BỘ): (kỹ thuật, năng lực) tiến bộ, phát triển lên trình độ cao hơn. 技術が進歩する.",
+      "options": [
+        { "content": "この会社は社長が一人で始めたが、今は大きな会社に進歩した。", "explanation": "Công ty lớn lên → 成長した / 発展した." },
+        { "content": "技術が進歩して、人々の生活は便利になった。", "isCorrect": true },
+        { "content": "病気が治って、食欲もだんだん進歩してきた。", "explanation": "Ăn ngon miệng trở lại → 食欲が戻ってきた / 出てきた." },
+        { "content": "アパートの家賃が進歩して、来年から5,000円高くなるそうだ。", "explanation": "Tiền nhà tăng → 上がって." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "「話しかける」の使い方として最もよいものはどれか。",
+      "explanation": "話しかける: bắt chuyện, chủ động nói với ai. 観光客に話しかけられた = bị khách du lịch bắt chuyện.",
+      "options": [
+        { "content": "昨日、駅で観光客に英語で話しかけられた。", "isCorrect": true },
+        { "content": "次の旅行の行き先は、家族と話しかけて決めようと思う。", "explanation": "Bàn bạc → 話し合って." },
+        { "content": "名前を話しかけるので、呼ばれた人は手を挙げてください。", "explanation": "Gọi tên → 名前を呼ぶ." },
+        { "content": "先輩にお土産をあげて、お礼を話しかけられました。", "explanation": "Được cảm ơn → お礼を言われました." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "「交流」の使い方として最もよいものはどれか。",
+      "explanation": "交流 (こうりゅう, GIAO LƯU): giao lưu giữa người với người, giữa các nhóm/nước.",
+      "options": [
+        { "content": "二つの色が交流して、きれいなピンク色になりました。", "explanation": "Hai màu trộn lẫn → 混ざって." },
+        { "content": "このドレッシングは、野菜と交流するとおいしいですね。", "explanation": "Hợp với rau → 合う." },
+        { "content": "息子の学校は、海外の人たちと交流する機会が多いようだ。", "isCorrect": true },
+        { "content": "この引き出しには、兄の物と私の物が交流している。", "explanation": "Lẫn lộn → 混ざっている." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "「渋滞」の使い方として最もよいものはどれか。",
+      "explanation": "渋滞 (じゅうたい): kẹt xe, tắc đường. 道が渋滞する.",
+      "options": [
+        { "content": "新しい家の工事が渋滞していて、なかなか引っ越せない。", "explanation": "Công trình bị chậm → 遅れていて." },
+        { "content": "事故で道が渋滞していたので、遅刻してしまった。", "isCorrect": true },
+        { "content": "最近仕事が忙しくて、ストレスが渋滞している。", "explanation": "Căng thẳng tích tụ → たまっている." },
+        { "content": "この商品はあまり売れないので、倉庫の中で渋滞している。", "explanation": "Hàng tồn kho → 余っている / 残っている." }
+      ]
+    },
+    {
+      "section": "Vocabulary",
+      "content": "「にこにこ」の使い方として最もよいものはどれか。",
+      "explanation": "にこにこ: (cười) tủm tỉm, tươi cười vui vẻ.",
+      "options": [
+        { "content": "ガソリンが少なくなって、車が途中で止まりそうでにこにこした。", "explanation": "Lo lắng, hồi hộp → はらはらした / どきどきした." },
+        { "content": "大勢の前で歌ったとき、緊張して胸がにこにこした。", "explanation": "Tim đập vì căng thẳng → どきどきした." },
+        { "content": "昨日から具合が悪くて、今朝も頭が少しにこにこしている。", "explanation": "Đau đầu → ずきずきしている / ふらふらする." },
+        { "content": "遊んでいる私たちを見て、祖母はうれしそうににこにこしていた。", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "歌手の青山ケイは、海外でも人気があり、アジア（　　）中心にいろいろな国でコンサートを行っている。",
+      "explanation": "Nを中心に: lấy N làm trung tâm. アジアを中心に = chủ yếu ở châu Á.",
+      "options": [
+        { "content": "が", "explanation": "Mẫu cố định là 〜を中心に." },
+        { "content": "で", "explanation": "Mẫu cố định là 〜を中心に." },
+        { "content": "の", "explanation": "アジアの中心に = ở trung tâm châu Á, sai nghĩa." },
+        { "content": "を", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "南中学校で、読書の習慣について調査が行われた。調査の結果を見ると、学年が上がる（　　）生徒の読書時間が減っていることがわかる。",
+      "explanation": "Vるにしたがって: càng ~ thì càng (thay đổi theo). Lớp càng cao, thời gian đọc càng giảm.",
+      "options": [
+        { "content": "ことから", "explanation": "ことから = từ việc ~ (căn cứ), không diễn tả thay đổi song song." },
+        { "content": "としたら", "explanation": "としたら = nếu giả sử." },
+        { "content": "にしたがって", "isCorrect": true },
+        { "content": "のに比べて", "explanation": "のに比べて = so với việc ~, không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "友達に誘われて、夏休みに二人で海外旅行に行くことになった。海外旅行は今まで家族（　　）行ったことがないので、楽しみだ。",
+      "explanation": "Nとしか〜ない: chỉ (đi) với N. Trước giờ chỉ đi nước ngoài với gia đình, nên đi với bạn thấy háo hức.",
+      "options": [
+        { "content": "だけで", "explanation": "家族だけで行ったことがない = chưa từng đi chỉ có gia đình, sai nghĩa." },
+        { "content": "だけが", "explanation": "Không hợp ngữ pháp." },
+        { "content": "となら", "explanation": "となら = nếu là với ~ thì, không hợp với ない." },
+        { "content": "としか", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（不動産屋で）\n店員「こちらのアパートはいかがですか。駅から歩いて15分なんですが、広くてきれいですよ。」\n客「ああ、部屋はよさそうなんですが、ちょっと駅から遠いですね。（　　）もう少し近いところがいいんですが……。」",
+      "explanation": "できれば: nếu được thì. Dùng khi nói mong muốn một cách nhẹ nhàng (〜がいいんですが).",
+      "options": [
+        { "content": "できれば", "isCorrect": true },
+        { "content": "別に", "explanation": "別に đi với phủ định: không ~ lắm." },
+        { "content": "せっかく", "explanation": "せっかく = đã cất công…, không hợp." },
+        { "content": "確かに", "explanation": "確かに = đúng là (xác nhận), không hợp với lời mong muốn." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "散歩中、急に雨が（　　）だしたので、慌てて近くの喫茶店に入った。",
+      "explanation": "Vます(bỏ ます) + だす: bắt đầu ~ (đột ngột). 降ります → 降りだす.",
+      "options": [
+        { "content": "降る", "explanation": "だす ghép với thể ます (bỏ ます)." },
+        { "content": "降り", "isCorrect": true },
+        { "content": "降って", "explanation": "Thể て không ghép với だす." },
+        { "content": "降った", "explanation": "Thể た không ghép với だす." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（病院の受付で）\n受付の人「お名前が（　　）、診察室の前でお待ちください。」",
+      "explanation": "受身 + まで: cho đến khi (tên) được gọi. Chủ ngữ là お名前が → dùng bị động 呼ばれる; chờ đến lúc đó → まで.",
+      "options": [
+        { "content": "呼ぶと", "explanation": "お名前が là chủ ngữ nên phải dùng bị động." },
+        { "content": "呼ぶまで", "explanation": "Thiếu bị động: お名前が呼ばれる." },
+        { "content": "呼ばれると", "explanation": "と = hễ được gọi thì… — nhưng câu bảo chờ, nên cần まで." },
+        { "content": "呼ばれるまで", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "今朝は電車が遅れた（　　）、会社に遅刻してしまった。",
+      "explanation": "〜せいで: tại vì (nguyên nhân gây kết quả xấu). Tàu trễ nên đi làm muộn.",
+      "options": [
+        { "content": "間に", "explanation": "間に = trong lúc." },
+        { "content": "点で", "explanation": "点で = ở điểm ~." },
+        { "content": "たびに", "explanation": "たびに = mỗi lần." },
+        { "content": "せいで", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "明日の授業までにテキストを30ページまで（　　）のに、まだ全然読んでいない。",
+      "explanation": "Vておかなければならない: phải làm sẵn ~. Phải đọc trước đến trang 30, vậy mà (のに) chưa đọc chữ nào.",
+      "options": [
+        { "content": "読んでおいてはいけない", "explanation": "Không được đọc trước — ngược ý." },
+        { "content": "読んでおかなければならない", "isCorrect": true },
+        { "content": "読むことにしてはいけない", "explanation": "Không được quyết định đọc — vô nghĩa." },
+        { "content": "読むことにしなければならない", "explanation": "Phải quyết định đọc — không tự nhiên." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "昨日の夜は風の音が気になって、少しも（　　）。",
+      "explanation": "少しも〜ない: không ~ chút nào. 少しも眠れなかった = chẳng ngủ được chút nào.",
+      "options": [
+        { "content": "眠りたかった", "explanation": "少しも phải đi với phủ định." },
+        { "content": "眠ろうとした", "explanation": "少しも phải đi với phủ định." },
+        { "content": "眠れなかった", "isCorrect": true },
+        { "content": "眠らなくなった", "explanation": "なくなった = trở nên không còn ~ (thay đổi lâu dài), không hợp với một đêm." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "私の夢は、いつか自分のケーキ屋を（　　）。",
+      "explanation": "Nは〜ことだ: N là việc ~. 私の夢は…開くことだ (chủ ngữ 夢 → vị ngữ danh từ hóa bằng こと).",
+      "options": [
+        { "content": "開くと思う", "explanation": "夢は〜と思う không khớp chủ–vị." },
+        { "content": "開きたいと思う", "explanation": "夢は〜たいと思う không khớp chủ–vị." },
+        { "content": "開くことだ", "isCorrect": true },
+        { "content": "開きたいことだ", "explanation": "夢 đã mang nghĩa mong muốn, thêm たい là thừa." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "妻「雨、全然（　　）ね。今日は出かけるのやめようか。」\n夫「そうだね。」",
+      "explanation": "Vそうにない: có vẻ không ~. 全然やみそうにない = chẳng có vẻ gì là sẽ tạnh.",
+      "options": [
+        { "content": "やまないはずがない", "explanation": "Không thể nào không tạnh = chắc chắn tạnh, mâu thuẫn với việc hủy đi chơi." },
+        { "content": "やみそうにない", "isCorrect": true },
+        { "content": "やむに違いない", "explanation": "Chắc chắn tạnh — mâu thuẫn." },
+        { "content": "やんでもしかたない", "explanation": "Tạnh cũng vô ích — vô nghĩa." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（大学で）\nA「先輩に聞いたんだけど、今度、駅前に新しいカフェが（　　）よ。」\nB「そうなんだ。楽しみだね。」",
+      "explanation": "〜らしい: nghe nói (truyền đạt thông tin nghe được). 先輩に聞いた → できるらしい.",
+      "options": [
+        { "content": "できるらしい", "isCorrect": true },
+        { "content": "できてほしい", "explanation": "Mong muốn, không hợp với \"nghe từ đàn anh\"." },
+        { "content": "できることがある", "explanation": "Thỉnh thoảng có — không hợp." },
+        { "content": "できたほうがいい", "explanation": "Lời khuyên — không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（美容院で）\n店員「長さは、このぐらいでいいですか。」\n客「もう少し短く（　　）。」\n店員「はい、わかりました。」",
+      "explanation": "短くしてもらえますか: làm (cắt) ngắn thêm giúp tôi được không? Nhờ người khác làm → てもらえますか; làm thay đổi → 〜くする.",
+      "options": [
+        { "content": "してあげますか", "explanation": "てあげる = mình làm cho người khác; khách đang nhờ thợ." },
+        { "content": "なってあげますか", "explanation": "なる là tự biến đổi, và あげる sai chiều." },
+        { "content": "してもらえますか", "isCorrect": true },
+        { "content": "なってもらえますか", "explanation": "短くなる (tóc tự ngắn) không phải việc thợ làm; cần 短くする." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\nパソコンや携帯電話の ＿＿＿ ＿＿＿ ★ ＿＿＿ 原因で、頭が痛くなることもあるそうだ。",
+      "explanation": "Câu đúng: 携帯電話の「見すぎ による 目の疲れ が」原因で、頭が痛くなることもあるそうだ。(Nghe nói mỏi mắt do nhìn máy tính, điện thoại quá nhiều có khi gây đau đầu.) Thứ tự 3 → 2 → 4 → 1, ★ (vị trí 3) là「目の疲れ」. Mẹo: AによるB = B do A; が đứng trước 原因で.",
+      "options": [
+        { "content": "が", "explanation": "Đứng ở vị trí 4 (目の疲れが原因で)." },
+        { "content": "による", "explanation": "Đứng ở vị trí 2." },
+        { "content": "見すぎ", "explanation": "Đứng ở vị trí 1 (携帯電話の見すぎ)." },
+        { "content": "目の疲れ", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n私は子供のとき、ピアノを習っていたが、3年でやめてしまった。何回 ＿＿＿ ＿＿＿ ★ ＿＿＿ 嫌になってしまったのだ。",
+      "explanation": "Câu đúng: 何回「練習しても なかなか 上手に弾けない 曲があって」嫌になってしまったのだ。(Có bài tập bao nhiêu lần cũng mãi không đàn giỏi được nên tôi chán.) Thứ tự 2 → 3 → 1 → 4, ★ (vị trí 3) là「上手に弾けない」. Mẹo: 何回〜ても là cặp; なかなか đi với phủ định 弾けない; 弾けない bổ nghĩa cho 曲.",
+      "options": [
+        { "content": "上手に弾けない", "isCorrect": true },
+        { "content": "練習しても", "explanation": "Đứng ở vị trí 1, ghép với 何回 (何回〜ても)." },
+        { "content": "なかなか", "explanation": "Đứng ở vị trí 2, trước 上手に弾けない." },
+        { "content": "曲があって", "explanation": "Đứng ở vị trí 4, trước 嫌になって." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n失敗をすることは誰にでもある。大切な ＿＿＿ ＿＿＿ ★ ＿＿＿ 考えて、同じ失敗を繰り返さないようにすることだ。",
+      "explanation": "Câu đúng: 大切な「のは どうして 失敗をしてしまった のか」考えて…ことだ。(Điều quan trọng là nghĩ xem vì sao mình thất bại và cố không lặp lại.) Thứ tự 4 → 2 → 1 → 3, ★ (vị trí 3) là「失敗をしてしまった」. Mẹo: 大切なのは〜ことだ; câu hỏi lồng どうして〜のか đứng trước 考えて.",
+      "options": [
+        { "content": "失敗をしてしまった", "isCorrect": true },
+        { "content": "どうして", "explanation": "Đứng ở vị trí 2." },
+        { "content": "のか", "explanation": "Đứng ở vị trí 4, kết thúc câu hỏi lồng trước 考えて." },
+        { "content": "のは", "explanation": "Đứng ở vị trí 1 (大切なのは)." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n（教室で）\n南「西川さんの誕生日に、何かプレゼントをあげない？」\n森「いいね。スポーツが好きだと言っていた ＿＿＿ ＿＿＿ ★ ＿＿＿？」",
+      "explanation": "Câu đúng: スポーツが好きだと言っていた「から タオル とか いいんじゃない」？(Cậu ấy bảo thích thể thao nên tặng khăn chẳng hạn được đấy chứ?) Thứ tự 2 → 4 → 3 → 1, ★ (vị trí 3) là「とか」. Mẹo: Nとか = N chẳng hạn; いいんじゃない đứng cuối trước dấu ？.",
+      "options": [
+        { "content": "いいんじゃない", "explanation": "Đứng ở vị trí 4, cuối câu." },
+        { "content": "から", "explanation": "Đứng ở vị trí 1 (言っていたから)." },
+        { "content": "とか", "isCorrect": true },
+        { "content": "タオル", "explanation": "Đứng ở vị trí 2." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n（講演会で）\n司会者「本日は、鳥の ＿＿＿ ＿＿＿ ★ ＿＿＿ 見ることができる様々な鳥について、お話をしていただきます。」",
+      "explanation": "Câu đúng: 鳥の「専門家で いらっしゃる 花子先生に 都会で」見ることができる様々な鳥について…(Hôm nay cô Hanako, chuyên gia về chim, sẽ nói về các loài chim có thể thấy ở thành phố.) Thứ tự 1 → 3 → 4 → 2, ★ (vị trí 3) là「花子先生に」. Mẹo: Nでいらっしゃる (kính ngữ của である) bổ nghĩa cho 先生; 先生に + お話をしていただく; 都会で bổ nghĩa cho 見ることができる.",
+      "options": [
+        { "content": "専門家で", "explanation": "Đứng ở vị trí 1 (鳥の専門家で)." },
+        { "content": "都会で", "explanation": "Đứng ở vị trí 4, trước 見ることができる." },
+        { "content": "いらっしゃる", "explanation": "Đứng ở vị trí 2 (専門家でいらっしゃる)." },
+        { "content": "花子先生に", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "passage": "以下は、留学生の作文である。\n\n仲間からのメッセージ　　ブイ　フゥ　テユエン\n\n日本に来てから2年間、私は大学の近くのレストランでアルバイトをしていました。店の人はみんな親切で、仕事で使う日本語がわからなくて私が困っていると、いつも優しく教えてくれました。大変なときもありましたが、みんなが助けてくれたので、続けることができました。\n（19）今学期から勉強が忙しくなって、先月アルバイトを辞めました。アルバイトの最終日に、店長から大きなカードをもらいました。店長は、店の仲間全員がメッセージを書いたと教えてくれました。カードに（20）のは、たくさんの感謝の言葉や応援の言葉でした。私はうれしくて、カードのメッセージを読みながら泣いてしまいました。\nもらったカードは部屋に飾って、（21）に行く前に必ず見ています。頑張って働いた2年間が目に見えるものになった感じがして、カードを見ると、元気が出ます。どんなに勉強が大変になっても、（22）。",
+      "content": "（19）に入るものはどれか。",
+      "explanation": "でも: nhưng. Đoạn trước: nhờ mọi người giúp nên tiếp tục làm được; đoạn sau: nhưng học kỳ này bận học nên nghỉ việc → quan hệ đối lập.",
+      "options": [
+        { "content": "でも", "isCorrect": true },
+        { "content": "だから", "explanation": "だから = vì vậy; việc nghỉ làm không phải kết quả của việc được giúp đỡ." },
+        { "content": "すると", "explanation": "すると = thế rồi thì (việc xảy ra tiếp theo), không hợp." },
+        { "content": "そのうえ", "explanation": "そのうえ = hơn nữa (bổ sung cùng chiều), không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "passage": "以下は、留学生の作文である。\n\n仲間からのメッセージ　　ブイ　フゥ　テユエン\n\n日本に来てから2年間、私は大学の近くのレストランでアルバイトをしていました。店の人はみんな親切で、仕事で使う日本語がわからなくて私が困っていると、いつも優しく教えてくれました。大変なときもありましたが、みんなが助けてくれたので、続けることができました。\n（19）今学期から勉強が忙しくなって、先月アルバイトを辞めました。アルバイトの最終日に、店長から大きなカードをもらいました。店長は、店の仲間全員がメッセージを書いたと教えてくれました。カードに（20）のは、たくさんの感謝の言葉や応援の言葉でした。私はうれしくて、カードのメッセージを読みながら泣いてしまいました。\nもらったカードは部屋に飾って、（21）に行く前に必ず見ています。頑張って働いた2年間が目に見えるものになった感じがして、カードを見ると、元気が出ます。どんなに勉強が大変になっても、（22）。",
+      "content": "（20）に入るものはどれか。",
+      "explanation": "カードに書かれていたのは: những gì được viết trên thiệp (bị động, tình trạng đã có sẵn khi người viết đọc).",
+      "options": [
+        { "content": "書いておいた", "explanation": "Người viết không tự viết vào thiệp." },
+        { "content": "書きたかった", "explanation": "Người viết không phải người viết lời nhắn." },
+        { "content": "書かれていた", "isCorrect": true },
+        { "content": "書いてほしかった", "explanation": "Mong được viết — không hợp, lời nhắn đã có sẵn." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "passage": "以下は、留学生の作文である。\n\n仲間からのメッセージ　　ブイ　フゥ　テユエン\n\n日本に来てから2年間、私は大学の近くのレストランでアルバイトをしていました。店の人はみんな親切で、仕事で使う日本語がわからなくて私が困っていると、いつも優しく教えてくれました。大変なときもありましたが、みんなが助けてくれたので、続けることができました。\n（19）今学期から勉強が忙しくなって、先月アルバイトを辞めました。アルバイトの最終日に、店長から大きなカードをもらいました。店長は、店の仲間全員がメッセージを書いたと教えてくれました。カードに（20）のは、たくさんの感謝の言葉や応援の言葉でした。私はうれしくて、カードのメッセージを読みながら泣いてしまいました。\nもらったカードは部屋に飾って、（21）に行く前に必ず見ています。頑張って働いた2年間が目に見えるものになった感じがして、カードを見ると、元気が出ます。どんなに勉強が大変になっても、（22）。",
+      "content": "（21）に入るものはどれか。",
+      "explanation": "大学に行く前に必ず見ています: trước khi đến trường đều nhìn thiệp. Người viết đã nghỉ làm thêm, giờ chỉ đi học, nên nơi đi hằng ngày là 大学.",
+      "options": [
+        { "content": "そこ", "explanation": "そこ không có nơi nào phù hợp để chỉ tới (nơi nhắc gần nhất là 部屋)." },
+        { "content": "大学", "isCorrect": true },
+        { "content": "その大学", "explanation": "その大学 nghe như một trường khác vừa được nhắc; đây là trường của chính người viết." },
+        { "content": "そういうところ", "explanation": "Không có nơi nào được mô tả để chỉ bằng そういう." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "passage": "以下は、留学生の作文である。\n\n仲間からのメッセージ　　ブイ　フゥ　テユエン\n\n日本に来てから2年間、私は大学の近くのレストランでアルバイトをしていました。店の人はみんな親切で、仕事で使う日本語がわからなくて私が困っていると、いつも優しく教えてくれました。大変なときもありましたが、みんなが助けてくれたので、続けることができました。\n（19）今学期から勉強が忙しくなって、先月アルバイトを辞めました。アルバイトの最終日に、店長から大きなカードをもらいました。店長は、店の仲間全員がメッセージを書いたと教えてくれました。カードに（20）のは、たくさんの感謝の言葉や応援の言葉でした。私はうれしくて、カードのメッセージを読みながら泣いてしまいました。\nもらったカードは部屋に飾って、（21）に行く前に必ず見ています。頑張って働いた2年間が目に見えるものになった感じがして、カードを見ると、元気が出ます。どんなに勉強が大変になっても、（22）。",
+      "content": "（22）に入るものはどれか。",
+      "explanation": "どんなに〜ても、頑張ることができそうです: dù việc học vất vả đến đâu, có vẻ mình vẫn cố gắng được (nhờ tấm thiệp). Câu kết nói dự cảm về tương lai của chính mình.",
+      "options": [
+        { "content": "頑張っているのです", "explanation": "のです giải thích, không hợp với \"dù khó đến đâu (tương lai)\"." },
+        { "content": "頑張ることができるからです", "explanation": "からです chỉ lý do, không có gì để giải thích." },
+        { "content": "頑張っているみたいです", "explanation": "みたい dùng để phỏng đoán về người khác/sự việc, không nói về chính mình." },
+        { "content": "頑張ることができそうです", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "これは、あるホテルにチェックインした人が、フロントでもらったちらしである。\n\n8月11日・12日にホテル岩中にお泊まりのお客様\n「岩中村夏祭り」のご案内\n\n8月11日(土)・12日(日)に、岩中公園で夏祭りが行われます。\n会場とホテルの間は、ホテルのバスのご利用が可能です（約5分）。\n浴衣を着ている方は、会場内のどの店でもドリンクが1杯無料になります。皆様も、浴衣を着て出かけてみてはいかがでしょうか。\nホテルでは、お好きな浴衣と帯を特別料金【1日2,000円】でお貸しします（浴衣の着方がわからない方は、お手伝いいたします）。\nご希望の方は、フロントでお申し込みください。\n\nホテル岩中",
+      "content": "夏祭りの日にホテル岩中に泊まっている人が、ホテルから受けられるサービスとして合っているのはどれか。",
+      "explanation": "「ホテルでは、お好きな浴衣と帯を特別料金でお貸しします」→ thuê yukata và obi tùy chọn với giá đặc biệt.",
+      "options": [
+        { "content": "浴衣を着れば、夏祭り会場まで、ホテルのバスが利用できる。", "explanation": "Xe buýt cho mọi khách trọ, không cần mặc yukata." },
+        { "content": "ホテルのレストランで、ドリンクが1杯無料で飲める。", "explanation": "Đồ uống miễn phí ở các quầy trong hội chợ, không phải nhà hàng khách sạn." },
+        { "content": "ホテルから、好きな浴衣と帯が特別料金で借りられる。", "isCorrect": true },
+        { "content": "浴衣と帯の料金のほかに2,000円払えば、ホテルの人に着るのを手伝ってもらえる。", "explanation": "2,000円 là tiền thuê; giúp mặc được kèm theo, không trả thêm." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "先月、留学していたアメリカから帰国した。そして、知り合いに頼まれ、4月から大学で数学を教えることになった。働き始める前に、実家の部屋を整理しようと思って掃除をしていたら、小学生のときに書いた「私の夢」という作文が出てきた。そこには、先生になりたいと書いてあった。そんなことはすっかり忘れていたが、小さいときにそう書いていたのだ。とても驚いたが、子供のころの夢が本当になったのだし、__頑張ろう__と思う。",
+      "content": "__頑張ろう__とあるが、どうしてそう思ったのか。",
+      "explanation": "Hồi tiểu học viết muốn làm giáo viên, nhưng đã quên mất (すっかり忘れていた). Giờ được dạy đại học → giấc mơ đã quên thành hiện thực.",
+      "options": [
+        { "content": "自分でも忘れていた、アメリカに留学したいという夢が本当になったから。", "explanation": "Giấc mơ trong bài văn là làm giáo viên, không phải du học." },
+        { "content": "自分でも忘れていた、先生になりたいという夢が本当になったから。", "isCorrect": true },
+        { "content": "子供のころからずっと行きたいと思い続けていたアメリカに留学できたから。", "explanation": "Không nói luôn muốn đi Mỹ." },
+        { "content": "子供のころからずっとなりたいと思い続けていた先生になれたから。", "explanation": "Người viết đã quên giấc mơ, không phải \"luôn nghĩ đến\"." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "これはある日本語学校から学生に届いたメールである。\n\n学校がもらった招待券の試合は今週末です。\n日時：2月27日(土)　開場13時　試合開始14時\n場所：春山公園野球場\nまだ招待券を受け取っていない人は、26日(金)までに事務室に取りに来てください。\n自分だけで行くのが不安だと言う人がいたので、中川先生が一緒に行くことになりました。\n一緒に行きたい人は、12時に学校に集合してください。その場合、招待券は当日、中川先生からもらってもいいです。\n自分で行く人は、学校にも野球場にも集合する必要はありません。\n寒いですから、暖かい服装で行きましょう。\n\n川野日本語学校",
+      "content": "このメールによると、自分で野球場に行こうと思っている学生が、必ずしなければならないことは何か。",
+      "explanation": "Chỉ người đi cùng thầy mới được nhận vé hôm đó. Người tự đi phải nhận vé ở văn phòng trước ngày 26, và không cần tập trung ở đâu.",
+      "options": [
+        { "content": "26日までに学校で招待券を受け取っておく。", "isCorrect": true },
+        { "content": "26日までに学校で招待券を受け取って、当日、13時に野球場の前に集合する。", "explanation": "Người tự đi không cần tập trung ở sân." },
+        { "content": "当日、12時に学校に行って、招待券を中川先生から受け取る。", "explanation": "Đây là cách của người đi cùng thầy Nakagawa." },
+        { "content": "当日、13時に野球場に行って、招待券を中川先生から受け取る。", "explanation": "Thầy chỉ phát vé ở trường lúc 12 giờ cho người đi cùng." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "面白い実験を行った研究者がいる。その実験では、ある魚の顔に汚れをつけて鏡を見せた。すると、その魚は砂で汚れを落とすような動きをしてから、また鏡を見た。これは、自分の顔についた汚れを落とし、その後、汚れが消えたかどうかを確認する動作なのだそうだ。鏡の中にいる自分を見て、それが自分自身だとわかるのは、サルなどの頭のいい動物だけだと考えられていた。しかし、魚にもそれができるものがいるのだと、この研究者は言っている。",
+      "content": "この実験から、魚の中には、どのようなものがいることがわかったか。",
+      "explanation": "「鏡の中にいる自分を見て、それが自分自身だとわかる」việc tưởng chỉ khỉ làm được, nhưng có loài cá cũng làm được → nhận ra cá trong gương là chính mình.",
+      "options": [
+        { "content": "鏡を見て、自分に汚れをつけるものがいる。", "explanation": "Vết bẩn do nhà nghiên cứu bôi lên, cá thì làm sạch nó." },
+        { "content": "鏡の中の魚が自分だとわかるものがいる。", "isCorrect": true },
+        { "content": "鏡に気づくと、すぐに鏡の前に行きたがるものがいる。", "explanation": "Không được nhắc đến." },
+        { "content": "鏡が汚れていたら、きれいにしようとするものがいる。", "explanation": "Vết bẩn ở mặt cá, không phải trên gương." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "最近、私と同じ70歳の友人が、自宅の車庫の壁に車をぶつけてしまったそうだ。私は運転に自信があったが、その話を聞いて、安全に運転が続けられるか不安になってきた。それで、__①運転をやめることにして__、車を売った。\nただ、一つ__②困ったこと__があった。私は妻と二人で丘の上の家に住んでいる。毎日の買い物はこれまでと変わらず、二人で坂の下のスーパーまで行く。初めは、運動にもなるし、スーパーまで歩けばいいと考えていた。しかし、車を使わず荷物を持って坂を上がって帰るのは、思ったより大変だったのだ。\n引っ越そうかと話すようになったとき、近所にスーパーの車がとまっているのを見た。インターネットで注文すると、店の商品は何でも届けてくれるそうだ。直接見て選べないので不安もあったが、まずは、肉と野菜を注文してみた。\n翌日届いた品物はどれもとても良かった。配達料はかかるが、便利さのほうが重要だ。いい方法が見つかった。これで引っ越しをしなくてもよさそうである。",
+      "content": "__①運転をやめることにして__とあるが、それはなぜか。",
+      "explanation": "Nghe bạn cùng tuổi 70 đâm xe vào tường, \"tôi\" bắt đầu lo không biết mình có lái an toàn tiếp được không → bỏ lái.",
+      "options": [
+        { "content": "運転に自信があったのに、車をぶつけてしまったから。", "explanation": "Người đâm xe là bạn, không phải \"tôi\"." },
+        { "content": "自分も安全に運転が続けられるか心配になったから。", "isCorrect": true },
+        { "content": "若いころから自分の運転技術に不安があったから。", "explanation": "\"Tôi\" vốn tự tin về khả năng lái xe." },
+        { "content": "車の運転をやめたほうがいいと妻に言われたから。", "explanation": "Vợ không nói điều này." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "最近、私と同じ70歳の友人が、自宅の車庫の壁に車をぶつけてしまったそうだ。私は運転に自信があったが、その話を聞いて、安全に運転が続けられるか不安になってきた。それで、__①運転をやめることにして__、車を売った。\nただ、一つ__②困ったこと__があった。私は妻と二人で丘の上の家に住んでいる。毎日の買い物はこれまでと変わらず、二人で坂の下のスーパーまで行く。初めは、運動にもなるし、スーパーまで歩けばいいと考えていた。しかし、車を使わず荷物を持って坂を上がって帰るのは、思ったより大変だったのだ。\n引っ越そうかと話すようになったとき、近所にスーパーの車がとまっているのを見た。インターネットで注文すると、店の商品は何でも届けてくれるそうだ。直接見て選べないので不安もあったが、まずは、肉と野菜を注文してみた。\n翌日届いた品物はどれもとても良かった。配達料はかかるが、便利さのほうが重要だ。いい方法が見つかった。これで引っ越しをしなくてもよさそうである。",
+      "content": "__②困ったこと__とあるが、どんなことか。",
+      "explanation": "「荷物を持って坂を上がって帰るのは、思ったより大変だった」→ mang đồ mua về đi bộ lên dốc vất vả hơn tưởng tượng.",
+      "options": [
+        { "content": "毎日、妻と二人でスーパーに買い物に行かなければならなくなったこと。", "explanation": "Việc đi chợ cùng vợ vẫn như trước (これまでと変わらず)." },
+        { "content": "今までより遠くのスーパーまで、買い物に行かなければならなくなったこと。", "explanation": "Vẫn là siêu thị dưới dốc như cũ." },
+        { "content": "スーパーに行くとき、ついでにしていた運動ができなくなり、運動不足になったこと。", "explanation": "Ngược lại, đi bộ còn thành vận động." },
+        { "content": "スーパーで買った物を歩いて持って帰ってくるのが、予想ほど楽ではなかったこと。", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "最近、私と同じ70歳の友人が、自宅の車庫の壁に車をぶつけてしまったそうだ。私は運転に自信があったが、その話を聞いて、安全に運転が続けられるか不安になってきた。それで、__①運転をやめることにして__、車を売った。\nただ、一つ__②困ったこと__があった。私は妻と二人で丘の上の家に住んでいる。毎日の買い物はこれまでと変わらず、二人で坂の下のスーパーまで行く。初めは、運動にもなるし、スーパーまで歩けばいいと考えていた。しかし、車を使わず荷物を持って坂を上がって帰るのは、思ったより大変だったのだ。\n引っ越そうかと話すようになったとき、近所にスーパーの車がとまっているのを見た。インターネットで注文すると、店の商品は何でも届けてくれるそうだ。直接見て選べないので不安もあったが、まずは、肉と野菜を注文してみた。\n翌日届いた品物はどれもとても良かった。配達料はかかるが、便利さのほうが重要だ。いい方法が見つかった。これで引っ越しをしなくてもよさそうである。",
+      "content": "スーパーのサービスを利用して、「私」は今、引っ越しについてどう考えているか。",
+      "explanation": "「翌日届いた品物はどれもとても良かった」「これで引っ越しをしなくてもよさそうである」→ hài lòng với hàng giao, dùng dịch vụ này thì không cần chuyển nhà.",
+      "options": [
+        { "content": "買った商品を持って帰るのが大変なので、スーパーの近くに引っ越したほうがいいかもしれない。", "explanation": "Đã có dịch vụ giao hàng nên không cần chuyển." },
+        { "content": "買った商品を届けてもらうと配達料がかかるので、スーパーの近くに引っ越したほうがいいかもしれない。", "explanation": "\"Tôi\" cho rằng sự tiện lợi quan trọng hơn phí giao." },
+        { "content": "届けてもらった商品に満足したし、今後はこのサービスを利用すれば、引っ越す必要はない。", "isCorrect": true },
+        { "content": "届けてもらった商品の中には満足できないものもあったが、このサービスを利用すれば、引っ越す必要はないだろう。", "explanation": "Mọi món đều rất tốt (どれもとても良かった)." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "日本では、音楽を聞きに行ったり、絵や映画を見に行ったりすることが好きな人でも、子供が小さいうちは、__①行くのを我慢してしまうことがあります__。子供は、騒いでしまう心配があるので連れて行けないし、人に預けることも簡単ではないからです。\nしかし、最近は少しずつですが、子供を預かってくれる音楽会場や美術館、映画館などが増えてきました。また、__②親子が楽しめるように工夫をする__ところも出てきています。例えば、ある映画館では、映画の間も会場を少し明るくしておくそうです。暗いと、怖がって泣いてしまう子供がいるからです。大きな音を聞くと、びっくりする子供もいるので、音も大きすぎないようにしてあります。\nこのように、最近は、小さな子供がいる人が安心して、出かけて楽しめる場所が増えてきています。",
+      "content": "__①行くのを我慢してしまうことがあります__とあるが、どうしてか。",
+      "explanation": "「子供は、騒いでしまう心配があるので連れて行けないし、人に預けることも簡単ではないから」→ mang con theo cũng khó, gửi con để bố mẹ đi riêng cũng khó.",
+      "options": [
+        { "content": "音楽や絵や映画などを楽しめる場所が、近くにないことが多いから。", "explanation": "Bài không nói thiếu địa điểm." },
+        { "content": "子供の世話をするのに忙しくて、時間がないから。", "explanation": "Bài không nói vì bận." },
+        { "content": "子供を連れて行くのも、親だけで出かけるのも難しいから。", "isCorrect": true },
+        { "content": "大人だけでなく、子供の料金も払わなければならないから。", "explanation": "Không nhắc đến tiền vé." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "日本では、音楽を聞きに行ったり、絵や映画を見に行ったりすることが好きな人でも、子供が小さいうちは、__①行くのを我慢してしまうことがあります__。子供は、騒いでしまう心配があるので連れて行けないし、人に預けることも簡単ではないからです。\nしかし、最近は少しずつですが、子供を預かってくれる音楽会場や美術館、映画館などが増えてきました。また、__②親子が楽しめるように工夫をする__ところも出てきています。例えば、ある映画館では、映画の間も会場を少し明るくしておくそうです。暗いと、怖がって泣いてしまう子供がいるからです。大きな音を聞くと、びっくりする子供もいるので、音も大きすぎないようにしてあります。\nこのように、最近は、小さな子供がいる人が安心して、出かけて楽しめる場所が増えてきています。",
+      "content": "__②親子が楽しめるように工夫をする__とあるが、どのようなことをしている映画館があると言っているか。",
+      "explanation": "Rạp để đèn hơi sáng (trẻ không sợ tối) và âm thanh không quá to (trẻ không giật mình).",
+      "options": [
+        { "content": "子供と親が話しながら映画が見られる特別な席を用意する。", "explanation": "Không nhắc đến ghế đặc biệt." },
+        { "content": "子供が騒ぐ音が気にならないように、映画の音を大きくする。", "explanation": "Ngược lại: để âm thanh không quá to." },
+        { "content": "子供にも大人にも楽しんで見てもらえるような映画を選ぶ。", "explanation": "Không nói về chọn phim." },
+        { "content": "子供が怖がったり驚いたりしないような明るさや音量にする。", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "日本では、音楽を聞きに行ったり、絵や映画を見に行ったりすることが好きな人でも、子供が小さいうちは、__①行くのを我慢してしまうことがあります__。子供は、騒いでしまう心配があるので連れて行けないし、人に預けることも簡単ではないからです。\nしかし、最近は少しずつですが、子供を預かってくれる音楽会場や美術館、映画館などが増えてきました。また、__②親子が楽しめるように工夫をする__ところも出てきています。例えば、ある映画館では、映画の間も会場を少し明るくしておくそうです。暗いと、怖がって泣いてしまう子供がいるからです。大きな音を聞くと、びっくりする子供もいるので、音も大きすぎないようにしてあります。\nこのように、最近は、小さな子供がいる人が安心して、出かけて楽しめる場所が増えてきています。",
+      "content": "この文章のテーマは何か。",
+      "explanation": "Câu kết:「小さな子供がいる人が安心して、出かけて楽しめる場所が増えてきています」→ môi trường để bố mẹ có con nhỏ cũng thưởng thức âm nhạc, phim ảnh đang hình thành.",
+      "options": [
+        { "content": "日本で、子供がいる親も音楽や映画を楽しめる環境ができてきたこと。", "isCorrect": true },
+        { "content": "日本で、大人と子供が一緒に楽しめる音楽や映画が減ってきたこと。", "explanation": "Ngược lại: đang tăng lên." },
+        { "content": "日本で、大人だけで音楽会や映画に出かける親が増えてきたこと。", "explanation": "Bài nói về nơi trông trẻ và nơi cả nhà cùng đi, không phải bố mẹ đi riêng tăng." },
+        { "content": "日本で、音楽や映画を楽しむ子供が増えてきたこと。", "explanation": "Trọng tâm là bố mẹ có con nhỏ, không phải trẻ em." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "1年に2万通も感謝の手紙がくる会社がある。\n四国にある__①靴の会社__だ。初めはスリッパを作っていたのだが、約○年前、お年寄りのための介護施設（注）の経営者から、こんな相談をされた。\n「施設内でお年寄りがよく転ぶので、困っているんです。いろいろ工夫しても解決できません。靴に問題がありそうなんです。」\nそれで、お年寄りのための安全な靴を作ることにしたそうだ。社長はまず、約500人のお年寄りの足を観察して、歩き方を調査することにした。そうして作った靴を履いてもらい、意見を聞きながら悪いところを直していった。2年後、「お年寄りのための靴」が完成したが、初めはあまり売れなかった。\nそこで、__②調査結果をもう一度確認することにした__。すると、あることがわかった。お年寄りの中には年をとって片方の足だけが悪くなったり、足の形が変わってしまい左右の足の大きさが違ってきたりして、困っている人が少なくない。左右のセットではなく、片方の靴だけが必要な人もいるのだ。そこで、「お年寄りのための靴」を片方でも買えるようにした。\n靴の会社を経営しているある先輩からは、__③そんなこと__をしたら経営がうまくいかなくなると反対されたが、社長はこの新しい販売方法を実行した。困っている人の問題を解決するためにいいものを作り、今までの靴の売り方とは全く違った売り方で、それが必要な人のところに届けようとしたのである。\n今では、この靴は1年に18万足以上も売れている。2万通も感謝の手紙がくるのは、__④このような会社__の姿勢があるからではないだろうか。\n\n（注）お年寄りのための介護施設：お年寄りが世話を受けながら生活する場所",
+      "content": "__①靴の会社__は、どうしてお年寄りのための靴を作ることにしたか。",
+      "explanation": "Chủ viện dưỡng lão nhờ tư vấn: người già hay ngã, có vẻ do giày →「それで…作ることにした」.",
+      "options": [
+        { "content": "お年寄りから、いい靴を作ってほしいという手紙がたくさんきたから。", "explanation": "Thư cảm ơn đến sau khi bán giày, không phải lý do bắt đầu." },
+        { "content": "お年寄りが室内でスリッパを履かなくなり、靴を履くようになったから。", "explanation": "Không được nhắc đến." },
+        { "content": "お年寄りのための介護施設の経営者から、靴について相談されたから。", "isCorrect": true },
+        { "content": "お年寄りの歩き方を調査して、靴の問題点を見つけたから。", "explanation": "Khảo sát cách đi là việc làm sau khi đã quyết định làm giày." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "1年に2万通も感謝の手紙がくる会社がある。\n四国にある__①靴の会社__だ。初めはスリッパを作っていたのだが、約○年前、お年寄りのための介護施設（注）の経営者から、こんな相談をされた。\n「施設内でお年寄りがよく転ぶので、困っているんです。いろいろ工夫しても解決できません。靴に問題がありそうなんです。」\nそれで、お年寄りのための安全な靴を作ることにしたそうだ。社長はまず、約500人のお年寄りの足を観察して、歩き方を調査することにした。そうして作った靴を履いてもらい、意見を聞きながら悪いところを直していった。2年後、「お年寄りのための靴」が完成したが、初めはあまり売れなかった。\nそこで、__②調査結果をもう一度確認することにした__。すると、あることがわかった。お年寄りの中には年をとって片方の足だけが悪くなったり、足の形が変わってしまい左右の足の大きさが違ってきたりして、困っている人が少なくない。左右のセットではなく、片方の靴だけが必要な人もいるのだ。そこで、「お年寄りのための靴」を片方でも買えるようにした。\n靴の会社を経営しているある先輩からは、__③そんなこと__をしたら経営がうまくいかなくなると反対されたが、社長はこの新しい販売方法を実行した。困っている人の問題を解決するためにいいものを作り、今までの靴の売り方とは全く違った売り方で、それが必要な人のところに届けようとしたのである。\n今では、この靴は1年に18万足以上も売れている。2万通も感謝の手紙がくるのは、__④このような会社__の姿勢があるからではないだろうか。\n\n（注）お年寄りのための介護施設：お年寄りが世話を受けながら生活する場所",
+      "content": "__②調査結果をもう一度確認することにした__とあるが、その結果、例えばどんなことがわかったか。",
+      "explanation": "「足の形が変わってしまい左右の足の大きさが違ってきたり」→ có người già bàn chân trái phải thay đổi khác nhau.",
+      "options": [
+        { "content": "お年寄りには、転びやすい人がいること。", "explanation": "Đã biết từ lúc đầu (lý do làm giày), không phải phát hiện mới." },
+        { "content": "お年寄りには、靴の値段が高いと思っている人がいること。", "explanation": "Không nhắc đến giá." },
+        { "content": "お年寄りになると、靴を履く機会が減る人がいること。", "explanation": "Không được nhắc đến." },
+        { "content": "お年寄りになると、右と左で足の形が変わる人がいること。", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "1年に2万通も感謝の手紙がくる会社がある。\n四国にある__①靴の会社__だ。初めはスリッパを作っていたのだが、約○年前、お年寄りのための介護施設（注）の経営者から、こんな相談をされた。\n「施設内でお年寄りがよく転ぶので、困っているんです。いろいろ工夫しても解決できません。靴に問題がありそうなんです。」\nそれで、お年寄りのための安全な靴を作ることにしたそうだ。社長はまず、約500人のお年寄りの足を観察して、歩き方を調査することにした。そうして作った靴を履いてもらい、意見を聞きながら悪いところを直していった。2年後、「お年寄りのための靴」が完成したが、初めはあまり売れなかった。\nそこで、__②調査結果をもう一度確認することにした__。すると、あることがわかった。お年寄りの中には年をとって片方の足だけが悪くなったり、足の形が変わってしまい左右の足の大きさが違ってきたりして、困っている人が少なくない。左右のセットではなく、片方の靴だけが必要な人もいるのだ。そこで、「お年寄りのための靴」を片方でも買えるようにした。\n靴の会社を経営しているある先輩からは、__③そんなこと__をしたら経営がうまくいかなくなると反対されたが、社長はこの新しい販売方法を実行した。困っている人の問題を解決するためにいいものを作り、今までの靴の売り方とは全く違った売り方で、それが必要な人のところに届けようとしたのである。\n今では、この靴は1年に18万足以上も売れている。2万通も感謝の手紙がくるのは、__④このような会社__の姿勢があるからではないだろうか。\n\n（注）お年寄りのための介護施設：お年寄りが世話を受けながら生活する場所",
+      "content": "__③そんなこと__とあるが、それは何か。",
+      "explanation": "そんなこと chỉ việc vừa nói ngay trước:「片方でも買えるようにした」→ bán giày lẻ từng chiếc.",
+      "options": [
+        { "content": "調査にお金をかけること。", "explanation": "Không phải điều bị phản đối." },
+        { "content": "左右の大きさが同じ靴だけを売ること。", "explanation": "Đây là cách bán thông thường, ngược với phương pháp mới." },
+        { "content": "「お年寄りのための靴」だけを作ること。", "explanation": "Không được nhắc đến." },
+        { "content": "片方ずつでも靴を売ること。", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "1年に2万通も感謝の手紙がくる会社がある。\n四国にある__①靴の会社__だ。初めはスリッパを作っていたのだが、約○年前、お年寄りのための介護施設（注）の経営者から、こんな相談をされた。\n「施設内でお年寄りがよく転ぶので、困っているんです。いろいろ工夫しても解決できません。靴に問題がありそうなんです。」\nそれで、お年寄りのための安全な靴を作ることにしたそうだ。社長はまず、約500人のお年寄りの足を観察して、歩き方を調査することにした。そうして作った靴を履いてもらい、意見を聞きながら悪いところを直していった。2年後、「お年寄りのための靴」が完成したが、初めはあまり売れなかった。\nそこで、__②調査結果をもう一度確認することにした__。すると、あることがわかった。お年寄りの中には年をとって片方の足だけが悪くなったり、足の形が変わってしまい左右の足の大きさが違ってきたりして、困っている人が少なくない。左右のセットではなく、片方の靴だけが必要な人もいるのだ。そこで、「お年寄りのための靴」を片方でも買えるようにした。\n靴の会社を経営しているある先輩からは、__③そんなこと__をしたら経営がうまくいかなくなると反対されたが、社長はこの新しい販売方法を実行した。困っている人の問題を解決するためにいいものを作り、今までの靴の売り方とは全く違った売り方で、それが必要な人のところに届けようとしたのである。\n今では、この靴は1年に18万足以上も売れている。2万通も感謝の手紙がくるのは、__④このような会社__の姿勢があるからではないだろうか。\n\n（注）お年寄りのための介護施設：お年寄りが世話を受けながら生活する場所",
+      "content": "__④このような会社__の姿勢とあるが、どのようなものか。",
+      "explanation": "Đoạn trước tóm lại:「困っている人の問題を解決するためにいいものを作り…必要な人のところに届けよう」→ hết lòng nghĩ cho người gặp khó khăn rồi làm và bán sản phẩm.",
+      "options": [
+        { "content": "困っている人のことを一生懸命に考えて、商品を作って売ること。", "isCorrect": true },
+        { "content": "自分の会社の商品の良さを信じて、売れなくても商品を売り続けること。", "explanation": "Khi bán không chạy, công ty xem lại khảo sát và thay đổi cách bán, không phải cứ bán tiếp." },
+        { "content": "人がしないことを探して、周りの人に反対されても実行すること。", "explanation": "Mục đích là giúp người gặp khó khăn, không phải tìm việc người khác không làm." },
+        { "content": "客のことをよくわかっている社員だけで、いいものを作り続けること。", "explanation": "Không được nhắc đến." }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "丸川大学　食堂・カフェのご案内\n\n①丸川食堂（300席）　平日 11時～15時／土・日 11時～14時　大きくて、メニューが多い食堂です\n②朝花食堂（100席）　平日 8時～15時／土・日 8時～14時　大学でいちばん新しい食堂です\n③カフェ南川（60席）　平日 8時～19時／土・日 8時～14時　南川カレーが人気です\n④花丸食堂（50席）　平日 11時～20時／土・日 11時～14時　教師や大学で働く関係者のための食堂です。学生は利用できません\n\n※大学の休暇期間中の営業について\n①と②は休み、③と④は平日11時～14時に営業します。\n\n【パーティーについて】\n丸川大学の学生や関係者の皆様は、食堂・カフェの営業がない日や時間にパーティーを開くことができます。\n※①～③は学生が申し込めますが、④は教師か事務所の人の申し込みが必要です。\n►料理について\n●メニューは相談して決められます。\n●①～③では一人2,000円以上（土曜、日曜、祝日は、2,500円以上）、④では一人4,000円以上の注文で予約受付をします。\n►人数\n●①は18人、②は40人、③と④は20人から予約受付をします。\n●最大の人数は、各食堂・カフェの席の数と同じです。\n►時間\n●①～③は20時まで、④は21時までに終えてください。\n●営業がある日は、各営業終了時間の1時間後からパーティーに利用できます。",
+      "content": "今日は大学の休暇期間中の平日である。テイムさんは、13時に大学の食堂かカフェで食事をしようと考えている。学生のテイムさんが行ける食堂・カフェはどれか。",
+      "explanation": "Kỳ nghỉ: ① ② đóng cửa; ③ ④ mở ngày thường 11–14 giờ (13 giờ được). Nhưng ④ không dành cho sinh viên → chỉ còn ③.",
+      "options": [
+        { "content": "①と②と③。", "explanation": "① và ② nghỉ trong kỳ nghỉ." },
+        { "content": "①と②。", "explanation": "① và ② nghỉ trong kỳ nghỉ." },
+        { "content": "③と④。", "explanation": "④ không cho sinh viên dùng." },
+        { "content": "③。", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Reading",
+      "passage": "丸川大学　食堂・カフェのご案内\n\n①丸川食堂（300席）　平日 11時～15時／土・日 11時～14時　大きくて、メニューが多い食堂です\n②朝花食堂（100席）　平日 8時～15時／土・日 8時～14時　大学でいちばん新しい食堂です\n③カフェ南川（60席）　平日 8時～19時／土・日 8時～14時　南川カレーが人気です\n④花丸食堂（50席）　平日 11時～20時／土・日 11時～14時　教師や大学で働く関係者のための食堂です。学生は利用できません\n\n※大学の休暇期間中の営業について\n①と②は休み、③と④は平日11時～14時に営業します。\n\n【パーティーについて】\n丸川大学の学生や関係者の皆様は、食堂・カフェの営業がない日や時間にパーティーを開くことができます。\n※①～③は学生が申し込めますが、④は教師か事務所の人の申し込みが必要です。\n►料理について\n●メニューは相談して決められます。\n●①～③では一人2,000円以上（土曜、日曜、祝日は、2,500円以上）、④では一人4,000円以上の注文で予約受付をします。\n►人数\n●①は18人、②は40人、③と④は20人から予約受付をします。\n●最大の人数は、各食堂・カフェの席の数と同じです。\n►時間\n●①～③は20時まで、④は21時までに終えてください。\n●営業がある日は、各営業終了時間の1時間後からパーティーに利用できます。",
+      "content": "丸川大学の学生のオウさんは、10月23日（土）に②の食堂でクラスのパーティーを開きたいと考えている。10月23日に②の食堂がパーティーに利用できることは確認できたが、そのほかに気をつけなければならないこととして、合っているのはどれか。",
+      "explanation": "Ngày 23/10 là thứ Bảy → ①～③ phải đặt món từ 2,500円/người trở lên.",
+      "options": [
+        { "content": "学生が申し込みをすることはできない。", "explanation": "①～③ sinh viên được tự đăng ký." },
+        { "content": "料理は、一人2,500円以上注文しなければならない。", "isCorrect": true },
+        { "content": "予約できる最少の人数は、20人である。", "explanation": "② nhận từ 40 người." },
+        { "content": "パーティーは、21時までに終える必要がある。", "explanation": "①～③ phải kết thúc trước 20 giờ (21 giờ là của ④)." }
+      ]
+    }
+  ]
+}
