@@ -39,7 +39,10 @@ Trước khi gọi, kiểm tra backend đang chạy (`GET http://localhost:5074/
 
 ### Soạn đề mới / chuyển đề từ nguồn khác sang JSON
 Người dùng có thể nhờ soạn đề, hoặc gửi đề tìm được ở nơi khác (văn bản, ảnh, PDF) để chuyển thành JSON.
-1. Tìm mã đề tiếp theo của cấp đó: số lớn nhất trong `content/exams/Nx/` cộng 1 (vd đã có `N2-0003-*` thì dùng `N2-0004`).
+1. Tìm mã đề tiếp theo của cấp đó. Có hai dải số:
+   - Đề tự soạn / đề luyện: đếm **lên** từ `0001`, lấy số lớn nhất **dưới 9000** trong `content/exams/Nx/` cộng 1 (vd đã có `N2-0003-*` thì dùng `N2-0004`).
+   - **Đề thi thật JLPT**: đếm **xuống** từ `9999` (đề thật đầu tiên `N3-9999`, đề sau `N3-9998`…); tên file kèm kỳ thi, vd `N3-9999-de-thi-that-12-2023.json`.
+     Đáp án do Claude tự giải; người dùng có đáp án chính thức để kiểm tra khả năng giải đề của AI.
 2. Tạo file `content/exams/Nx/Nx-xxxx-ten-ngan.json` (tên ngắn không dấu, vd `N2-0004-ngu-phap.json`). Định dạng: xem `content/README.md` và các đề có sẵn.
    - Bắt buộc có `code`, phải khớp tên file và thư mục cấp độ.
    - `title` ngắn, **không lặp lại cấp độ hay mã đề** (vd "Ngữ pháp tổng hợp 3"). Không cần `vocabularies`.
