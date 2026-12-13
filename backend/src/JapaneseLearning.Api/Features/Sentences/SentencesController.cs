@@ -1,5 +1,6 @@
 using JapaneseLearning.Api.Data;
 using JapaneseLearning.Api.Domain;
+using JapaneseLearning.Api.Features.Admin;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
@@ -7,7 +8,7 @@ namespace JapaneseLearning.Api.Features.Sentences;
 
 /// <summary>Trò ghép câu, chơi theo bộ (giao tiếp / JLPT ★ / mẫu câu).</summary>
 [ApiController]
-public class SentencesController(AppDbContext db, TimeProvider clock) : ControllerBase
+public class SentencesController(AppDbContext db, TimeProvider clock, ContentSyncService content) : ControllerBase
 {
     /// <summary>Danh sách bộ câu kèm tiến độ (đã chơi, không sai, còn sai).</summary>
     [HttpGet("api/sentence-sets")]
@@ -45,6 +46,37 @@ public class SentencesController(AppDbContext db, TimeProvider clock) : Controll
             r.Sentence.Reading, r.Sentence.Grammar, r.Sentence.Note,
             r.PlayCount, r.LastMistakes)).ToList();
         return new SentenceSetDetail(Summarize(set, sentences.Select(s => s.LastMistakes)), sentences);
+    }
+
+    /// <summary>
+    /// Xoá một bộ câu: xoá file nguồn trong <c>content/</c> (nếu không, lần đồng bộ sau sẽ tạo lại bộ)
+    /// rồi xoá bộ khỏi DB, kèm các câu và kết quả chơi.
+    /// </summary>
+    [HttpDelete("api/sentence-sets/{id:int}")]
+    public async Task<IActionResult> Delete(int id, CancellationToken ct)
+    {
+        var set = await db.SentenceSets.FirstOrDefaultAsync(s => s.Id == id, ct);
+        if (set is null) return Problem($"Không tìm thấy bộ câu #{id}.", statusCode: 404);
+
+        if (content.Root is { } root && set.Source.Length > 0)
+        {
+            var folder = Path.GetFullPath(Path.Combine(root, "sentences")) + Path.DirectorySeparatorChar;
+            var file = Path.GetFullPath(Path.Combine(root, set.Source));
+            if (!file.StartsWith(folder, StringComparison.OrdinalIgnoreCase) || !file.EndsWith(".json", StringComparison.OrdinalIgnoreCase))
+                return Problem($"File nguồn không hợp lệ: {set.Source}.", statusCode: 409);
+            try
+            {
+                if (System.IO.File.Exists(file)) System.IO.File.Delete(file);
+            }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+            {
+                return Problem($"Không xoá được file {set.Source}: {ex.Message}", statusCode: 409);
+            }
+        }
+
+        db.SentenceSets.Remove(set);
+        await db.SaveChangesAsync(ct);
+        return NoContent();
     }
 
     /// <summary>Ghi nhận đã ghép xong một câu với số lần chọn sai.</summary>

@@ -23,8 +23,13 @@ App học tiếng Nhật cá nhân (luyện đề JLPT + flashcard). Người d�
 - **Không** hiện furigana/hiragana trên đề thi. Mặt sau flashcard: từ có Kanji → kana, romaji, Hán Việt, nghĩa; từ chỉ có kana → nghĩa là chính; katakana ngoại lai → thêm từ gốc (`origin`, mặc định tiếng Anh).
 - **Ghép câu** (`/sentences`, tab "Ghép câu"): bấm ô chữ theo thứ tự tạo câu tiếng Nhật. Bấm sai → ô rung đỏ, báo sai, tính 1 lỗi, chọn tiếp; gợi ý ô tiếp theo cũng tính 1 lỗi.
   - **Chơi theo bộ** (mã `Nx-Knn`, như đề thi) để không làm đi làm lại: danh sách hiện Chưa làm / Làm tiếp x/y / Xong (số câu không sai, còn sai); trong bộ: làm tiếp câu chưa chơi, ôn câu lần gần nhất còn sai, làm lại cả bộ.
+  - Mỗi bộ trong danh sách có **nút xoá** (thùng rác, popup xác nhận `ConfirmDialog` trong `ui.tsx`): xoá bộ, kết quả chơi **và file JSON** trong `content/` (khôi phục bằng git).
   - Hai trọng tâm người dùng yêu cầu: **giao tiếp** (bộ G: ghép câu đáp cho câu của người kia, chú ý văn phong thân mật/lịch sự/kính ngữ) và **JLPT 文の文法2 ★** (bộ J: đúng dạng đề, 4 ô, một ô ★, nghĩa ẩn). Ngoài ra bộ M (mẫu câu) là các câu soạn trước khi chia bộ.
   - Độ khó (Dễ/Vừa/Khó) **do Claude đánh giá cho từng bộ**, không chỉ theo độ dài mà chủ yếu theo ngữ pháp dùng trong đề thi và văn phong (xem `content/README.md`). Cấp mặc định **N3**.
+- **Ngữ pháp** (`/grammar`, tab "Ngữ pháp"): tra cứu theo cấp độ, đọc thẳng từ `content/grammar/Nx.json` (không lưu DB).
+  N3 gồm 62 mẫu theo thứ tự sách VTI Mirai của người dùng (`D:\docs\n3nguphap`), mã `N3-01`…`N3-62`; đã sửa lỗi của sách.
+  Mỗi mẫu **ngắn gọn**: nghĩa, cách nối, 1–2 ví dụ ngắn mỗi cách dùng (phần ngữ pháp gạch chân `__…__`), lưu ý 1–2 câu. Có tìm kiếm không dấu, lọc theo nhóm, mục lục.
+  Người dùng sẽ nhờ **soạn đề / bộ ghép câu dựa trên các mẫu này**: ghi mã mẫu (vd `N3-22`) vào `explanation`/`note`, trường `grammar` của câu ghép ghi đúng `pattern`.
 - Chưa làm phần nghe (聴解). Đề mẫu: mới có 1 đề N5 (11 câu), sẽ thêm sau.
 
 ## Quy trình khi người dùng nhờ qua chat
@@ -99,7 +104,8 @@ Cấu trúc theo feature: `src/JapaneseLearning.Api/{Domain,Data,Common,Features
 - `Features/Vocabularies`: CRUD + tìm kiếm. `Vocabulary.SearchText` = romaji + Hán Việt + nghĩa + origin đã bỏ dấu, tự cập nhật trong `AppDbContext.SaveChanges*`.
 - `Features/Admin`: import/export đề JSON; `ContentSyncService` + `POST api/admin/content/sync` đồng bộ `content/` → DB (chạy cả lúc khởi động trong `DbSeeder`). Đề trùng mã thì bỏ qua; từ vựng upsert, chỉ tạo thẻ cho từ mới; file lỗi chỉ báo lỗi, không chặn.
 - `Features/Vocabularies/VocabularyUpserter`: upsert từ vựng theo (Term, Reading), trường null giữ giá trị cũ (dùng chung cho nhập đề và nhập từ).
-- `Features/Sentences`: trò ghép câu. `SentenceSet` (mã, loại, độ khó) → `Sentence` (+`SentenceResult` mỗi lần ghép xong), đồng bộ từ `content/sentences/` qua `SentenceImportService` (bộ upsert theo `Code`, câu theo `Text` = prefix + chunks + suffix; xoá câu/bộ không còn trong file chỉ khi mọi file hợp lệ). `Alternatives` lưu jsonb. API: `GET api/sentence-sets?level`, `GET api/sentence-sets/{id}`, `POST api/sentences/{id}/results`.
+- `Features/Sentences`: trò ghép câu. `SentenceSet` (mã, loại, độ khó) → `Sentence` (+`SentenceResult` mỗi lần ghép xong), đồng bộ từ `content/sentences/` qua `SentenceImportService` (bộ upsert theo `Code`, câu theo `Text` = prefix + chunks + suffix; xoá câu/bộ không còn trong file chỉ khi mọi file hợp lệ). `Alternatives` lưu jsonb. API: `GET api/sentence-sets?level`, `GET api/sentence-sets/{id}`, `POST api/sentences/{id}/results`, `DELETE api/sentence-sets/{id}` (xoá cả file nguồn trong `content/sentences/` để đồng bộ không tạo lại).
+- `Features/Grammar`: `GET api/grammar` đọc mọi file `content/grammar/Nx.json` (`GrammarService`, kiểm tra mã, ví dụ phải có `__…__`); file lỗi → 500 kèm danh sách lỗi.
 - `Features/NewWords`: `WordNote` (từ ghi trong lúc làm đề — giao diện đã bỏ, chỉ còn API) và `POST api/vocabularies/import` (`VocabularyImportService`, dùng chung với đồng bộ).
 
 Quy ước:
@@ -118,7 +124,8 @@ Quy ước:
 - TS bật `erasableSyntaxOnly` → **không dùng `enum`**, dùng union string.
 - `src/api/`: `types.ts` (khớp DTO backend), `client.ts`, `hooks.ts` (query keys trong `keys`).
 - `src/components/`: `ui.tsx` (Button, `Pressable` (vùng bấm vẫn copy được chữ), Card có `tone`, Badge…), `QuestionView` (phím 1–4), `VocabularyPanel` (nút "+ Ghi nhớ"), `VocabularyImportCard` (thêm từ bằng JSON, cuối trang Flashcard), `RichText` (`__x__` → gạch chân), `Layout`.
-- `src/pages/`: Home, ExamList, ExamDetail, Attempt, Result, Mistakes, Practice, Sentences (danh sách bộ), SentenceSet (tổng quan + chơi một bộ), FlashcardReview, FlashcardList, Admin.
+- `src/pages/`: Home, ExamList, ExamDetail, Attempt, Result, Mistakes, Practice, Sentences (danh sách bộ), SentenceSet (tổng quan + chơi một bộ), Grammar, FlashcardReview, FlashcardList, Admin.
+- `lib/useStored.ts`: state nhớ trong localStorage (tab cấp độ ở Ghép câu, Ngữ pháp); `lib/format.ts` `foldText` để tìm không dấu ở frontend.
 - `lib/sentenceGame.ts`: logic thuần của trò ghép câu (xáo ô, kiểm tra ô tiếp theo theo mọi thứ tự hợp lệ, gợi ý).
 - Thiết kế: nền giấy `#faf8f4`, mực `#1c1a17`, màu nhấn đỏ son `shu` (`#c2410c`); font Be Vietnam Pro + Noto Sans JP. Text tiếng Nhật đặt `lang="ja"`.
 - Khi thêm DTO/trường mới ở backend, nhớ cập nhật `types.ts`, `AttemptMappings.ToVocabularyDto`, `FlashcardDto.Projection`, export trong `ExamImportService`.

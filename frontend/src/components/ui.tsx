@@ -1,4 +1,4 @@
-import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import { useEffect, useRef, type ButtonHTMLAttributes, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { ApiError } from '../api/client'
 
@@ -83,8 +83,16 @@ export function LinkButton({
   )
 }
 
-export function Card({ className = "", tone = "default", children }: { className?: string; tone?: "default" | "amber"; children: ReactNode }) {
-  const toneClass = tone === "amber" ? "bg-amber-50 ring-amber-200" : "bg-white ring-stone-200/80"
+export function Card({
+  className = '',
+  tone = 'default',
+  children,
+}: {
+  className?: string
+  tone?: 'default' | 'amber'
+  children: ReactNode
+}) {
+  const toneClass = tone === 'amber' ? 'bg-amber-50 ring-amber-200' : 'bg-white ring-stone-200/80'
   return <div className={`rounded-2xl p-5 shadow-sm ring-1 ${toneClass} ${className}`}>{children}</div>
 }
 
@@ -146,7 +154,15 @@ export function ErrorBox({ error }: { error: unknown }) {
   )
 }
 
-export function PageTitle({ title, subtitle, actions }: { title: ReactNode; subtitle?: ReactNode; actions?: ReactNode }) {
+export function PageTitle({
+  title,
+  subtitle,
+  actions,
+}: {
+  title: ReactNode
+  subtitle?: ReactNode
+  actions?: ReactNode
+}) {
   return (
     <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
       <div>
@@ -155,6 +171,73 @@ export function PageTitle({ title, subtitle, actions }: { title: ReactNode; subt
       </div>
       {actions && <div className="flex gap-2">{actions}</div>}
     </div>
+  )
+}
+
+/**
+ * Popup xác nhận (modal `<dialog>`): Esc hoặc bấm nền để huỷ. Hiện khi `open`; `error` hiện ngay trong popup.
+ */
+export function ConfirmDialog({
+  open,
+  title,
+  children,
+  confirmLabel = 'Xác nhận',
+  busy = false,
+  error,
+  onConfirm,
+  onCancel,
+}: {
+  open: boolean
+  title: string
+  children?: ReactNode
+  confirmLabel?: string
+  busy?: boolean
+  error?: unknown
+  onConfirm: () => void
+  onCancel: () => void
+}) {
+  const ref = useRef<HTMLDialogElement>(null)
+  useEffect(() => {
+    const d = ref.current
+    if (!d) return
+    if (open && !d.open) d.showModal()
+    if (!open && d.open) d.close()
+  }, [open])
+
+  return (
+    <dialog
+      ref={ref}
+      onCancel={(e) => {
+        e.preventDefault()
+        if (!busy) onCancel()
+      }}
+      onClick={(e) => {
+        if (e.target === e.currentTarget && !busy) onCancel()
+      }}
+      className="m-auto w-[calc(100%-2rem)] max-w-md rounded-2xl bg-white p-0 text-ink shadow-xl backdrop:bg-black/40"
+    >
+      <div className="p-6">
+        <h2 className="text-lg font-bold">{title}</h2>
+        {children && <div className="mt-2 text-sm text-stone-600">{children}</div>}
+        {error != null && (
+          <div className="mt-3">
+            <ErrorBox error={error} />
+          </div>
+        )}
+        <div className="mt-6 flex justify-end gap-2">
+          <Button variant="secondary" onClick={onCancel} disabled={busy} autoFocus>
+            Huỷ
+          </Button>
+          <Button
+            onClick={onConfirm}
+            disabled={busy}
+            className="!bg-rose-600 hover:!bg-rose-700 disabled:!bg-stone-300"
+          >
+            {busy ? 'Đang xoá…' : confirmLabel}
+          </Button>
+        </div>
+      </div>
+    </dialog>
   )
 }
 

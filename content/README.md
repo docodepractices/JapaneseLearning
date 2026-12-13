@@ -11,9 +11,11 @@ content/
 │   │   └── N2-0001-tong-hop.json     ← tên file bắt đầu bằng mã đề
 ├── vocabularies/
 │   └── 2026-12-09-n2-0001.json        ← mỗi lần thêm từ là một file
-└── sentences/
-    └── N5/ N4/ N3/ N2/ N1/
-        └── N3-G01-hang-ngay.json      ← mỗi file một bộ câu ghép
+├── sentences/
+│   └── N5/ N4/ N3/ N2/ N1/
+│       └── N3-G01-hang-ngay.json      ← mỗi file một bộ câu ghép
+└── grammar/
+    └── N3.json                        ← mẫu ngữ pháp của một cấp (tab Ngữ pháp)
 ```
 
 ## Đề thi — `exams/Nx/Nx-xxxx-ten-ngan.json`
@@ -111,5 +113,35 @@ Tên file bắt đầu bằng mã, thư mục = `level`.
 - `alternatives`: thứ tự khác **cũng đúng**, mỗi cái là hoán vị của `chunks`. Thiếu thì người học bấm thứ tự đúng vẫn bị báo sai.
 - `distractors`: ô nhiễu (sai ngữ pháp, sai văn phong, sai nghĩa), không trùng ô đúng.
 - Khi đồng bộ: upsert bộ theo mã, câu theo nội dung; chuyển câu sang bộ khác vẫn giữ lịch sử. Câu/bộ không còn trong file nào bị xoá (kèm kết quả chơi). Sửa chữ trong câu = câu mới.
+- Xoá bộ bằng nút thùng rác trong tab Ghép câu sẽ **xoá luôn file** của bộ (khôi phục bằng `git checkout -- <file>`).
+
+## Ngữ pháp — `grammar/Nx.json`
+Tab **Ngữ pháp** đọc thẳng các file này (không qua DB, sửa file là thấy ngay sau khi tải lại trang). Mỗi cấp một file.
+
+```json
+{
+  "level": "N3",
+  "title": "Ngữ pháp N3",
+  "description": "…",
+  "items": [
+    {
+      "id": "N3-01",
+      "pattern": "〜うちに",
+      "meaning": "nhân lúc còn…; trong lúc đang…",
+      "form": "Vる・Vている・Vない／Aい／Naな／Nの ＋ うちに",
+      "group": "Thời gian",
+      "usages": [
+        { "meaning": "Nhân lúc trạng thái chưa đổi thì làm",
+          "examples": [{ "ja": "日本に__いるうちに__、富士山に登りたい。", "vi": "Nhân lúc còn ở Nhật, tôi muốn leo núi Phú Sĩ." }] }
+      ],
+      "note": "Lưu ý ngắn; nhắc mã mẫu khác (N3-58) sẽ thành link."
+    }
+  ]
+}
+```
+- `id` = cấp độ + số thứ tự (theo sách nguồn), duy nhất; đề và bộ ghép câu tham chiếu mẫu bằng mã này.
+- Viết **ngắn gọn**: mỗi cách dùng 1–2 ví dụ ngắn (tối đa 4), phần ngữ pháp trong ví dụ bắt buộc gạch chân `__…__`.
+- `usages[].meaning` bỏ trống nếu mẫu chỉ có một nghĩa; `usages[].form` dùng khi mỗi cách dùng nối khác nhau (vd kính ngữ).
+- `group`: nhóm để lọc (Thời gian, Căn cứ & nguyên nhân, Điều kiện & giả định…), dùng lại tên nhóm đã có.
 
 `cd backend && dotnet test` kiểm tra định dạng mọi file trong thư mục này.
