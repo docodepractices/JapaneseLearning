@@ -2,6 +2,7 @@ using System.Text.Json;
 using JapaneseLearning.Api.Common;
 using JapaneseLearning.Api.Data;
 using JapaneseLearning.Api.Features.Admin;
+using JapaneseLearning.Api.Features.Grammar;
 using JapaneseLearning.Api.Features.NewWords;
 using JapaneseLearning.Api.Features.Sentences;
 
@@ -93,6 +94,26 @@ public class ContentFilesTests
         var duplicates = files.SelectMany(f => f.Items.Select(SentenceImportService.TextOf))
             .GroupBy(t => t).Where(g => g.Count() > 1).Select(g => g.Key);
         Assert.Empty(duplicates);
+    }
+
+    public static TheoryData<string> GrammarFiles()
+    {
+        var dir = Path.Combine(Root, "grammar");
+        var files = Directory.Exists(dir) ? Files("grammar").Select(f => Path.GetRelativePath(Root, f)).ToList() : [];
+        return files.Count > 0 ? new(files) : new(["<none>"]);
+    }
+
+    [Theory]
+    [MemberData(nameof(GrammarFiles))]
+    public void Grammar_file_is_valid(string relativePath)
+    {
+        if (relativePath == "<none>") return;
+        var path = Path.Combine(Root, relativePath);
+        var book = GrammarService.Read(path);
+
+        Assert.Empty(GrammarService.Validate(book));
+        // Quy ước: content/grammar/N3.json
+        Assert.Equal($"{book.Level}.json", Path.GetFileName(path));
     }
 
     [Theory]

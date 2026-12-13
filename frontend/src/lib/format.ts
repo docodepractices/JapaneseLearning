@@ -33,3 +33,7 @@ export const hasKanji = (text: string) => /[㐀-䶿一-鿿々]/.test(text)
 
 /** "sweater" → "sweater (tiếng Anh)"; giữ nguyên nếu đã ghi rõ ngôn ngữ trong ngoặc, vd "Arbeit (tiếng Đức)". */
 export const formatOrigin = (origin: string) => (origin.includes('(') ? origin : `${origin} (tiếng Anh)`)
+
+/** Chuẩn hoá để tìm kiếm: chữ thường, bỏ dấu tiếng Việt (kana giữ nguyên, cả hai phía đều chuẩn hoá giống nhau). */
+export const foldText = (text: string) =>
+  text.toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[̀-ͯ]/g, '')

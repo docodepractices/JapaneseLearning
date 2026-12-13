@@ -6,6 +6,7 @@ import { ExamDetailPage } from './pages/ExamDetailPage'
 import { ExamListPage } from './pages/ExamListPage'
 import { FlashcardListPage } from './pages/FlashcardListPage'
 import { FlashcardReviewPage } from './pages/FlashcardReviewPage'
+import { GrammarPage } from './pages/GrammarPage'
 import { HomePage } from './pages/HomePage'
 import { MistakesPage } from './pages/MistakesPage'
 import { NotFoundPage } from './pages/NotFoundPage'
@@ -29,6 +30,7 @@ export const router = createBrowserRouter([
       { path: 'words', loader: () => redirect('/flashcards') },
       { path: 'sentences', Component: SentencesPage },
       { path: 'sentences/:id', Component: SentenceSetPage },
+      { path: 'grammar', Component: GrammarPage },
       { path: 'flashcards', Component: FlashcardListPage },
       { path: 'flashcards/review', Component: FlashcardReviewPage },
       { path: 'admin', Component: AdminPage },

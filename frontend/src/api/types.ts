@@ -256,3 +256,35 @@ export interface SentenceSetDetail {
   set: SentenceSetSummary
   sentences: Sentence[]
 }
+
+// ---------- Ngữ pháp (đọc từ content/grammar/Nx.json) ----------
+
+export interface GrammarExample {
+  /** Câu tiếng Nhật, phần ngữ pháp viết __như thế này__. */
+  ja: string
+  vi: string
+}
+
+export interface GrammarUsage {
+  meaning: string | null
+  form: string | null
+  examples: GrammarExample[]
+}
+
+export interface GrammarPoint {
+  /** Mã dạng "N3-01". */
+  id: string
+  pattern: string
+  meaning: string
+  form: string | null
+  group: string
+  usages: GrammarUsage[]
+  note: string | null
+}
+
+export interface GrammarBook {
+  level: JlptLevel
+  title: string
+  description: string | null
+  items: GrammarPoint[]
+}

@@ -11,6 +11,7 @@ import type {
   ExamSummary,
   Flashcard,
   FlashcardStats,
+  GrammarBook,
   JlptLevel,
   MistakeAnswerResult,
   MistakeReview,
@@ -38,7 +39,13 @@ export const keys = {
   practiceSession: (filter: object) => ['practice', 'session', filter] as const,
   sentenceSets: (level?: JlptLevel) => ['sentence-sets', 'list', level ?? 'all'] as const,
   sentenceSet: (id: number) => ['sentence-sets', id] as const,
+  grammar: ['grammar'] as const,
 }
+
+// ---------- Ngữ pháp ----------
+
+export const useGrammar = () =>
+  useQuery({ queryKey: keys.grammar, queryFn: () => api.get<GrammarBook[]>('/grammar'), staleTime: 5 * 60_000 })
 
 // ---------- Đề thi ----------
 
@@ -266,6 +273,15 @@ export function useSentenceResult() {
   const qc = useQueryClient()
   return useMutation({
     mutationFn: (v: { id: number; mistakes: number }) => api.post<void>(`/sentences/${v.id}/results`, { mistakes: v.mistakes }),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['sentence-sets'] }),
+  })
+}
+
+/** Xoá bộ câu: backend xoá cả file trong content/sentences/ để đồng bộ không tạo lại. */
+export function useDeleteSentenceSet() {
+  const qc = useQueryClient()
+  return useMutation({
+    mutationFn: (id: number) => api.delete(`/sentence-sets/${id}`),
     onSuccess: () => qc.invalidateQueries({ queryKey: ['sentence-sets'] }),
   })
 }

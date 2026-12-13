@@ -5,6 +5,7 @@ const nav = [
   { to: '/', label: 'Tổng quan', end: true },
   { to: '/exams', label: 'Luyện đề' },
   { to: '/sentences', label: 'Ghép câu' },
+  { to: '/grammar', label: 'Ngữ pháp' },
   { to: '/flashcards', label: 'Flashcard' },
   { to: '/admin', label: 'Quản lý đề' },
 ]
