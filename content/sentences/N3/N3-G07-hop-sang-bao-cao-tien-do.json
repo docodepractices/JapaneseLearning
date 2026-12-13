@@ -1,0 +1,94 @@
+{
+  "code": "N3-G07",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Medium",
+  "title": "Họp sáng: báo cáo tiến độ (朝会)",
+  "description": "Báo cáo kiểu standup: hôm qua làm gì → hôm nay định làm gì → vấn đề/nhờ vả. Câu dài 2–3 vế, thể lịch sự, させていただく, 〜予定です, 〜ておきます.",
+  "items": [
+    {
+      "context": "リーダー：では、グエンさん、進捗をお願いします。",
+      "contextMeaning": "Vậy, anh Nguyễn, báo cáo tiến độ nhé.",
+      "meaning": "Hôm qua tôi đã hoàn thành phần implement màn hình đăng nhập. Hôm nay tôi dự định tiến hành unit test. Về vấn đề thì vì tài liệu đặc tả API có điểm chưa rõ, nên chiều nay tôi muốn xin phép xác nhận với anh Sato.",
+      "chunks": ["昨日は", "ログイン画面の実装を", "完了しました。", "今日は", "単体テストを", "進める予定です。", "課題としては、", "API仕様書に", "不明点があるので、", "午後に佐藤さんに", "確認させていただきたいと", "思っています。"],
+      "distractors": ["完了します。", "確認させてあげたいと"],
+      "reading": "きのうは ログインがめんの じっそうを かんりょうしました。きょうは たんたいテストを すすめる よていです。かだいとしては、APIしようしょに ふめいてんが あるので、ごごに さとうさんに かくにんさせて いただきたいと おもっています。",
+      "grammar": "〜予定です / 〜させていただきたい",
+      "note": "Khung báo cáo 朝会 chuẩn: 昨日は〜ました → 今日は〜予定です → 課題としては〜. N3-41: 確認させていただきたい = xin phép (được) xác nhận, rất lịch sự. 完了します sai thì (việc hôm qua phải là ました); させてあげたい = \"cho ai đó làm\", sai nghĩa và thất lễ."
+    },
+    {
+      "context": "リーダー：田中さん、昨日の作業はどうでしたか。",
+      "contextMeaning": "Anh Tanaka, công việc hôm qua thế nào?",
+      "meaning": "Hôm qua tôi sửa bug của chức năng tìm kiếm, nhưng việc điều tra nguyên nhân mất thời gian nên vẫn chưa xong. Tôi định sẽ làm xong trong buổi sáng hôm nay.",
+      "chunks": ["昨日は", "検索機能のバグを", "修正していましたが、", "原因の調査に", "時間がかかって、", "まだ", "終わっていません。", "今日の午前中には", "終わらせる", "つもりです。"],
+      "distractors": ["終わる"],
+      "reading": "きのうは けんさくきのうの バグを しゅうせいしていましたが、げんいんの ちょうさに じかんが かかって、まだ おわっていません。きょうの ごぜんちゅうには おわらせる つもりです。",
+      "grammar": "〜ていましたが / 〜つもりです",
+      "note": "まだ〜ていません = vẫn chưa xong (trạng thái đến hiện tại). つもり diễn tả ý định của mình nên đi với tha động từ 終わらせる (làm cho xong); 終わるつもり (tự động từ) không tự nhiên."
+    },
+    {
+      "context": "リーダー：何か困っていることはありますか。",
+      "contextMeaning": "Có gì đang gặp khó khăn không?",
+      "meaning": "Dạ có, server môi trường test không ổn định từ hôm qua nên test mãi không tiến triển. Anh có thể xác nhận với team hạ tầng giúp tôi được không ạ?",
+      "chunks": ["はい、", "テスト環境のサーバーが", "昨日から", "不安定で、", "テストが", "なかなか", "進みません。", "インフラチームに", "確認していただけない", "でしょうか。"],
+      "alternatives": [["はい、", "昨日から", "テスト環境のサーバーが", "不安定で、", "テストが", "なかなか", "進みません。", "インフラチームに", "確認していただけない", "でしょうか。"]],
+      "distractors": ["進みます。", "確認してあげない"],
+      "reading": "はい、テストかんきょうの サーバーが きのうから ふあんていで、テストが なかなか すすみません。インフラチームに かくにんして いただけない でしょうか。",
+      "grammar": "なかなか〜ない / 〜ていただけないでしょうか",
+      "note": "なかなか + phủ định = mãi mà không… nên 進みます sai. N3-40: 〜ていただけないでしょうか là cách nhờ cấp trên lịch sự nhất. てあげない = \"không làm cho\", sai nghĩa."
+    },
+    {
+      "context": "リーダー：明日のリリースの準備は大丈夫ですか。",
+      "contextMeaning": "Chuẩn bị cho release ngày mai ổn chứ?",
+      "meaning": "Vâng, tài liệu quy trình release đã viết xong. Để chắc chắn, chiều tối nay tôi sẽ kiểm tra hoạt động trên môi trường staging thêm một lần nữa.",
+      "chunks": ["はい、", "リリース手順書は", "作成済みです。", "念のため、", "今日の夕方に", "ステージング環境で", "もう一度", "動作確認を", "しておきます。"],
+      "alternatives": [["はい、", "リリース手順書は", "作成済みです。", "念のため、", "今日の夕方に", "もう一度", "ステージング環境で", "動作確認を", "しておきます。"]],
+      "distractors": ["しておきました。"],
+      "reading": "はい、リリースてじゅんしょは さくせいずみです。ねんのため、きょうの ゆうがたに ステージングかんきょうで もういちど どうさかくにんを しておきます。",
+      "grammar": "〜済み / 〜ておきます",
+      "note": "Danh từ + 済み = đã … xong (作成済み, 確認済み), rất hay dùng ở công ty. 〜ておきます = làm sẵn để chuẩn bị. Việc làm vào chiều nay (tương lai) nên しておきました sai thì."
+    },
+    {
+      "context": "リーダー：ほかに何かありますか。",
+      "contextMeaning": "Còn gì khác nữa không?",
+      "meaning": "Pull request tôi gửi tuần trước vẫn chưa được review. Vì tôi muốn merge trong hôm nay, nên nếu anh xem giúp lúc rảnh thì tôi rất cảm ơn.",
+      "chunks": ["先週出した", "プルリクエストですが、", "まだ", "レビューしていただいて", "いません。", "今日中に", "マージしたいので、", "お手すきの際に", "見ていただけると", "助かります。"],
+      "distractors": ["レビューしてあげて"],
+      "reading": "せんしゅう だした プルリクエストですが、まだ レビューして いただいて いません。きょうじゅうに マージしたいので、おてすきの さいに みて いただけると たすかります。",
+      "grammar": "〜ていただけると助かります",
+      "note": "N3-40: 〜ていただけると助かります = nếu được … thì tôi rất cảm ơn (nhờ vả mềm, không ép). お手すきの際に = lúc anh/chị rảnh tay. てあげて = mình làm ơn cho người khác, sai hướng."
+    },
+    {
+      "context": "リーダー：今週中に終わりそうですか。",
+      "contextMeaning": "Trong tuần này có xong được không?",
+      "meaning": "Với tốc độ hiện tại thì làm xong trước thứ Sáu có lẽ hơi khó. Lát nữa cho tôi xin trao đổi về thứ tự ưu tiên ạ.",
+      "chunks": ["今のペースだと、", "金曜日までに", "終わらせるのは", "少し", "難しいかもしれません。", "優先順位について", "後ほど", "ご相談させてください。"],
+      "alternatives": [["今のペースだと、", "金曜日までに", "終わらせるのは", "少し", "難しいかもしれません。", "後ほど", "優先順位について", "ご相談させてください。"]],
+      "distractors": ["金曜日まで"],
+      "reading": "いまの ペースだと、きんようびまでに おわらせるのは すこし むずかしいかもしれません。ゆうせんじゅんいについて のちほど ごそうだんさせて ください。",
+      "grammar": "〜までに / 〜させてください",
+      "note": "までに = hạn chót (trước thứ Sáu); まで = liên tục cho đến thứ Sáu, không hợp với 終わらせる. かもしれません làm mềm tin xấu. ご相談させてください = xin phép được trao đổi."
+    },
+    {
+      "context": "リーダー：鈴木さんは今日お休みなので、代わりに報告してもらえますか。",
+      "contextMeaning": "Hôm nay anh Suzuki nghỉ, em báo cáo thay được không?",
+      "meaning": "Vâng, tôi có nhận lời nhắn từ anh Suzuki. Nghe nói integration test của chức năng thanh toán đã xong đúng như kế hoạch.",
+      "chunks": ["はい、", "鈴木さんから", "伝言を", "預かっています。", "決済機能の結合テストは", "予定どおり", "終わったそうです。"],
+      "distractors": ["終わりそうです。"],
+      "reading": "はい、すずきさんから でんごんを あずかっています。けっさいきのうの けつごうテストは よていどおり おわったそうです。",
+      "grammar": "〜どおり / 〜そうだ（nghe nói）",
+      "note": "N3-05: 予定どおり = đúng như kế hoạch. N3-55: thể thường + そうです = nghe nói (truyền đạt lời người khác). 終わりそうです (Vます bỏ ます + そう) = trông có vẻ sắp xong, sai nghĩa."
+    },
+    {
+      "context": "リーダー：では、今日も一日よろしくお願いします。",
+      "contextMeaning": "Vậy, hôm nay mọi người cố gắng nhé.",
+      "meaning": "Xin lỗi, cho tôi chia sẻ một điểm thôi. Chiều mai vì đi khám sức khoẻ nên tôi sẽ vắng mặt từ 14 giờ đến 16 giờ.",
+      "chunks": ["すみません、", "一点だけ", "共有させてください。", "明日の午後は", "健康診断のため、", "14時から", "16時まで", "席を外します。"],
+      "alternatives": [["すみません、", "一点だけ", "共有させてください。", "健康診断のため、", "明日の午後は", "14時から", "16時まで", "席を外します。"]],
+      "distractors": ["共有してください。"],
+      "reading": "すみません、いってんだけ きょうゆうさせて ください。あしたの ごごは けんこうしんだんの ため、じゅうよじから じゅうろくじまで せきを はずします。",
+      "grammar": "〜させてください / 〜のため",
+      "note": "共有させてください = xin phép được chia sẻ (mình nói); 共有してください = nhờ người khác chia sẻ, sai nghĩa. N3-19: Nのため = vì (lý do trang trọng). 席を外す = rời chỗ ngồi, vắng mặt tạm thời."
+    }
+  ]
+}

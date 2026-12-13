@@ -1,0 +1,96 @@
+{
+  "code": "N3-M04",
+  "level": "N3",
+  "kind": "Pattern",
+  "difficulty": "Medium",
+  "title": "Cách nấu ramen Nhật (ラーメンの作り方)",
+  "description": "Nấu ramen shoyu từng bước: ninh nước dùng, làm chashu, trứng ngâm, chuẩn bị topping, lọc nước dùng, luộc mì, bày bát. Động từ nấu ăn: 火にかける・煮込む・アクを取る・漬ける・むく・さらす・こす・注ぐ・湯切りする・盛り付ける…",
+  "items": [
+    {
+      "meaning": "Đầu tiên, cho thật nhiều nước vào nồi lớn, thêm xương gà, hành boa-rô và gừng rồi bắc lên bếp.",
+      "chunks": ["まず、", "大きな鍋に", "たっぷりの水を", "入れて、", "鶏ガラと", "長ねぎ、", "しょうがを", "加えて", "火にかけます。"],
+      "alternatives": [["まず、", "たっぷりの水を", "大きな鍋に", "入れて、", "鶏ガラと", "長ねぎ、", "しょうがを", "加えて", "火にかけます。"]],
+      "distractors": ["火をかけます。"],
+      "reading": "まず、おおきな なべに たっぷりの みずを いれて、とりガラと ながねぎ、しょうがを くわえて ひに かけます。",
+      "grammar": "火にかける / 加える",
+      "note": "火にかける = bắc lên bếp (cụm cố định, trợ từ に). 加える = thêm vào (trang trọng hơn 入れる). たっぷり = thật nhiều, đầy đủ."
+    },
+    {
+      "meaning": "Khi sôi thì vặn nhỏ lửa, vừa thường xuyên vớt bọt nổi lên vừa ninh từ từ khoảng 2 tiếng.",
+      "chunks": ["沸騰したら", "弱火にして、", "浮いてきた", "アクを", "こまめに", "取りながら、", "2時間ほど", "じっくり煮込みます。"],
+      "alternatives": [["沸騰したら", "弱火にして、", "浮いてきた", "こまめに", "アクを", "取りながら、", "2時間ほど", "じっくり煮込みます。"]],
+      "distractors": ["浮いていった"],
+      "reading": "ふっとうしたら よわびに して、ういてきた アクを こまめに とりながら、にじかんほど じっくり にこみます。",
+      "grammar": "〜ながら / 〜てくる",
+      "note": "アクを取る = hớt bọt. 浮いてくる = (bọt) nổi lên dần về phía mặt nước, góc nhìn người nấu; 浮いていく = trôi đi xa, sai. こまめに = siêng, thường xuyên. 煮込む = ninh lâu."
+    },
+    {
+      "meaning": "Trong lúc ninh nước dùng, buộc thịt heo bằng dây, rồi dùng chảo áp chảo cho đến khi bề mặt vàng xém.",
+      "chunks": ["スープを", "煮込んでいる", "間に、", "豚肉を", "たこ糸で", "縛り、", "表面に", "焼き色が", "つくまで", "フライパンで", "焼きます。"],
+      "alternatives": [["スープを", "煮込んでいる", "間に、", "豚肉を", "たこ糸で", "縛り、", "フライパンで", "表面に", "焼き色が", "つくまで", "焼きます。"]],
+      "distractors": ["つけるまで"],
+      "reading": "スープを にこんでいる あいだに、ぶたにくを たこいとで しばり、ひょうめんに やきいろが つくまで フライパンで やきます。",
+      "grammar": "〜間に / 〜まで",
+      "note": "N3-02: 〜間に = trong khoảng thời gian đó thì làm việc khác. 焼き色がつく (tự động từ, đi với が) = có màu vàng xém; つける cần を. たこ糸 = dây buộc thịt."
+    },
+    {
+      "meaning": "Thịt heo đã áp chảo thì đem kho khoảng 40 phút trong nước sốt pha từ xì dầu, mirin và đường, rồi để nguyên ngâm qua một đêm.",
+      "chunks": ["焼いた豚肉は、", "しょうゆとみりん、砂糖を", "合わせたタレで", "40分ほど", "煮て、", "そのまま", "一晩", "漬けておきます。"],
+      "distractors": ["漬かっておきます。"],
+      "reading": "やいた ぶたにくは、しょうゆと みりん、さとうを あわせた タレで よんじゅっぷんほど にて、そのまま ひとばん つけておきます。",
+      "grammar": "〜ておく / 他動詞",
+      "note": "〜ておく đi với hành động có chủ ý nên dùng tha động từ 漬ける (ngâm); 漬かる là tự động từ (thấm, ngấm). 合わせる = trộn chung. そのまま = để nguyên như thế."
+    },
+    {
+      "meaning": "Trứng luộc thì luộc 6 phút rưỡi, rồi ngay lập tức thả vào nước lạnh, bóc vỏ, ngâm vào nước sốt khoảng nửa ngày cho ngấm vị.",
+      "chunks": ["ゆで卵は", "6分半", "ゆでたら、", "すぐに", "冷水に取って", "殻をむき、", "タレに", "半日ほど", "漬けて", "味を", "しみ込ませます。"],
+      "alternatives": [["ゆで卵は", "6分半", "ゆでたら、", "すぐに", "冷水に取って", "殻をむき、", "半日ほど", "タレに", "漬けて", "味を", "しみ込ませます。"]],
+      "distractors": ["しみ込みます。"],
+      "reading": "ゆでたまごは ろっぷんはん ゆでたら、すぐに れいすいに とって からを むき、タレに はんにちほど つけて あじを しみこませます。",
+      "grammar": "使役 (〜させる)",
+      "note": "味をしみ込ませる = làm cho vị ngấm vào (thể sai khiến dùng cho đồ vật, có を). しみ込む là tự động từ, không đi với を. 殻をむく = bóc vỏ."
+    },
+    {
+      "meaning": "Hành boa-rô thì thái mỏng phần trắng rồi ngâm nước, đồng thời chuẩn bị sẵn măng menma và rong biển nori.",
+      "chunks": ["長ねぎは", "白い部分を", "細く切って", "水に", "さらし、", "メンマと", "のりも", "準備しておきます。"],
+      "distractors": ["細くて切って"],
+      "reading": "ながねぎは しろい ぶぶんを ほそく きって みずに さらし、メンマと のりも じゅんびしておきます。",
+      "grammar": "Aく + V (trạng từ)",
+      "note": "Tính từ い làm trạng từ bổ nghĩa động từ: 細い → 細く切る (thái mỏng). 細くて là dạng nối hai tính từ, không đứng trước động từ. 水にさらす = ngâm nước (cho bớt hăng)."
+    },
+    {
+      "meaning": "Khi nước dùng xong thì lọc qua rây, bỏ đi xương và rau củ.",
+      "chunks": ["スープが", "完成したら、", "ざるで", "こして、", "骨や", "野菜を", "取り除きます。"],
+      "distractors": ["完成すれば、"],
+      "reading": "スープが かんせいしたら、ざるで こして、ほねや やさいを とりのぞきます。",
+      "grammar": "〜たら (sau khi)",
+      "note": "Vたら = sau khi V xong thì (bước kế tiếp trong công thức). 〜ば nhấn điều kiện giả định, không dùng để nối bước chắc chắn xảy ra. こす = lọc; 取り除く = loại bỏ."
+    },
+    {
+      "meaning": "Cho 2 thìa canh nước sốt vào bát, rót nước dùng nóng vào và khuấy đều sẵn.",
+      "chunks": ["どんぶりに", "タレを", "大さじ2杯", "入れ、", "熱いスープを", "注いで", "よく", "混ぜておきます。"],
+      "alternatives": [["タレを", "どんぶりに", "大さじ2杯", "入れ、", "熱いスープを", "注いで", "よく", "混ぜておきます。"]],
+      "distractors": ["注がれて"],
+      "reading": "どんぶりに タレを おおさじ にはい いれ、あつい スープを そそいで よく まぜておきます。",
+      "grammar": "数量の位置 / 連用中止形",
+      "note": "Số lượng đứng ngay trước động từ: タレを大さじ2杯入れる. 注ぐ = rót. 注がれて là bị động, không hợp với chủ thể là người nấu. 入れ、 = 入れて (văn công thức)."
+    },
+    {
+      "meaning": "Mì thì luộc trong thật nhiều nước sôi theo đúng hướng dẫn trên bao bì, luộc xong thì chắt thật ráo nước.",
+      "chunks": ["麺は", "たっぷりの", "お湯で", "表示どおりに", "ゆで、", "ゆで上がったら", "しっかり", "湯切りします。"],
+      "distractors": ["表示までに"],
+      "reading": "めんは たっぷりの おゆで ひょうじどおりに ゆで、ゆであがったら しっかり ゆぎりします。",
+      "grammar": "〜どおりに / V上がる",
+      "note": "N3-05: Nどおりに = đúng theo N (表示どおり = theo hướng dẫn in trên bao). ゆで上がる = luộc chín xong (V + 上がる = hoàn tất). 湯切り = chắt nước."
+    },
+    {
+      "meaning": "Cuối cùng, cho mì vào nước dùng, dùng đũa sắp cho gọn, bày chashu, trứng và hành thật đẹp lên là hoàn thành.",
+      "chunks": ["最後に、", "麺を", "スープに", "入れて", "箸で", "整え、", "チャーシューと卵、ねぎを", "きれいに", "盛り付けたら", "完成です。"],
+      "alternatives": [["最後に、", "スープに", "麺を", "入れて", "箸で", "整え、", "チャーシューと卵、ねぎを", "きれいに", "盛り付けたら", "完成です。"]],
+      "distractors": ["整って、"],
+      "reading": "さいごに、めんを スープに いれて はしで ととのえ、チャーシューと たまご、ねぎを きれいに もりつけたら かんせいです。",
+      "grammar": "整える / 盛り付ける",
+      "note": "整える (tha động từ) = sắp cho gọn; 整う là tự động từ, không có chủ thể làm. 盛り付ける = bày món ra bát/đĩa. 〜たら完成です = làm … xong là hoàn thành."
+    }
+  ]
+}

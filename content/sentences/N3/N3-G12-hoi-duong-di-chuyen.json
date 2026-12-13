@@ -1,0 +1,110 @@
+{
+  "code": "N3-G12",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Medium",
+  "title": "Hỏi đường và di chuyển (道案内・乗り換え)",
+  "description": "Hỏi đường, chỉ đường từng bước, hỏi sân ga, lên xuống xe buýt, chuyển tàu, bị lạc. Động từ di chuyển: 曲がる・渡る・出る・上がる・乗る・降りる・乗り換える・止まる・越える…; cả thể lịch sự và thân mật.",
+  "items": [
+    {
+      "context": "通行人：はい、何でしょうか。",
+      "contextMeaning": "Vâng, có chuyện gì vậy?",
+      "meaning": "Xin lỗi, tôi nghe nói quanh đây có bưu điện, anh có thể chỉ cho tôi nên đi thế nào được không?",
+      "chunks": ["すみません、", "この辺りに", "郵便局が", "あると", "聞いたんですが、", "どうやって", "行けばいいか", "教えていただけませんか。"],
+      "distractors": ["教えてさしあげませんか。"],
+      "reading": "すみません、このあたりに ゆうびんきょくが あると きいたんですが、どうやって いけば いいか おしえて いただけませんか。",
+      "grammar": "疑問詞〜か / 〜ていただけませんか",
+      "note": "Câu hỏi lồng: どうやって行けばいいか教えて = chỉ cho tôi nên đi thế nào. 教えていただけませんか = nhờ lịch sự người lạ. さしあげる = mình làm cho người trên, sai hướng."
+    },
+    {
+      "context": "観光客：すみません、郵便局はどこですか。",
+      "contextMeaning": "Xin lỗi, bưu điện ở đâu ạ?",
+      "meaning": "Anh đi thẳng con đường này, đến đèn giao thông thứ hai thì rẽ phải. Thế là sẽ thấy nó hiện ra ở bên trái.",
+      "chunks": ["この道を", "まっすぐ", "行って、", "二つ目の信号を", "右に", "曲がってください。", "すると、", "左側に", "見えてきます。"],
+      "distractors": ["見えていきます。"],
+      "reading": "この みちを まっすぐ いって、ふたつめの しんごうを みぎに まがって ください。すると、ひだりがわに みえて きます。",
+      "grammar": "Nを（通過）/ 〜てくる",
+      "note": "を chỉ nơi đi qua: 道を行く, 信号を曲がる. すると = thế là, ngay sau đó. 見えてくる = dần hiện ra trong tầm mắt (tiến về phía người nhìn); 見えていく không dùng."
+    },
+    {
+      "context": "駅員：どちらまでですか。",
+      "contextMeaning": "Anh đi đến đâu ạ?",
+      "meaning": "Tôi muốn đi đến Yokohama, tôi nên lên tàu từ sân ga số mấy ạ? Giữa đường có cần chuyển tàu không ạ?",
+      "chunks": ["横浜まで", "行きたいんですが、", "何番線から", "乗れば", "いいですか。", "途中で", "乗り換えが", "必要でしょうか。"],
+      "distractors": ["降りれば"],
+      "reading": "よこはままで いきたいんですが、なんばんせんから のれば いいですか。とちゅうで のりかえが ひつよう でしょうか。",
+      "grammar": "〜ばいいですか / 〜でしょうか",
+      "note": "何番線 = sân ga số mấy. N3-42: Vばいいですか = nên… thế nào. 降りる = xuống tàu, ngược nghĩa với 乗る. 途中で = giữa chừng. 〜でしょうか hỏi mềm hơn ですか."
+    },
+    {
+      "context": "友達：明日、君の家に行きたいんだけど、駅からどうやって行けばいい？",
+      "contextMeaning": "Mai mình muốn đến nhà cậu, từ ga thì đi thế nào?",
+      "meaning": "Ra khỏi cửa Đông của ga thì băng qua vạch sang đường ngay trước mặt, rồi rẽ trái ở góc cửa hàng tiện lợi.",
+      "chunks": ["駅の東口を", "出たら、", "目の前の", "横断歩道を", "渡って、", "コンビニの角を", "左に", "曲がって。"],
+      "distractors": ["渡して、"],
+      "reading": "えきの ひがしぐちを でたら、めの まえの おうだんほどうを わたって、コンビニの かどを ひだりに まがって。",
+      "grammar": "Nを出る・渡る（自動詞）",
+      "note": "渡る (tự động từ) = băng qua; を ở đây chỉ nơi đi qua. 渡す (tha động từ) = trao, đưa cho, sai nghĩa. 東口を出る = ra khỏi cửa Đông (を chỉ điểm rời đi). Nói với bạn nên dùng thể て (曲がって。)."
+    },
+    {
+      "context": "友達：コンビニの角を曲がったら？",
+      "contextMeaning": "Rẽ ở góc cửa hàng tiện lợi rồi sao nữa?",
+      "meaning": "Cứ thế đi lên dốc thì ở cuối đường có một toà chung cư màu trắng, nhà mình ở tầng 3 của toà đó.",
+      "chunks": ["そのまま", "坂を", "上がっていくと、", "突き当たりに", "白いマンションが", "あるから、", "その3階だよ。"],
+      "distractors": ["上がってくると、"],
+      "reading": "そのまま さかを あがって いくと、つきあたりに しろい マンションが あるから、その さんがいだよ。",
+      "grammar": "〜ていく / 〜と",
+      "note": "上がっていく = đi lên, xa dần người nói (người nghe đi từ góc phố lên). 上がってくる = tiến về phía người nói, sai góc nhìn. Vと = cứ làm V thì (kết quả tự nhiên). 突き当たり = cuối đường."
+    },
+    {
+      "context": "友達：バスでも行ける？",
+      "contextMeaning": "Đi bằng xe buýt cũng được à?",
+      "meaning": "Ừ, lên xe buýt đi tòa thị chính ở bến số 3 trước ga, xuống ở \"Chūō Kōen-mae\" là tới ngay.",
+      "chunks": ["うん、", "駅前の", "3番乗り場から", "市役所行きの", "バスに", "乗って、", "「中央公園前」で", "降りれば", "すぐだよ。"],
+      "distractors": ["バスを"],
+      "reading": "うん、えきまえの さんばん のりばから しやくしょゆきの バスに のって、「ちゅうおうこうえんまえ」で おりれば すぐだよ。",
+      "grammar": "Nに乗る / Nで降りる",
+      "note": "Lên xe: Nに乗る (không dùng を). Xuống ở điểm nào: Nで降りる; xuống khỏi xe: Nを降りる. 〜行き = (xe) đi đến…. 乗り場 = bến/điểm lên xe."
+    },
+    {
+      "context": "乗客：何かお困りですか。",
+      "contextMeaning": "Anh đang gặp khó khăn gì à?",
+      "meaning": "Tôi không biết xe buýt này có dừng ở Chūō Kōen-mae hay không… Khi xuống thì bấm cái nút này là được nhỉ.",
+      "chunks": ["このバスが", "中央公園前に", "止まるかどうか、", "わからなくて…。", "降りるときは、", "このボタンを", "押せば", "いいんですよね。"],
+      "distractors": ["止めるかどうか、"],
+      "reading": "この バスが ちゅうおうこうえんまえに とまるか どうか、わからなくて…。おりる ときは、この ボタンを おせば いいんですよね。",
+      "grammar": "〜かどうか / 〜んですよね",
+      "note": "〜かどうか = có … hay không. バスが止まる (tự động từ); 止める là tha động từ cần người dừng xe + を. 〜んですよね = xác nhận điều mình nghĩ là đúng. Ở Nhật bấm nút báo xuống trước bến."
+    },
+    {
+      "context": "同僚：空港まで電車で行くには、どうすればいいですか。",
+      "contextMeaning": "Muốn đi tàu đến sân bay thì làm thế nào?",
+      "meaning": "Trước tiên, từ đây anh đi tuyến Yamanote rồi xuống ở Shinagawa. Ở đó chuyển sang tuyến Keikyu thì có thể đi đến sân bay mà không cần chuyển tàu nữa.",
+      "chunks": ["まず、", "ここから", "山手線に", "乗って", "品川で", "降りてください。", "そこで", "京急線に", "乗り換えれば、", "空港まで", "乗り換えなしで", "行けます。"],
+      "distractors": ["乗り換えても、"],
+      "reading": "まず、ここから やまのてせんに のって しながわで おりて ください。そこで けいきゅうせんに のりかえれば、くうこうまで のりかえ なしで いけます。",
+      "grammar": "Nに乗り換える / 〜ば",
+      "note": "Nに乗り換える = chuyển sang tuyến N. 〜ば nêu điều kiện để đạt kết quả (chuyển thì sẽ đi thẳng được); 〜ても = dù có… cũng, sai logic. 〜なしで = mà không cần…."
+    },
+    {
+      "context": "警察官：どうしましたか。",
+      "contextMeaning": "Có chuyện gì vậy?",
+      "meaning": "Tôi bị lạc đường rồi. Tôi vừa đi vừa xem ứng dụng bản đồ, nhưng điện thoại lại hết pin mất…",
+      "chunks": ["道に", "迷ってしまったんです。", "地図アプリを", "見ながら", "歩いていたのですが、", "電池が", "切れてしまって…。"],
+      "distractors": ["切ってしまって…。"],
+      "reading": "みちに まよって しまったんです。ちずアプリを みながら あるいていたのですが、でんちが きれて しまって…。",
+      "grammar": "〜てしまう / 〜ながら",
+      "note": "道に迷う = lạc đường. 電池が切れる (tự động từ) = hết pin; 切る là tha động từ (cắt, tắt). 〜てしまう diễn tả việc ngoài ý muốn. Câu bỏ lửng …。 rất tự nhiên khi kể khó khăn."
+    },
+    {
+      "context": "警察官：この先の交差点を渡って、橋を越えたら右側ですよ。",
+      "contextMeaning": "Băng qua ngã tư phía trước, qua cầu thì nó ở bên phải.",
+      "meaning": "Băng qua ngã tư, qua cầu xong thì ở bên phải, đúng không ạ. Cảm ơn anh rất nhiều vì đã tận tình.",
+      "chunks": ["交差点を", "渡って、", "橋を", "越えたら", "右側ですね。", "ご親切に、", "どうもありがとうございました。"],
+      "distractors": ["越えさせたら"],
+      "reading": "こうさてんを わたって、はしを こえたら みぎがわですね。ごしんせつに、どうも ありがとうございました。",
+      "grammar": "復唱 / 〜ね",
+      "note": "Nhắc lại (復唱) lời chỉ đường + 〜ですね để xác nhận là thói quen tốt. 越えたら = sau khi vượt qua (cây cầu) thì. 越えさせたら là thể sai khiến (bắt ai đó vượt qua), sai nghĩa. ご親切に = cảm ơn sự tử tế."
+    }
+  ]
+}

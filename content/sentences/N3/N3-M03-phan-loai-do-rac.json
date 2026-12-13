@@ -1,0 +1,99 @@
+{
+  "code": "N3-M03",
+  "level": "N3",
+  "kind": "Pattern",
+  "difficulty": "Medium",
+  "title": "Phân loại và đổ rác ở Nhật (ゴミの分別)",
+  "description": "Các bước phân loại, xử lý và đổ rác theo thứ tự: xem lịch, rác sống, chai nhựa, lon/chai, giấy, giờ đổ, lưới chắn quạ, đồ điện, rác cỡ lớn. Nhiều động từ: 切る・外す・すすぐ・つぶす・縛る・貼る・引き取る… và cặp tự/tha động từ.",
+  "items": [
+    {
+      "meaning": "Đầu tiên, xem bảng phân loại rác nhận ở tòa thị chính và kiểm tra ngày đổ rác cháy được và rác không cháy được.",
+      "chunks": ["まず、", "市役所でもらった", "ゴミの分別表を", "見て、", "燃えるゴミと", "燃えないゴミの", "出す曜日を", "確認します。"],
+      "distractors": ["出した曜日を"],
+      "reading": "まず、しやくしょで もらった ゴミの ぶんべつひょうを みて、もえる ゴミと もえない ゴミの だす ようびを かくにんします。",
+      "grammar": "〜て (nối các bước)",
+      "note": "Vて nối các bước theo thứ tự (見て → 確認します). 出す曜日 = thứ (trong tuần) để đổ — mệnh đề bổ nghĩa danh từ dùng thể từ điển vì là quy định lặp lại; 出した曜日 = thứ đã đổ, sai nghĩa."
+    },
+    {
+      "meaning": "Rác sống thì sau khi vắt thật ráo nước, cho vào túi quy định bán trong suốt nhìn thấy bên trong, rồi buộc chặt miệng túi.",
+      "chunks": ["生ゴミは", "水を", "よく切ってから、", "中身が見える", "半透明の", "指定袋に", "入れて、", "口を", "しっかり", "縛ります。"],
+      "alternatives": [["生ゴミは", "水を", "よく切ってから、", "中身が見える", "半透明の", "指定袋に", "入れて、", "しっかり", "口を", "縛ります。"]],
+      "distractors": ["よく切るから、"],
+      "reading": "なまゴミは みずを よく きってから、なかみが みえる はんとうめいの していぶくろに いれて、くちを しっかり しばります。",
+      "grammar": "〜てから",
+      "note": "水を切る = để ráo/vắt nước. Vてから = sau khi làm V xong mới…; 切るから là \"vì cắt\", sai nghĩa. 指定袋 = túi rác quy định của địa phương (phải mua)."
+    },
+    {
+      "meaning": "Chai nhựa thì tháo nắp và nhãn ra, rửa nhẹ bên trong, rồi dùng chân dẫm bẹp sẵn.",
+      "chunks": ["ペットボトルは", "キャップと", "ラベルを", "外して、", "中を", "軽く", "洗ってから、", "足で", "つぶしておきます。"],
+      "distractors": ["外れて、"],
+      "reading": "ペットボトルは キャップと ラベルを はずして、なかを かるく あらってから、あしで つぶしておきます。",
+      "grammar": "他動詞 / 〜ておく",
+      "note": "Có tân ngữ を nên dùng tha động từ 外す (tháo ra); 外れる là tự động từ (tự bị tuột). つぶしておく = làm bẹp sẵn trước khi đổ."
+    },
+    {
+      "meaning": "Lon và chai thủy tinh thì đổ hết bên trong ra, tráng bằng nước, rồi chia vào các túi riêng để đổ.",
+      "chunks": ["缶と", "びんは", "中身を", "空にして、", "水で", "すすいでから、", "それぞれ別の袋に", "分けて", "出してください。"],
+      "distractors": ["空になって、"],
+      "reading": "かんと びんは なかみを からに して、みずで すすいでから、それぞれ べつの ふくろに わけて だして ください。",
+      "grammar": "Nにする / 〜てから",
+      "note": "Nを空にする = làm cho rỗng (có chủ ý); 空になる = tự trở nên rỗng, không đi với を. すすぐ = tráng, súc qua nước."
+    },
+    {
+      "meaning": "Giấy cũ như báo, thùng các-tông thì gom theo từng loại, buộc dây hình chữ thập rồi mới đổ.",
+      "chunks": ["新聞や", "段ボールなどの", "古紙は、", "種類ごとに", "まとめて、", "ひもで", "十字に", "縛ってから", "出します。"],
+      "alternatives": [["新聞や", "段ボールなどの", "古紙は、", "種類ごとに", "まとめて、", "十字に", "ひもで", "縛ってから", "出します。"]],
+      "distractors": ["種類おきに"],
+      "reading": "しんぶんや だんボールなどの こしは、しゅるいごとに まとめて、ひもで じゅうじに しばってから だします。",
+      "grammar": "〜ごとに",
+      "note": "Nごとに = theo từng N (mỗi loại một bó). おきに = cách quãng (1日おきに = cách ngày), sai nghĩa. まとめる = gom lại."
+    },
+    {
+      "meaning": "Rác phải được đổ ở bãi tập kết rác đã được quy định trước 8 giờ sáng ngày thu gom.",
+      "chunks": ["ゴミは", "収集日の", "朝8時までに", "決められた", "ゴミ置き場に", "出さなければ", "なりません。"],
+      "alternatives": [["ゴミは", "決められた", "ゴミ置き場に", "収集日の", "朝8時までに", "出さなければ", "なりません。"]],
+      "distractors": ["決めた"],
+      "reading": "ゴミは しゅうしゅうびの あさ はちじまでに きめられた ゴミおきばに ださなければ なりません。",
+      "grammar": "受身 / 〜なければなりません",
+      "note": "決められた (bị động) = đã được (khu phố) quy định; 決めた = nơi tôi đã quyết, sai nghĩa. までに = hạn chót. 〜なければなりません = bắt buộc phải."
+    },
+    {
+      "meaning": "Nếu đổ từ tối hôm trước thì có khi bị quạ bới, nên nhất định hãy phủ lưới lên.",
+      "chunks": ["前の晩に", "出すと、", "カラスに", "荒らされる", "ことがあるので、", "必ず", "ネットを", "かけておきましょう。"],
+      "alternatives": [["前の晩に", "出すと、", "カラスに", "荒らされる", "ことがあるので、", "ネットを", "必ず", "かけておきましょう。"]],
+      "distractors": ["荒らす"],
+      "reading": "まえの ばんに だすと、カラスに あらされる ことが あるので、かならず ネットを かけておきましょう。",
+      "grammar": "受身 / 〜ことがある",
+      "note": "Nに + bị động: カラスに荒らされる = bị quạ bới phá. 荒らす là chủ động, không hợp với カラスに. Vることがある = có khi/thỉnh thoảng xảy ra."
+    },
+    {
+      "meaning": "Rác chưa được phân loại sẽ bị dán nhãn \"Không thể thu gom\" và bị để nguyên ở đó.",
+      "chunks": ["分別されていない", "ゴミには、", "「収集できません」という", "シールが", "貼られて、", "そのまま", "残されてしまいます。"],
+      "distractors": ["貼って、"],
+      "reading": "ぶんべつされていない ゴミには、「しゅうしゅうできません」という シールが はられて、そのまま のこされて しまいます。",
+      "grammar": "受身 / 〜という / 〜てしまう",
+      "note": "Chủ ngữ là シールが nên phải dùng bị động 貼られる (được dán). N3-34: 「…」というN = N có nội dung là…. 〜てしまいます nhấn hậu quả đáng tiếc."
+    },
+    {
+      "meaning": "Đồ điện gia dụng như tivi, tủ lạnh không thể đổ như rác thường, nên cần nhờ cửa hàng bán thu nhận lại.",
+      "chunks": ["テレビや", "冷蔵庫などの", "家電は", "普通のゴミとして", "出せないので、", "販売店に", "引き取ってもらう", "必要があります。"],
+      "distractors": ["引き取ってあげる"],
+      "reading": "テレビや れいぞうこなどの かでんは ふつうの ゴミとして だせないので、はんばいてんに ひきとって もらう ひつようが あります。",
+      "grammar": "〜として / 〜てもらう",
+      "note": "Nとして = với tư cách là N. Nに〜てもらう = được N làm cho (cửa hàng thu nhận giúp mình). てあげる = mình làm cho người khác, sai hướng."
+    },
+    {
+      "meaning": "Khi vứt rác cỡ lớn như bàn hay giường, đăng ký trước qua điện thoại, mua phiếu xử lý ở cửa hàng tiện lợi, dán phiếu đó vào rồi mới đem đổ.",
+      "chunks": ["机や", "ベッドなどの", "粗大ゴミを", "捨てるときは、", "事前に", "電話で", "申し込んで、", "コンビニで", "処理券を", "買い、", "それを", "貼ってから", "出します。"],
+      "alternatives": [
+        ["机や", "ベッドなどの", "粗大ゴミを", "捨てるときは、", "電話で", "事前に", "申し込んで、", "コンビニで", "処理券を", "買い、", "それを", "貼ってから", "出します。"],
+        ["机や", "ベッドなどの", "粗大ゴミを", "捨てるときは、", "事前に", "電話で", "申し込んで、", "処理券を", "コンビニで", "買い、", "それを", "貼ってから", "出します。"],
+        ["机や", "ベッドなどの", "粗大ゴミを", "捨てるときは、", "電話で", "事前に", "申し込んで、", "処理券を", "コンビニで", "買い、", "それを", "貼ってから", "出します。"]
+      ],
+      "distractors": ["捨てたときは、"],
+      "reading": "つくえや ベッドなどの そだいゴミを すてる ときは、じぜんに でんわで もうしこんで、コンビニで しょりけんを かい、それを はってから だします。",
+      "grammar": "Vるとき / 連用中止形",
+      "note": "Vるとき = khi sắp làm V (các bước làm trước khi vứt); Vたとき = khi đã vứt rồi, sai. 買い、 là dạng liên dụng (=買って) dùng trong văn trình tự. 粗大ゴミ = rác cỡ lớn, phải trả phí."
+    }
+  ]
+}

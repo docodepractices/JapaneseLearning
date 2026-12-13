@@ -1,0 +1,94 @@
+{
+  "code": "N3-G08",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Hard",
+  "title": "Báo cáo sự cố (障害報告)",
+  "description": "Sự cố trên production: báo tình hình, phạm vi ảnh hưởng, nguyên nhân với 課長; xin lỗi và nêu biện pháp phòng tái phát với khách. ているところ, たところ, 次第, べき, ようにする, kính ngữ với khách.",
+  "items": [
+    {
+      "context": "課長：本番環境で何か起きているみたいだけど、状況を教えて。",
+      "contextMeaning": "Hình như có chuyện gì trên môi trường production, cho tôi biết tình hình.",
+      "meaning": "Vâng, từ khoảng 10 giờ một số người dùng đang ở trạng thái không đăng nhập được. Hiện tại tôi đang điều tra nguyên nhân.",
+      "chunks": ["はい、", "10時ごろから", "一部のユーザーが", "ログインできない", "状態になっています。", "現在、", "原因を", "調査している", "ところです。"],
+      "alternatives": [["はい、", "一部のユーザーが", "10時ごろから", "ログインできない", "状態になっています。", "現在、", "原因を", "調査している", "ところです。"]],
+      "distractors": ["調査した"],
+      "reading": "はい、じゅうじごろから いちぶの ユーザーが ログインできない じょうたいに なっています。げんざい、げんいんを ちょうさしている ところです。",
+      "grammar": "〜ているところです",
+      "note": "N3-04: Vているところ = đang giữa chừng làm việc đó, rất hay dùng khi báo cáo sự cố. 調査したところです = vừa điều tra xong, sai với tình huống vẫn chưa rõ nguyên nhân."
+    },
+    {
+      "context": "課長：影響範囲はどのくらい？",
+      "contextMeaning": "Phạm vi ảnh hưởng tới đâu?",
+      "meaning": "Khi kiểm tra log thì thấy người bị ảnh hưởng chỉ là người dùng app iPhone, bản Web vẫn dùng được bình thường.",
+      "chunks": ["ログを", "確認したところ、", "影響を受けているのは", "iPhoneアプリの", "ユーザーだけで、", "Web版は", "問題なく", "使えています。"],
+      "distractors": ["確認するところ、"],
+      "reading": "ログを かくにんした ところ、えいきょうを うけているのは iPhoneアプリの ユーザーだけで、ウェブばんは もんだいなく つかえています。",
+      "grammar": "〜たところ（、）",
+      "note": "Vたところ、〜 = sau khi thử làm V thì phát hiện ra… (kết quả). Phải là thể た; 確認するところ không có nghĩa này. 影響を受けているのは〜だけ = người bị ảnh hưởng chỉ là…"
+    },
+    {
+      "context": "課長：原因はわかった？",
+      "contextMeaning": "Biết nguyên nhân chưa?",
+      "meaning": "Vâng, có thể cho rằng nguyên nhân là bản sửa đưa vào trong lần release hôm qua. Tôi nghĩ nên quay lại phiên bản trước ngay, anh thấy có được không ạ?",
+      "chunks": ["はい、", "昨日のリリースで", "入れた修正が", "原因だと", "考えられます。", "すぐに", "前のバージョンに", "戻すべきだと", "思いますが、", "よろしいでしょうか。"],
+      "distractors": ["戻すはずだと"],
+      "reading": "はい、きのうの リリースで いれた しゅうせいが げんいんだと かんがえられます。すぐに まえの バージョンに もどすべきだと おもいますが、よろしいでしょうか。",
+      "grammar": "〜と考えられます / 〜べきだ",
+      "note": "〜と考えられます = có thể cho rằng (nói khách quan, chưa khẳng định 100%). N3-45: べき = nên (đề xuất có lý lẽ). N3-59: はず = chắc chắn là (suy đoán), không dùng để đề xuất hành động."
+    },
+    {
+      "context": "課長：お客様にはもう連絡した？",
+      "contextMeaning": "Đã liên lạc với khách hàng chưa?",
+      "meaning": "Chưa ạ. Sau khi sắp xếp lại tình hình, tôi sẽ gửi báo cáo đầu tiên cho khách trong vòng 30 phút.",
+      "chunks": ["いえ、", "まだです。", "状況を", "整理してから、", "30分以内に", "お客様に第一報を", "お送りします。"],
+      "alternatives": [["いえ、", "まだです。", "状況を", "整理してから、", "お客様に第一報を", "30分以内に", "お送りします。"]],
+      "distractors": ["送ってあげます。"],
+      "reading": "いえ、まだです。じょうきょうを せいりしてから、さんじゅっぷんいないに おきゃくさまに だいいっぽうを おおくりします。",
+      "grammar": "〜てから / お〜します",
+      "note": "第一報 = báo cáo đầu tiên (chưa cần đủ thông tin) — thói quen quan trọng khi có sự cố ở công ty Nhật. N3-62: お送りします (khiêm nhường). 送ってあげます với khách là thất lễ."
+    },
+    {
+      "context": "課長：復旧したら、すぐに教えてください。",
+      "contextMeaning": "Khôi phục xong thì báo tôi ngay nhé.",
+      "meaning": "Tôi hiểu rồi ạ. Ngay khi khôi phục xong tôi sẽ báo cáo. Cho đến lúc đó, cứ 30 phút tôi sẽ chia sẻ tình hình một lần.",
+      "chunks": ["承知しました。", "復旧し", "次第、", "ご報告いたします。", "それまで", "30分おきに", "状況を", "共有します。"],
+      "alternatives": [["承知しました。", "復旧し", "次第、", "ご報告いたします。", "それまで", "状況を", "30分おきに", "共有します。"]],
+      "distractors": ["復旧した"],
+      "reading": "しょうちしました。ふっきゅうし しだい、ごほうこく いたします。それまで さんじゅっぷんおきに じょうきょうを きょうゆうします。",
+      "grammar": "〜次第 / 〜おきに",
+      "note": "Vます bỏ ます + 次第 = ngay sau khi … (trang trọng, hay dùng trong công việc): 復旧し次第. Không nối với thể た. 30分おきに = cách mỗi 30 phút."
+    },
+    {
+      "context": "お客様：昨日の障害について、詳しく説明していただけますか。",
+      "contextMeaning": "Anh có thể giải thích chi tiết về sự cố hôm qua không?",
+      "meaning": "Lần này chúng tôi đã gây phiền phức, thành thật xin lỗi quý khách. Nguyên nhân là do lỗi cài đặt cơ sở dữ liệu.",
+      "chunks": ["このたびは", "ご迷惑を", "おかけして、", "大変", "申し訳ございませんでした。", "原因は", "データベースの設定ミスに", "よるものでした。"],
+      "distractors": ["おかけになって、"],
+      "reading": "このたびは ごめいわくを おかけして、たいへん もうしわけ ございませんでした。げんいんは データベースの せっていミスに よる ものでした。",
+      "grammar": "ご迷惑をおかけする / 〜によるもの",
+      "note": "N3-62: ご迷惑をおかけして = khiêm nhường, câu xin lỗi khách chuẩn. おかけになる là tôn kính ngữ (dùng cho hành động của khách), dùng cho mình là sai. N3-20: Nによるもの = do N gây ra."
+    },
+    {
+      "context": "お客様：再発しないように、どんな対策をされますか。",
+      "contextMeaning": "Để không tái phát, bên anh sẽ có biện pháp gì?",
+      "meaning": "Từ nay, trước khi release chúng tôi sẽ cố gắng luôn kiểm tra file cài đặt bằng hai người. Ngoài ra, chúng tôi cũng dự định xem lại cơ chế giám sát.",
+      "chunks": ["今後は、", "リリース前に", "設定ファイルを", "必ず二人で", "チェックする", "ようにいたします。", "また、", "監視の仕組みも", "見直す予定です。"],
+      "alternatives": [["今後は、", "リリース前に", "必ず二人で", "設定ファイルを", "チェックする", "ようにいたします。", "また、", "監視の仕組みも", "見直す予定です。"]],
+      "distractors": ["ようになります。"],
+      "reading": "こんごは、リリースまえに せっていファイルを かならず ふたりで チェックする ように いたします。また、かんしの しくみも みなおす よていです。",
+      "grammar": "〜ようにする",
+      "note": "N3-47: Vるようにする = cố gắng/đảm bảo làm (đề ra quy tắc); ようにいたします là dạng khiêm nhường. ようになる = (tự nhiên) trở nên làm được, không thể hiện ý chí đối phó."
+    },
+    {
+      "context": "課長：今回の障害、報告書にまとめておいてくれる？",
+      "contextMeaning": "Tổng hợp sự cố lần này thành báo cáo giúp tôi nhé?",
+      "meaning": "Vâng, tôi sẽ tổng hợp diễn biến từ lúc phát sinh đến lúc khôi phục và biện pháp phòng tái phát, rồi nộp trước sáng mai.",
+      "chunks": ["はい、", "発生から", "復旧までの", "経緯と", "再発防止策を", "まとめて、", "明日の朝までに", "提出します。"],
+      "distractors": ["提出させます。"],
+      "reading": "はい、はっせいから ふっきゅうまでの けいいと さいはつぼうしさくを まとめて、あしたの あさまでに ていしゅつします。",
+      "grammar": "〜から〜まで / 〜までに",
+      "note": "経緯 (けいい) = diễn biến sự việc; 再発防止策 = biện pháp phòng tái phát — hai mục bắt buộc của 障害報告書. 提出させます = bắt người khác nộp, sai chủ thể."
+    }
+  ]
+}

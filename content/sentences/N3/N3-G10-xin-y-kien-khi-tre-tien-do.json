@@ -1,0 +1,92 @@
+{
+  "code": "N3-G10",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Hard",
+  "title": "Xin ý kiến khi bị trễ tiến độ (遅延の相談)",
+  "description": "Chủ động xin trao đổi với 課長/PM khi chậm: nói mức trễ, nguyên nhân, đề xuất phương án, nhờ người hỗ trợ, nhận lỗi báo muộn. おそれがある, のに時間がかかる, させていただければ, ようにする.",
+  "items": [
+    {
+      "context": "課長：どうしたの？何か相談？",
+      "contextMeaning": "Sao thế? Có chuyện gì muốn trao đổi à?",
+      "meaning": "Vâng, xin lỗi đã làm phiền lúc anh đang bận. Thật ra chức năng tôi phụ trách đang chậm so với kế hoạch, nên có việc tôi muốn xin ý kiến anh.",
+      "chunks": ["はい、", "お忙しいところ", "すみません。", "実は", "担当している機能が", "予定より", "遅れていて、", "ご相談したいことが", "あるんです。"],
+      "distractors": ["お忙しいうちに"],
+      "reading": "はい、おいそがしい ところ すみません。じつは たんとうしている きのうが よていより おくれていて、ごそうだん したい ことが あるんです。",
+      "grammar": "お忙しいところ / 実は〜んです",
+      "note": "お忙しいところすみません = câu mở đầu chuẩn khi bắt chuyện với cấp trên. 実は〜んです dẫn vào chuyện khó nói. うちに (N3-01) = nhân lúc…, không dùng ở đây."
+    },
+    {
+      "context": "課長：どのくらい遅れてるの？",
+      "contextMeaning": "Chậm khoảng bao nhiêu?",
+      "meaning": "Tại thời điểm này đang chậm khoảng 2 ngày. Cứ thế này thì có nguy cơ không kịp deadline thứ Tư tuần sau.",
+      "chunks": ["現時点で", "2日ほど", "遅れています。", "このままだと、", "来週水曜日の", "締め切りに", "間に合わない", "おそれがあります。"],
+      "distractors": ["間に合う"],
+      "reading": "げんじてんで ふつかほど おくれています。このままだと、らいしゅう すいようびの しめきりに まにあわない おそれが あります。",
+      "grammar": "〜おそれがある",
+      "note": "〜おそれがある = có nguy cơ (điều xấu) xảy ra, văn phong trang trọng. Điều xấu ở đây là không kịp nên phải dùng 間に合わない. このままだと = nếu cứ đà này."
+    },
+    {
+      "context": "課長：原因は何？",
+      "contextMeaning": "Nguyên nhân là gì?",
+      "meaning": "Code hiện có phức tạp hơn tôi dự tính, nên việc tìm các chỗ cần sửa đã tốn nhiều thời gian.",
+      "chunks": ["想定していたより", "既存のコードが", "複雑で、", "修正箇所を", "調べるのに", "時間が", "かかってしまいました。"],
+      "alternatives": [["既存のコードが", "想定していたより", "複雑で、", "修正箇所を", "調べるのに", "時間が", "かかってしまいました。"]],
+      "distractors": ["調べるのを"],
+      "reading": "そうていしていたより きぞんの コードが ふくざつで、しゅうせいかしょを しらべるのに じかんが かかって しまいました。",
+      "grammar": "〜のに時間がかかる / 〜てしまう",
+      "note": "Vるのに + 時間がかかる/必要だ = để làm V thì mất…. 〜てしまいました thể hiện sự đáng tiếc, hợp khi báo việc chậm. 想定していたより = so với dự tính."
+    },
+    {
+      "context": "課長：じゃあ、どうしたらいいと思う？",
+      "contextMeaning": "Vậy em nghĩ nên làm thế nào?",
+      "meaning": "Phương án thứ nhất là, nếu anh cho phép tôi chuyển các chức năng có độ ưu tiên thấp sang lần release sau, thì tôi nghĩ sẽ kịp deadline.",
+      "chunks": ["一つ目の案として、", "優先度の低い機能を", "次のリリースに", "回させていただければ、", "締め切りに", "間に合うと", "思います。"],
+      "distractors": ["回していただければ、"],
+      "reading": "ひとつめの あんとして、ゆうせんどの ひくい きのうを つぎの リリースに まわさせて いただければ、しめきりに まにあうと おもいます。",
+      "grammar": "〜させていただければ",
+      "note": "N3-41: させていただければ = nếu được phép (cho tôi) làm…. 回していただければ = nếu anh chuyển giúp, nghĩa là bắt cấp trên làm — sai chủ thể. Đưa phương án kèm theo khi báo chậm là cách 相談 được đánh giá cao."
+    },
+    {
+      "context": "課長：ほかに方法はある？",
+      "contextMeaning": "Còn cách nào khác không?",
+      "meaning": "Hoặc là, nếu được ai đó giúp dù chỉ phần test thôi thì tôi rất biết ơn ạ…",
+      "chunks": ["もしくは、", "テストの部分", "だけでも、", "どなたかに", "手伝っていただけると", "大変", "助かるのですが…。"],
+      "distractors": ["手伝ってさしあげると"],
+      "reading": "もしくは、テストの ぶぶん だけでも、どなたかに てつだって いただけると たいへん たすかるのですが…。",
+      "grammar": "〜だけでも / 〜ていただけると助かる",
+      "note": "Nだけでも = dù chỉ N thôi (yêu cầu tối thiểu). どなたか = だれか lịch sự. のですが…。 bỏ lửng để nhờ vả mềm. てさしあげる = mình làm cho người trên, sai hướng."
+    },
+    {
+      "context": "課長：わかった。じゃあ、山田さんにテストを手伝ってもらおう。",
+      "contextMeaning": "Được rồi. Vậy nhờ anh Yamada giúp test.",
+      "meaning": "Cảm ơn anh. Tôi sẽ giải thích trước quy trình test cho anh Yamada. Sau đó, trong hôm nay tôi sẽ làm lại lịch mới và gửi cho anh.",
+      "chunks": ["ありがとうございます。", "山田さんには、", "私から", "テストの手順を", "説明しておきます。", "それから、", "新しいスケジュールを", "今日中に", "作り直して、", "お送りします。"],
+      "alternatives": [["ありがとうございます。", "山田さんには、", "私から", "テストの手順を", "説明しておきます。", "それから、", "今日中に", "新しいスケジュールを", "作り直して、", "お送りします。"]],
+      "distractors": ["説明させておきます。"],
+      "reading": "ありがとうございます。やまださんには、わたしから テストの てじゅんを せつめいしておきます。それから、あたらしい スケジュールを きょうじゅうに つくりなおして、おおくりします。",
+      "grammar": "〜ておきます / V直す",
+      "note": "〜ておきます = làm sẵn trước. Vます bỏ ます + 直す = làm lại (作り直す). 私から = từ phía tôi (tôi sẽ là người nói). 説明させておきます = bắt ai đó giải thích, sai."
+    },
+    {
+      "context": "課長：遅れそうなときは、もっと早く言ってね。",
+      "contextMeaning": "Khi có vẻ sắp chậm thì nói sớm hơn nhé.",
+      "meaning": "Tôi xin lỗi. Vì nghĩ rằng tự mình cố thêm chút nữa là kịp, nên tôi đã báo cáo muộn. Từ nay tôi sẽ cố gắng trao đổi sớm.",
+      "chunks": ["申し訳ありません。", "もう少し", "自分で頑張れば", "間に合うと", "思って、", "報告が", "遅くなってしまいました。", "今後は", "早めに", "相談する", "ようにします。"],
+      "distractors": ["相談させる"],
+      "reading": "もうしわけ ありません。もうすこし じぶんで がんばれば まにあうと おもって、ほうこくが おそく なって しまいました。こんごは はやめに そうだんする ように します。",
+      "grammar": "〜ば / 〜ようにする",
+      "note": "N3-47: Vるようにします = (từ nay) sẽ cố gắng làm — câu hứa sửa đổi chuẩn sau khi bị nhắc. 早めに = sớm hơn bình thường một chút. 相談させる = bắt người khác trao đổi, sai."
+    },
+    {
+      "context": "PM：スケジュールの件、お客様に説明する必要があるよね。",
+      "contextMeaning": "Chuyện lịch trình thì cần giải thích với khách nhỉ.",
+      "meaning": "Vâng, với khách hàng thì tôi nghĩ nên truyền đạt là để đảm bảo chất lượng, chúng tôi muốn lùi ngày release 3 ngày ạ.",
+      "chunks": ["はい、", "お客様には、", "品質を", "確保するために", "リリース日を", "3日", "延ばしたいと", "お伝えするのが", "よいかと", "思います。"],
+      "distractors": ["延びたいと"],
+      "reading": "はい、おきゃくさまには、ひんしつを かくほする ために リリースびを みっか のばしたいと おつたえするのが よいかと おもいます。",
+      "grammar": "〜ために / お伝えする",
+      "note": "延ばす (tha động từ: lùi, kéo dài) đi với 〜たい; 延びる là tự động từ, không dùng với たい. N3-62: お伝えする = khiêm nhường của 伝える. Lý do 品質を確保するため giúp khách dễ chấp nhận."
+    }
+  ]
+}

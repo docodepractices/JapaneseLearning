@@ -1,0 +1,112 @@
+{
+  "code": "N3-G11",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Hard",
+  "title": "Xin phép đi khám bệnh và thủ tục sau khi quay lại",
+  "description": "Từng bước: báo bị ốm và xin phép 課長, bàn giao việc, ở quầy lễ tân phòng khám, xin giấy chẩn đoán, hỏi cách uống thuốc, báo kết quả, quay lại công ty cảm ơn, làm thủ tục nghỉ ốm với 総務. させていただく, ていただく, bị động, お〜する.",
+  "items": [
+    {
+      "context": "課長：グエンさん、顔色が悪いけど、大丈夫？",
+      "contextMeaning": "Anh Nguyễn, sắc mặt không tốt, có sao không?",
+      "meaning": "Thật ra từ sáng tôi bị sốt, đầu cũng đau. Thật ngại quá, nhưng anh có thể cho phép tôi đi bệnh viện từ buổi chiều được không ạ?",
+      "chunks": ["実は", "朝から", "熱があって、", "頭も", "痛いんです。", "申し訳ないのですが、", "午後から", "病院に", "行かせていただけない", "でしょうか。"],
+      "distractors": ["行っていただけない"],
+      "reading": "じつは あさから ねつが あって、あたまも いたいんです。もうしわけ ないのですが、ごごから びょういんに いかせて いただけない でしょうか。",
+      "grammar": "〜させていただけないでしょうか",
+      "note": "N3-41: 行かせていただけないでしょうか = xin anh cho phép tôi đi (cách xin phép lịch sự nhất). 行っていただけない = nhờ anh đi, sai chủ thể. 実は〜んです dẫn vào lý do."
+    },
+    {
+      "context": "課長：わかった。今日の仕事は大丈夫？",
+      "contextMeaning": "Được rồi. Công việc hôm nay ổn chứ?",
+      "meaning": "Vâng, việc gấp thì tôi sẽ làm xong trước trong buổi sáng. Phần việc còn lại thì tôi bàn giao cho anh Suzuki rồi mới về.",
+      "chunks": ["はい、", "急ぎの作業は", "午前中に", "終わらせておきます。", "残りの作業は、", "鈴木さんに", "引き継いでから", "帰ります。"],
+      "distractors": ["終わっておきます。"],
+      "reading": "はい、いそぎの さぎょうは ごぜんちゅうに おわらせておきます。のこりの さぎょうは、すずきさんに ひきついでから かえります。",
+      "grammar": "〜ておく / 引き継ぐ",
+      "note": "〜ておく cần hành động có chủ ý nên dùng tha động từ 終わらせる; 終わっておく sai. 引き継ぐ = bàn giao (công việc) — bước quan trọng trước khi nghỉ ở công ty Nhật."
+    },
+    {
+      "context": "課長：病院はどこに行くの？",
+      "contextMeaning": "Em đi bệnh viện nào?",
+      "meaning": "Tôi định đi phòng khám nội khoa gần nhà ga. Khám xong tôi sẽ liên lạc kết quả với anh qua email.",
+      "chunks": ["駅の近くの", "内科に", "行くつもりです。", "診察が", "終わったら、", "結果を", "メールで", "ご連絡します。"],
+      "alternatives": [["駅の近くの", "内科に", "行くつもりです。", "診察が", "終わったら、", "メールで", "結果を", "ご連絡します。"]],
+      "distractors": ["ご連絡なさいます。"],
+      "reading": "えきの ちかくの ないかに いく つもりです。しんさつが おわったら、けっかを メールで ごれんらく します。",
+      "grammar": "〜つもりです / ご〜します",
+      "note": "N3-62: ご連絡します (khiêm nhường, hành động của mình). なさる là tôn kính ngữ, chỉ dùng cho hành động của người trên. 内科 = khoa nội; 診察 = việc khám bệnh."
+    },
+    {
+      "context": "受付：保険証はお持ちですか。",
+      "contextMeaning": "Anh có mang thẻ bảo hiểm không ạ?",
+      "meaning": "Vâng, đây ạ. Tôi đến lần đầu, phiếu khai bệnh thì tôi nên viết ở đâu ạ?",
+      "chunks": ["はい、", "こちらです。", "初めて", "なのですが、", "問診票は", "どこで", "書けば", "いいですか。"],
+      "distractors": ["書いても"],
+      "reading": "はい、こちらです。はじめて なのですが、もんしんひょうは どこで かけば いいですか。",
+      "grammar": "〜ばいいですか",
+      "note": "N3-42: Vばいいですか = nên làm thế nào/ở đâu (xin chỉ dẫn). どこで書いてもいいですか = viết ở đâu cũng được chứ? — nghĩa khác. 問診票 = phiếu khai triệu chứng trước khi khám."
+    },
+    {
+      "context": "医者：インフルエンザですね。薬を出しておきます。",
+      "contextMeaning": "Là cúm rồi. Tôi sẽ kê thuốc cho anh.",
+      "meaning": "Cảm ơn bác sĩ. Vì tôi cần nộp cho công ty, bác sĩ có thể viết giúp tôi giấy chẩn đoán được không ạ?",
+      "chunks": ["ありがとうございます。", "会社に", "提出する", "必要があるので、", "診断書を", "書いていただけますか。"],
+      "distractors": ["書かせていただけますか。"],
+      "reading": "ありがとうございます。かいしゃに ていしゅつする ひつようが あるので、しんだんしょを かいて いただけますか。",
+      "grammar": "〜ていただけますか",
+      "note": "N3-40: 書いていただけますか = nhờ bác sĩ viết. 書かせていただけますか = xin cho tôi viết, sai chủ thể. 診断書 = giấy chẩn đoán (thường mất phí)."
+    },
+    {
+      "context": "薬剤師：この薬は一日三回、食後に飲んでください。",
+      "contextMeaning": "Thuốc này uống ngày 3 lần, sau bữa ăn.",
+      "meaning": "Tôi hiểu rồi. Nếu lỡ quên uống, thì lần sau uống gộp 2 liều có được không ạ?",
+      "chunks": ["わかりました。", "もし", "飲み忘れたら、", "次のときに", "二回分", "まとめて", "飲んでもいいですか。"],
+      "distractors": ["飲んではいけますか。"],
+      "reading": "わかりました。もし のみわすれたら、つぎの ときに にかいぶん まとめて のんでも いいですか。",
+      "grammar": "V忘れる / 〜てもいいですか",
+      "note": "Vます bỏ ます + 忘れる = quên làm V (飲み忘れる). 〜てもいいですか = có được phép không. 〜てはいけない chỉ dùng để cấm, không có dạng 〜てはいけますか."
+    },
+    {
+      "context": "課長：診察どうだった？",
+      "contextMeaning": "Khám thế nào rồi?",
+      "meaning": "Tôi được chẩn đoán là cúm. Vì bác sĩ dặn ít nhất 5 ngày không được đến công ty, nên tôi xin phép nghỉ một thời gian ạ.",
+      "chunks": ["インフルエンザと", "診断されました。", "医者に", "5日間は", "出社しないように", "言われたので、", "しばらく", "休ませていただきます。"],
+      "distractors": ["診断しました。"],
+      "reading": "インフルエンザと しんだんされました。いしゃに いつかかんは しゅっしゃ しないように いわれたので、しばらく やすませて いただきます。",
+      "grammar": "受身 / 〜ように言われる",
+      "note": "Mình là người được chẩn đoán nên dùng bị động 診断されました. Nに〜ように言われる = được N dặn/bảo làm (gián tiếp mệnh lệnh). 5日間は = ít nhất 5 ngày."
+    },
+    {
+      "context": "課長：わかった。お大事に。仕事のことは心配しないで。",
+      "contextMeaning": "Được rồi. Giữ gìn sức khoẻ nhé. Đừng lo chuyện công việc.",
+      "meaning": "Xin lỗi vì đã gây phiền phức. Nếu có liên lạc gấp, anh gửi qua chat thì tôi sẽ kiểm tra ạ.",
+      "chunks": ["ご迷惑を", "おかけして", "すみません。", "急ぎの連絡が", "あれば、", "チャットで", "送っていただければ", "確認します。"],
+      "distractors": ["送らせていただければ"],
+      "reading": "ごめいわくを おかけして すみません。いそぎの れんらくが あれば、チャットで おくって いただければ かくにんします。",
+      "grammar": "〜ていただければ",
+      "note": "送っていただければ = nếu anh gửi (cho tôi). 送らせていただければ = nếu cho tôi gửi, sai hướng. ご迷惑をおかけして là khiêm nhường ngữ (N3-62)."
+    },
+    {
+      "context": "課長：おはよう。もう体調は大丈夫？",
+      "contextMeaning": "Chào buổi sáng. Sức khoẻ ổn hẳn chưa?",
+      "meaning": "Nhờ trời, tôi đã khoẻ hẳn rồi ạ. Cảm ơn anh đã cho tôi nghỉ lâu như vậy.",
+      "chunks": ["おかげさまで、", "すっかり", "良くなりました。", "長い間", "お休みを", "いただき、", "ありがとうございました。"],
+      "distractors": ["差し上げ、"],
+      "reading": "おかげさまで、すっかり よく なりました。ながい あいだ おやすみを いただき、ありがとうございました。",
+      "grammar": "おかげさまで / いただく",
+      "note": "おかげさまで = câu chào cố định khi báo tin tốt (N3-22). お休みをいただく = được (công ty) cho nghỉ. 差し上げる = mình tặng người trên, sai hướng. Quay lại nên cảm ơn cả team."
+    },
+    {
+      "context": "総務：休んだ分の手続きをお願いします。",
+      "contextMeaning": "Anh làm thủ tục cho những ngày đã nghỉ nhé.",
+      "meaning": "Vâng, tôi sẽ đính kèm bản sao giấy chẩn đoán và đăng ký nghỉ ốm trên hệ thống. Có nên nộp cả hóa đơn không ạ?",
+      "chunks": ["はい、", "診断書のコピーを", "添付して、", "システムで", "病気休暇の申請を", "しておきます。", "領収書も", "提出した", "ほうがいいですか。"],
+      "alternatives": [["はい、", "システムで", "診断書のコピーを", "添付して、", "病気休暇の申請を", "しておきます。", "領収書も", "提出した", "ほうがいいですか。"]],
+      "distractors": ["添付させて、"],
+      "reading": "はい、しんだんしょの コピーを てんぷして、システムで びょうききゅうかの しんせいを しておきます。りょうしゅうしょも ていしゅつした ほうが いいですか。",
+      "grammar": "〜たほうがいい",
+      "note": "Vたほうがいいですか = có nên làm không (xin lời khuyên). 添付する = đính kèm; 申請 = đăng ký/xin. 添付させて = bắt người khác đính kèm, sai. 領収書 = hóa đơn thanh toán."
+    }
+  ]
+}

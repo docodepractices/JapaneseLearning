@@ -1,0 +1,92 @@
+{
+  "code": "N3-G09",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Hard",
+  "title": "Khách hàng thay đổi yêu cầu (仕様変更)",
+  "description": "Khách xin thêm/sửa tính năng gấp: nhận yêu cầu, báo ảnh hưởng thời gian/chi phí, từ chối khéo, đề xuất phương án, xin xác nhận bằng văn bản. ことになる, で済む, でもよろしいでしょうか, kính ngữ.",
+  "items": [
+    {
+      "context": "お客様：すみません、検索画面に絞り込みの条件を追加したいんですが。",
+      "contextMeaning": "Xin lỗi, tôi muốn thêm điều kiện lọc vào màn hình tìm kiếm.",
+      "meaning": "Vâng, tôi đã hiểu. Việc thêm thì làm được, nhưng tính cả test thì chúng tôi sẽ cần khoảng 3 ngày ạ.",
+      "chunks": ["かしこまりました。", "追加自体は", "可能ですが、", "テストも含めて", "3日ほど", "お時間を", "いただくことに", "なります。"],
+      "distractors": ["します。"],
+      "reading": "かしこまりました。ついかじたいは かのうですが、テストも ふくめて みっかほど おじかんを いただく ことに なります。",
+      "grammar": "〜ことになる / 〜も含めて",
+      "note": "N3-51: ことになります = (theo tình hình) kết quả sẽ là…, nói mềm, không như mình tự quyết. N3-49: ことにします = mình tự quyết định, nghe áp đặt với khách. お時間をいただく = xin thời gian (khiêm nhường)."
+    },
+    {
+      "context": "お客様：来週のリリースに間に合わせてもらえませんか。",
+      "contextMeaning": "Anh có thể làm kịp cho bản release tuần sau không?",
+      "meaning": "Thật xin lỗi, nhưng đưa vào bản release tuần sau thì khó. Xử lý ở bản release lần tới có được không ạ?",
+      "chunks": ["申し訳ございませんが、", "来週のリリースに", "含めるのは", "難しいです。", "次回のリリースでの", "対応でも", "よろしいでしょうか。"],
+      "distractors": ["対応では"],
+      "reading": "もうしわけ ございませんが、らいしゅうの リリースに ふくめるのは むずかしいです。じかいの リリースでの たいおうでも よろしいでしょうか。",
+      "grammar": "〜でもよろしいでしょうか",
+      "note": "Từ chối + đưa phương án thay thế: Nでもよろしいでしょうか = N cũng được chứ ạ? (でも = dù không phải lý tưởng). では không đi với よろしいでしょうか theo nghĩa này. Nでの対応 = việc xử lý ở N."
+    },
+    {
+      "context": "PM：お客様から仕様変更の依頼が来たんだけど、影響はどのくらい？",
+      "contextMeaning": "Khách gửi yêu cầu thay đổi spec, ảnh hưởng khoảng bao nhiêu?",
+      "meaning": "Nếu chỉ sửa màn hình thì nửa ngày là xong, nhưng nếu phải thay đổi cả database thì tôi nghĩ ít nhất mất 1 tuần.",
+      "chunks": ["画面の修正", "だけなら", "半日で", "済みますが、", "データベースの変更も", "必要になると、", "1週間は", "かかると", "思います。"],
+      "distractors": ["半日に"],
+      "reading": "がめんの しゅうせい だけなら はんにちで すみますが、データベースの へんこうも ひつように なると、いっしゅうかんは かかると おもいます。",
+      "grammar": "〜で済む / 数量＋は",
+      "note": "Nで済む = chỉ cần N là xong (ít tốn kém hơn dự kiến) — phải dùng で. N3-25: だけなら = nếu chỉ…. 1週間は = ít nhất 1 tuần (は sau số lượng nhấn mức tối thiểu)."
+    },
+    {
+      "context": "お客様：ボタンの色を青から緑に変えてもらえますか。",
+      "contextMeaning": "Anh đổi màu nút từ xanh dương sang xanh lá được không?",
+      "meaning": "Tôi hiểu rồi ạ. Để chắc chắn, tôi xin phép xác nhận một chút: chỉ thay đổi nút ở màn hình chính thôi là được phải không ạ?",
+      "chunks": ["承知しました。", "念のため", "確認させていただきたいのですが、", "変更するのは", "トップ画面の", "ボタンだけで", "よろしいでしょうか。"],
+      "distractors": ["確認していただきたいのですが、"],
+      "reading": "しょうちしました。ねんのため かくにんさせて いただきたいのですが、へんこうするのは トップがめんの ボタンだけで よろしいでしょうか。",
+      "grammar": "〜させていただきたいのですが",
+      "note": "N3-41: させていただきたい = xin phép mình được làm (mình xác nhận). N3-40: していただきたい = muốn khách làm, sai chủ thể. 〜のですが、 mở đầu câu hỏi xác nhận rất tự nhiên."
+    },
+    {
+      "context": "お客様：前に決めた仕様、やっぱり元に戻したいんですが…。",
+      "contextMeaning": "Cái spec đã quyết trước đây, rốt cuộc tôi muốn trả lại như cũ…",
+      "meaning": "Vâng, tôi hiểu ạ. Tuy nhiên, vì việc phát triển đã tiến hành rồi, nên trường hợp quay lại như cũ thì có khả năng phát sinh chi phí bổ sung ạ.",
+      "chunks": ["承知いたしました。", "ただ、", "すでに", "開発が", "進んでいるため、", "元に戻す場合は", "追加の費用が", "発生する", "可能性がございます。"],
+      "alternatives": [["承知いたしました。", "ただ、", "開発が", "すでに", "進んでいるため、", "元に戻す場合は", "追加の費用が", "発生する", "可能性がございます。"]],
+      "distractors": ["可能性がいたします。"],
+      "reading": "しょうち いたしました。ただ、すでに かいはつが すすんでいるため、もとに もどす ばあいは ついかの ひようが はっせいする かのうせいが ございます。",
+      "grammar": "〜ため / 〜可能性がございます",
+      "note": "N3-19: 〜ため = vì (trang trọng). ございます = dạng lịch sự của あります. いたします là khiêm nhường của します, không thay cho あります. ただ、 = tuy nhiên (nêu điều kiện mềm)."
+    },
+    {
+      "context": "PM：お客様の要望、全部対応できそう？",
+      "contextMeaning": "Yêu cầu của khách có đáp ứng hết được không?",
+      "meaning": "Tôi nghĩ làm hết thì khó. Mình xử lý từ những cái có độ ưu tiên cao, phần còn lại chuyển sang phase tiếp theo thì sao ạ?",
+      "chunks": ["全部は", "難しいと", "思います。", "優先度の高いものから", "対応して、", "残りは", "次のフェーズに", "回すのは", "どうでしょうか。"],
+      "distractors": ["全部が"],
+      "reading": "ぜんぶは むずかしいと おもいます。ゆうせんどの たかい ものから たいおうして、のこりは つぎの フェーズに まわすのは どうでしょうか。",
+      "grammar": "〜は（phủ định bộ phận）/ 〜のはどうでしょうか",
+      "note": "全部は難しい = làm HẾT thì khó (một phần thì được) — は tạo phủ định bộ phận. 全部が難しい = cái nào cũng khó, sai ý. 〜のはどうでしょうか = đề xuất lịch sự."
+    },
+    {
+      "context": "お客様：変更内容は、口頭で伝えればいいですか。",
+      "contextMeaning": "Nội dung thay đổi thì tôi nói miệng là được chứ?",
+      "meaning": "Xin lỗi đã làm phiền, anh/chị có thể gửi nội dung thay đổi bằng văn bản được không ạ? Để tránh hiểu lệch nhau, bên tôi sẽ cập nhật vào tài liệu đặc tả rồi nhờ anh/chị xác nhận.",
+      "chunks": ["お手数ですが、", "変更内容を", "文書で", "いただけますか。", "認識のずれを", "防ぐために、", "こちらで", "仕様書に", "反映してから", "ご確認を", "お願いします。"],
+      "alternatives": [["お手数ですが、", "文書で", "変更内容を", "いただけますか。", "認識のずれを", "防ぐために、", "こちらで", "仕様書に", "反映してから", "ご確認を", "お願いします。"]],
+      "distractors": ["いたしますか。"],
+      "reading": "おてすうですが、へんこうないようを ぶんしょで いただけますか。にんしきの ずれを ふせぐ ために、こちらで しようしょに はんえいしてから ごかくにんを おねがいします。",
+      "grammar": "〜ために / お手数ですが",
+      "note": "Thay đổi spec luôn nên xin bằng văn bản (文書・メール) để tránh 認識のずれ (hiểu lệch). N3-19: Vるために = để (mục đích có chủ ý). いただけますか = xin nhận được không; いたしますか là khiêm nhường, dùng hỏi khách là sai."
+    },
+    {
+      "context": "お客様：急ぎでお願いしたいんですが、明日までにできますか。",
+      "contextMeaning": "Tôi cần gấp, đến mai làm được không?",
+      "meaning": "Đến ngày mai thì hơi gấp, nhưng nếu là buổi sáng ngày kia thì tôi nghĩ có thể xử lý được ạ.",
+      "chunks": ["明日まで", "というのは", "厳しいですが、", "明後日の午前中", "でしたら、", "対応できるかと", "思います。"],
+      "distractors": ["対応させるかと"],
+      "reading": "あしたまで というのは きびしいですが、あさっての ごぜんちゅう でしたら、たいおうできるかと おもいます。",
+      "grammar": "〜というのは / 〜でしたら / 〜かと思います",
+      "note": "厳しい = khó/gắt (cách từ chối mềm trong công việc). でしたら = なら lịch sự (N3-25). 〜かと思います = 〜と思います nhưng mềm hơn. 対応させる = bắt người khác xử lý, sai."
+    }
+  ]
+}
