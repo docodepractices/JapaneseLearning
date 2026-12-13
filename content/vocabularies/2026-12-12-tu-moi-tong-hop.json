@@ -1,0 +1,340 @@
+{
+  "items": [
+    {
+      "term": "怖がる", "reading": "こわがる", "romaji": "kowagaru", "hanViet": "BỐ",
+      "meaning": "sợ, tỏ ra sợ hãi", "wordType": "Động từ nhóm 1", "level": "N3",
+      "example": "子どもが犬を怖がって泣いている。", "exampleReading": "こどもがいぬをこわがってないている。",
+      "exampleMeaning": "Đứa bé sợ con chó nên đang khóc.",
+      "note": "怖い là cảm giác của người nói; ～がる dùng khi tả người khác (ngôi thứ 3) tỏ ra sợ."
+    },
+    {
+      "term": "謝る", "reading": "あやまる", "romaji": "ayamaru", "hanViet": "TẠ",
+      "meaning": "xin lỗi", "wordType": "Động từ nhóm 1", "level": "N4",
+      "example": "遅れたことを先生に謝った。", "exampleReading": "おくれたことをせんせいにあやまった。",
+      "exampleMeaning": "Tôi đã xin lỗi thầy vì đến muộn."
+    },
+    {
+      "term": "疑う", "reading": "うたがう", "romaji": "utagau", "hanViet": "NGHI",
+      "meaning": "nghi ngờ", "wordType": "Động từ nhóm 1", "level": "N3",
+      "example": "彼の話が本当かどうか疑っている。", "exampleReading": "かれのはなしがほんとうかどうかうたがっている。",
+      "exampleMeaning": "Tôi đang nghi ngờ không biết chuyện anh ấy kể có thật không."
+    },
+    {
+      "term": "移る", "reading": "うつる", "romaji": "utsuru", "hanViet": "DI",
+      "meaning": "chuyển (chỗ, sang cái khác); lây (bệnh)", "wordType": "Động từ nhóm 1", "level": "N3",
+      "example": "来月、大阪の支店に移ることになった。", "exampleReading": "らいげつ、おおさかのしてんにうつることになった。",
+      "exampleMeaning": "Tháng sau tôi sẽ chuyển sang chi nhánh Osaka.",
+      "note": "Tự động từ; tha động từ là 移す (chuyển cái gì đó). 風邪が移る = bị lây cảm."
+    },
+    {
+      "term": "平ら", "reading": "たいら", "romaji": "taira", "hanViet": "BÌNH",
+      "meaning": "bằng phẳng", "wordType": "Tính từ đuôi な", "level": "N3",
+      "example": "テントは平らな場所に張ってください。", "exampleReading": "テントはたいらなばしょにはってください。",
+      "exampleMeaning": "Hãy dựng lều ở chỗ bằng phẳng."
+    },
+    {
+      "term": "法則", "reading": "ほうそく", "romaji": "housoku", "hanViet": "PHÁP TẮC",
+      "meaning": "quy luật, định luật", "wordType": "Danh từ", "level": "N2",
+      "example": "自然の法則に従う。", "exampleReading": "しぜんのほうそくにしたがう。",
+      "exampleMeaning": "Tuân theo quy luật của tự nhiên.",
+      "note": "法則: quy luật khách quan (vật lý, tự nhiên); 規則: quy định do con người đặt ra."
+    },
+    {
+      "term": "規律", "reading": "きりつ", "romaji": "kiritsu", "hanViet": "QUY LUẬT",
+      "meaning": "kỷ luật, nề nếp", "wordType": "Danh từ", "level": "N2",
+      "example": "この学校は規律が厳しい。", "exampleReading": "このがっこうはきりつがきびしい。",
+      "exampleMeaning": "Trường này kỷ luật rất nghiêm."
+    },
+    {
+      "term": "空", "reading": "から", "romaji": "kara", "hanViet": "KHÔNG",
+      "meaning": "rỗng, trống không", "wordType": "Danh từ", "level": "N3",
+      "example": "冷蔵庫の中が空になった。", "exampleReading": "れいぞうこのなかがからになった。",
+      "exampleMeaning": "Trong tủ lạnh đã trống trơn.",
+      "note": "Cùng chữ 空 nhưng đọc そら = bầu trời; から = rỗng (空っぽ, 空箱)."
+    },
+    {
+      "term": "クイズ", "reading": "クイズ", "romaji": "kuizu", "origin": "quiz",
+      "meaning": "câu đố, trò đố vui", "wordType": "Danh từ", "level": "N3",
+      "example": "テレビのクイズ番組に出た。", "exampleReading": "テレビのクイズばんぐみにでた。",
+      "exampleMeaning": "Tôi đã tham gia một chương trình đố vui trên TV."
+    },
+    {
+      "term": "納得", "reading": "なっとく", "romaji": "nattoku", "hanViet": "NẠP ĐẮC",
+      "meaning": "hiểu và chấp nhận, thấy thuyết phục", "wordType": "Danh từ (する)", "level": "N3",
+      "example": "説明を聞いて、やっと納得できた。", "exampleReading": "せつめいをきいて、やっとなっとくできた。",
+      "exampleMeaning": "Nghe giải thích xong tôi mới thấy thông suốt (chấp nhận được)."
+    },
+    {
+      "term": "拭う", "reading": "ぬぐう", "romaji": "nuguu", "hanViet": "THỨC",
+      "meaning": "lau, chùi (mồ hôi, nước mắt); xoá bỏ (nghi ngờ, ấn tượng)", "wordType": "Động từ nhóm 1", "level": "N2",
+      "example": "ハンカチで汗を拭った。", "exampleReading": "ハンカチであせをぬぐった。",
+      "exampleMeaning": "Tôi lau mồ hôi bằng khăn tay.",
+      "note": "Cùng chữ với 拭く (ふく: lau). 拭う trang trọng hơn, còn dùng nghĩa bóng: 不安を拭う."
+    },
+    {
+      "term": "ベランダ", "reading": "ベランダ", "romaji": "beranda", "origin": "veranda",
+      "meaning": "ban công", "wordType": "Danh từ", "level": "N3",
+      "example": "洗濯物をベランダに干す。", "exampleReading": "せんたくものをベランダにほす。",
+      "exampleMeaning": "Phơi quần áo ngoài ban công."
+    },
+    {
+      "term": "なるべく", "reading": "なるべく", "romaji": "narubeku",
+      "meaning": "cố gắng hết mức có thể, càng… càng tốt", "wordType": "Phó từ", "level": "N3",
+      "example": "なるべく早く来てください。", "exampleReading": "なるべくはやくきてください。",
+      "exampleMeaning": "Hãy đến sớm nhất có thể."
+    },
+    {
+      "term": "そっと", "reading": "そっと", "romaji": "sotto",
+      "meaning": "nhẹ nhàng, khẽ khàng; để yên (không làm phiền)", "wordType": "Phó từ", "level": "N3",
+      "example": "赤ちゃんが寝ているので、そっとドアを閉めた。", "exampleReading": "あかちゃんがねているので、そっとドアをしめた。",
+      "exampleMeaning": "Em bé đang ngủ nên tôi khẽ khàng đóng cửa.",
+      "note": "そっとしておく = để yên cho ai đó, đừng làm phiền."
+    },
+    {
+      "term": "感覚", "reading": "かんかく", "romaji": "kankaku", "hanViet": "CẢM GIÁC",
+      "meaning": "cảm giác, giác quan; khả năng cảm nhận", "wordType": "Danh từ", "level": "N3",
+      "example": "寒さで指の感覚がなくなった。", "exampleReading": "さむさでゆびのかんかくがなくなった。",
+      "exampleMeaning": "Lạnh quá nên ngón tay mất cảm giác."
+    },
+    {
+      "term": "感激", "reading": "かんげき", "romaji": "kangeki", "hanViet": "CẢM KÍCH",
+      "meaning": "xúc động mạnh, cảm động sâu sắc", "wordType": "Danh từ (する)", "level": "N2",
+      "example": "ファンからの手紙に感激した。", "exampleReading": "ファンからのてがみにかんげきした。",
+      "exampleMeaning": "Tôi vô cùng xúc động trước lá thư của người hâm mộ.",
+      "note": "感激: xúc động mạnh (vui); 感心: khâm phục người khác; 感動: cảm động (phim, nhạc…)."
+    },
+    {
+      "term": "感心", "reading": "かんしん", "romaji": "kanshin", "hanViet": "CẢM TÂM",
+      "meaning": "khâm phục, thán phục", "wordType": "Danh từ (する)", "level": "N3",
+      "example": "毎朝早く起きて勉強する弟に感心した。", "exampleReading": "まいあさはやくおきてべんきょうするおとうとにかんしんした。",
+      "exampleMeaning": "Tôi khâm phục em trai sáng nào cũng dậy sớm học bài.",
+      "note": "Dễ nhầm với 関心 (かんしん: quan tâm)."
+    },
+    {
+      "term": "虫歯", "reading": "むしば", "romaji": "mushiba", "hanViet": "TRÙNG XỈ",
+      "meaning": "răng sâu", "wordType": "Danh từ", "level": "N3",
+      "example": "虫歯が痛くて、歯医者に行った。", "exampleReading": "むしばがいたくて、はいしゃにいった。",
+      "exampleMeaning": "Răng sâu đau quá nên tôi đã đi nha sĩ."
+    },
+    {
+      "term": "お互いに", "reading": "おたがいに", "romaji": "otagai ni", "hanViet": "HỖ",
+      "meaning": "lẫn nhau, với nhau", "wordType": "Phó từ", "level": "N3",
+      "example": "困ったときはお互いに助け合いましょう。", "exampleReading": "こまったときはおたがいにたすけあいましょう。",
+      "exampleMeaning": "Lúc khó khăn hãy giúp đỡ lẫn nhau."
+    },
+    {
+      "term": "たまに", "reading": "たまに", "romaji": "tama ni",
+      "meaning": "thỉnh thoảng, lâu lâu mới", "wordType": "Phó từ", "level": "N4",
+      "example": "たまに外で食事をする。", "exampleReading": "たまにそとでしょくじをする。",
+      "exampleMeaning": "Thỉnh thoảng tôi ăn ở ngoài.",
+      "note": "たまに hiếm hơn ときどき."
+    },
+    {
+      "term": "ついでに", "reading": "ついでに", "romaji": "tsuide ni",
+      "meaning": "nhân tiện, tiện thể", "wordType": "Phó từ", "level": "N3",
+      "example": "買い物に行くなら、ついでに牛乳も買ってきて。", "exampleReading": "かいものにいくなら、ついでにぎゅうにゅうもかってきて。",
+      "exampleMeaning": "Nếu đi chợ thì tiện thể mua sữa luôn nhé.",
+      "note": "Mẫu: Vる／Nの + ついでに = nhân tiện làm V thì làm luôn việc khác."
+    },
+    {
+      "term": "主に", "reading": "おもに", "romaji": "omo ni", "hanViet": "CHỦ",
+      "meaning": "chủ yếu, phần lớn", "wordType": "Phó từ", "level": "N3",
+      "example": "この店の客は主に学生だ。", "exampleReading": "このみせのきゃくはおもにがくせいだ。",
+      "exampleMeaning": "Khách của quán này chủ yếu là sinh viên."
+    },
+    {
+      "term": "検査", "reading": "けんさ", "romaji": "kensa", "hanViet": "KIỂM TRA",
+      "meaning": "kiểm tra, xét nghiệm (máy móc, sức khoẻ)", "wordType": "Danh từ (する)", "level": "N3",
+      "example": "病院で血液の検査を受けた。", "exampleReading": "びょういんでけつえきのけんさをうけた。",
+      "exampleMeaning": "Tôi đã làm xét nghiệm máu ở bệnh viện.",
+      "note": "検査: kiểm tra kỹ thuật/y tế; テスト・試験: bài thi kiến thức."
+    },
+    {
+      "term": "かじる", "reading": "かじる", "romaji": "kajiru",
+      "meaning": "gặm, cắn (từng miếng); học qua loa một chút", "wordType": "Động từ nhóm 1", "level": "N2",
+      "example": "りんごを丸ごとかじる。", "exampleReading": "りんごをまるごとかじる。",
+      "exampleMeaning": "Cắn nguyên quả táo.",
+      "note": "Chữ Hán 齧る ít dùng. Nghĩa bóng: フランス語を少しかじった (học qua chút tiếng Pháp)."
+    },
+    {
+      "term": "なめる", "reading": "なめる", "romaji": "nameru",
+      "meaning": "liếm, ngậm (kẹo); coi thường", "wordType": "Động từ nhóm 2", "level": "N2",
+      "example": "猫が皿のミルクをなめている。", "exampleReading": "ねこがさらのミルクをなめている。",
+      "exampleMeaning": "Con mèo đang liếm sữa trong đĩa.",
+      "note": "Chữ Hán 舐める ít dùng. 相手をなめるな = đừng coi thường đối thủ."
+    },
+    {
+      "term": "まぶしい", "reading": "まぶしい", "romaji": "mabushii",
+      "meaning": "chói, loá mắt", "wordType": "Tính từ đuôi い", "level": "N3",
+      "example": "日差しがまぶしくて目を開けられない。", "exampleReading": "ひざしがまぶしくてめをあけられない。",
+      "exampleMeaning": "Nắng chói quá không mở mắt được.",
+      "note": "Chữ Hán 眩しい ít dùng."
+    },
+    {
+      "term": "ぬるい", "reading": "ぬるい", "romaji": "nurui",
+      "meaning": "âm ấm, nguội (không đủ nóng / không đủ lạnh)", "wordType": "Tính từ đuôi い", "level": "N3",
+      "example": "お風呂のお湯がぬるくなった。", "exampleReading": "おふろのおゆがぬるくなった。",
+      "exampleMeaning": "Nước bồn tắm đã nguội đi.",
+      "note": "Mang sắc thái chê: đồ nóng bị nguội, đồ lạnh bị ấm lên (ぬるいビール)."
+    },
+    {
+      "term": "避難", "reading": "ひなん", "romaji": "hinan", "hanViet": "TỊ NAN",
+      "meaning": "lánh nạn, sơ tán", "wordType": "Danh từ (する)", "level": "N3",
+      "example": "地震のときは近くの学校に避難してください。", "exampleReading": "じしんのときはちかくのがっこうにひなんしてください。",
+      "exampleMeaning": "Khi có động đất, hãy sơ tán đến trường học gần đó.",
+      "note": "Dễ nhầm với 非難 (ひなん: chỉ trích)."
+    },
+    {
+      "term": "逃げる", "reading": "にげる", "romaji": "nigeru", "hanViet": "ĐÀO",
+      "meaning": "chạy trốn, bỏ chạy; trốn tránh", "wordType": "Động từ nhóm 2", "level": "N4",
+      "example": "泥棒は窓から逃げた。", "exampleReading": "どろぼうはまどからにげた。",
+      "exampleMeaning": "Tên trộm đã trốn qua cửa sổ."
+    },
+    {
+      "term": "配達", "reading": "はいたつ", "romaji": "haitatsu", "hanViet": "PHỐI ĐẠT",
+      "meaning": "giao hàng, phát (thư, báo)", "wordType": "Danh từ (する)", "level": "N3",
+      "example": "ピザを家まで配達してもらった。", "exampleReading": "ピザをいえまではいたつしてもらった。",
+      "exampleMeaning": "Tôi được giao pizza tận nhà."
+    },
+    {
+      "term": "届ける", "reading": "とどける", "romaji": "todokeru", "hanViet": "GIỚI",
+      "meaning": "mang đến, gửi đến; trình báo, nộp (cho cơ quan)", "wordType": "Động từ nhóm 2", "level": "N3",
+      "example": "拾った財布を交番に届けた。", "exampleReading": "ひろったさいふをこうばんにとどけた。",
+      "exampleMeaning": "Tôi đã mang chiếc ví nhặt được đến đồn cảnh sát.",
+      "note": "Tha động từ; tự động từ là 届く (đến nơi)."
+    },
+    {
+      "term": "診察", "reading": "しんさつ", "romaji": "shinsatsu", "hanViet": "CHẨN SÁT",
+      "meaning": "khám bệnh (bác sĩ khám)", "wordType": "Danh từ (する)", "level": "N3",
+      "example": "医者に診察してもらった。", "exampleReading": "いしゃにしんさつしてもらった。",
+      "exampleMeaning": "Tôi đã được bác sĩ khám."
+    },
+    {
+      "term": "観察", "reading": "かんさつ", "romaji": "kansatsu", "hanViet": "QUAN SÁT",
+      "meaning": "quan sát", "wordType": "Danh từ (する)", "level": "N3",
+      "example": "夏休みに朝顔の成長を観察した。", "exampleReading": "なつやすみにあさがおのせいちょうをかんさつした。",
+      "exampleMeaning": "Kỳ nghỉ hè tôi đã quan sát sự lớn lên của cây hoa bìm bìm."
+    },
+    {
+      "term": "担任", "reading": "たんにん", "romaji": "tannin", "hanViet": "ĐẢM NHIỆM",
+      "meaning": "giáo viên chủ nhiệm; phụ trách (lớp)", "wordType": "Danh từ (する)", "level": "N2",
+      "example": "田中先生は私のクラスの担任だ。", "exampleReading": "たなかせんせいはわたしのクラスのたんにんだ。",
+      "exampleMeaning": "Cô Tanaka là giáo viên chủ nhiệm lớp tôi."
+    },
+    {
+      "term": "患者", "reading": "かんじゃ", "romaji": "kanja", "hanViet": "HOẠN GIẢ",
+      "meaning": "bệnh nhân", "wordType": "Danh từ", "level": "N3",
+      "example": "この病院は患者が多い。", "exampleReading": "このびょういんはかんじゃがおおい。",
+      "exampleMeaning": "Bệnh viện này đông bệnh nhân."
+    },
+    {
+      "term": "流す", "reading": "ながす", "romaji": "nagasu", "hanViet": "LƯU",
+      "meaning": "làm chảy, xả (nước), rửa trôi; đổ (mồ hôi, nước mắt)", "wordType": "Động từ nhóm 1", "level": "N3",
+      "example": "トイレの水を流すのを忘れないで。", "exampleReading": "トイレのみずをながすのをわすれないで。",
+      "exampleMeaning": "Đừng quên xả nước bồn cầu.",
+      "note": "Tha động từ; tự động từ là 流れる (chảy). 汗を流す, 涙を流す."
+    },
+    {
+      "term": "かび", "reading": "かび", "romaji": "kabi",
+      "meaning": "nấm mốc", "wordType": "Danh từ", "level": "N2",
+      "example": "パンにかびが生えている。", "exampleReading": "パンにかびがはえている。",
+      "exampleMeaning": "Bánh mì bị mọc mốc.",
+      "note": "Hay viết カビ; chữ Hán 黴 ít dùng. Đi với 生える."
+    },
+    {
+      "term": "生える", "reading": "はえる", "romaji": "haeru", "hanViet": "SINH",
+      "meaning": "mọc (cỏ, tóc, răng, mốc)", "wordType": "Động từ nhóm 2", "level": "N3",
+      "example": "庭に草がたくさん生えている。", "exampleReading": "にわにくさがたくさんはえている。",
+      "exampleMeaning": "Trong vườn cỏ mọc rất nhiều.",
+      "note": "Tha động từ: 生やす (để mọc, vd ひげを生やす: để râu)."
+    },
+    {
+      "term": "詰める", "reading": "つめる", "romaji": "tsumeru", "hanViet": "CẬT",
+      "meaning": "nhồi, xếp chặt vào; ngồi/đứng sát lại", "wordType": "Động từ nhóm 2", "level": "N3",
+      "example": "かばんに服を詰めて、旅行の準備をした。", "exampleReading": "かばんにふくをつめて、りょこうのじゅんびをした。",
+      "exampleMeaning": "Tôi nhét quần áo vào túi để chuẩn bị đi du lịch.",
+      "note": "席を詰める = ngồi xích lại cho người khác ngồi. Tự động từ: 詰まる (bị tắc, chật)."
+    },
+    {
+      "term": "薄い", "reading": "うすい", "romaji": "usui", "hanViet": "BẠC",
+      "meaning": "mỏng; nhạt (vị, màu)", "wordType": "Tính từ đuôi い", "level": "N4",
+      "example": "このスープは味が薄かった。", "exampleReading": "このスープはあじがうすかった。",
+      "exampleMeaning": "Món súp này vị nhạt quá.",
+      "note": "Trái nghĩa: 厚い (dày), 濃い (đậm)."
+    },
+    {
+      "term": "注ぐ", "reading": "そそぐ", "romaji": "sosogu", "hanViet": "CHÚ",
+      "meaning": "rót, đổ vào; dồn (sức lực, tâm huyết)", "wordType": "Động từ nhóm 1", "level": "N2",
+      "example": "カップにお湯を注いで、3分待つ。", "exampleReading": "カップにおゆをそそいで、さんぷんまつ。",
+      "exampleMeaning": "Rót nước sôi vào cốc rồi đợi 3 phút.",
+      "note": "注ぐ còn đọc つぐ (rót đồ uống vào cốc: ビールを注ぐ). そそぐ dùng rộng hơn: 力を注ぐ (dồn sức)."
+    },
+    {
+      "term": "辺り", "reading": "あたり", "romaji": "atari", "hanViet": "BIÊN",
+      "meaning": "vùng lân cận, xung quanh; khoảng (thời gian)", "wordType": "Danh từ", "level": "N3",
+      "example": "この辺りに郵便局はありますか。", "exampleReading": "このあたりにゆうびんきょくはありますか。",
+      "exampleMeaning": "Quanh đây có bưu điện không?"
+    },
+    {
+      "term": "ずつ", "reading": "ずつ", "romaji": "zutsu",
+      "meaning": "mỗi, từng (chia đều); dần dần từng chút", "wordType": "Trợ từ", "level": "N4",
+      "example": "子犬は少しずつ大きくなり、今では立派な大人の犬だ。", "exampleReading": "こいぬはすこしずつおおきくなり、いまではりっぱなおとなのいぬだ。",
+      "exampleMeaning": "Chú cún con lớn lên từng chút một, giờ đã là một chú chó trưởng thành.",
+      "note": "Số lượng + ずつ: 一人二つずつ (mỗi người 2 cái); 少しずつ (từng chút một)."
+    },
+    {
+      "term": "弁当屋", "reading": "べんとうや", "romaji": "bentouya", "hanViet": "BIỆN ĐƯƠNG ỐC",
+      "meaning": "tiệm cơm hộp", "wordType": "Danh từ", "level": "N3",
+      "example": "駅前の弁当屋で昼ご飯を買った。", "exampleReading": "えきまえのべんとうやでひるごはんをかった。",
+      "exampleMeaning": "Tôi mua cơm trưa ở tiệm cơm hộp trước ga."
+    },
+    {
+      "term": "決して", "reading": "けっして", "romaji": "kesshite", "hanViet": "QUYẾT",
+      "meaning": "(+ phủ định) tuyệt đối không, nhất định không", "wordType": "Phó từ", "level": "N3",
+      "example": "このことは決して忘れません。", "exampleReading": "このことはけっしてわすれません。",
+      "exampleMeaning": "Tôi tuyệt đối sẽ không quên chuyện này.",
+      "note": "Luôn đi với thể phủ định: 決して～ない."
+    },
+    {
+      "term": "ついに", "reading": "ついに", "romaji": "tsui ni",
+      "meaning": "cuối cùng thì (sau thời gian dài)", "wordType": "Phó từ", "level": "N3",
+      "example": "三年かかって、ついに家が完成した。", "exampleReading": "さんねんかかって、ついにいえがかんせいした。",
+      "exampleMeaning": "Mất ba năm, cuối cùng ngôi nhà cũng hoàn thành.",
+      "note": "Chữ Hán 遂に ít dùng. Gần nghĩa: とうとう, やっと."
+    },
+    {
+      "term": "治す", "reading": "なおす", "romaji": "naosu", "hanViet": "TRỊ",
+      "meaning": "chữa (bệnh, vết thương)", "wordType": "Động từ nhóm 1", "level": "N3",
+      "example": "早く風邪を治してください。", "exampleReading": "はやくかぜをなおしてください。",
+      "exampleMeaning": "Mau khỏi cảm nhé.",
+      "note": "治す: chữa bệnh; 直す: sửa đồ vật, sửa lỗi. Tự động từ: 治る."
+    },
+    {
+      "term": "通う", "reading": "かよう", "romaji": "kayou", "hanViet": "THÔNG",
+      "meaning": "đi lại đều đặn (đi học, đi làm, đến nơi nào thường xuyên)", "wordType": "Động từ nhóm 1", "level": "N4",
+      "example": "家から歩いて通える学校を選んだ。", "exampleReading": "いえからあるいてかよえるがっこうをえらんだ。",
+      "exampleMeaning": "Tôi chọn trường có thể đi bộ từ nhà đến.",
+      "note": "通える là thể khả năng của 通う."
+    },
+    {
+      "term": "喜ぶ", "reading": "よろこぶ", "romaji": "yorokobu", "hanViet": "HỈ",
+      "meaning": "vui mừng", "wordType": "Động từ nhóm 1", "level": "N4",
+      "example": "母を喜ばせるために、花を買った。", "exampleReading": "ははをよろこばせるために、はなをかった。",
+      "exampleMeaning": "Tôi mua hoa để làm mẹ vui.",
+      "note": "喜ばせる là thể sai khiến của 喜ぶ: làm cho ai đó vui."
+    },
+    {
+      "term": "習う", "reading": "ならう", "romaji": "narau", "hanViet": "TẬP",
+      "meaning": "học (từ người khác, có người dạy)", "wordType": "Động từ nhóm 1", "level": "N5",
+      "example": "子どものころ、ピアノを習っていた。", "exampleReading": "こどものころ、ピアノをならっていた。",
+      "exampleMeaning": "Hồi nhỏ tôi đã học piano.",
+      "note": "習い事 (ならいごと): môn học thêm ngoài giờ (piano, bơi…)."
+    },
+    {
+      "term": "夕飯", "reading": "ゆうはん", "romaji": "yuuhan", "hanViet": "TỊCH PHẠN",
+      "meaning": "bữa tối", "wordType": "Danh từ", "level": "N4",
+      "example": "今日の夕飯はカレーにしよう。", "exampleReading": "きょうのゆうはんはカレーにしよう。",
+      "exampleMeaning": "Bữa tối nay ăn cà ri nhé."
+    }
+  ]
+}

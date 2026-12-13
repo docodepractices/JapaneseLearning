@@ -1,0 +1,110 @@
+{
+  "code": "N3-J03",
+  "level": "N3",
+  "kind": "Jlpt",
+  "difficulty": "Medium",
+  "title": "Sắp xếp câu ★ – chủ đề công việc dev",
+  "description": "Dạng 文の文法2, câu về bug, review, deploy, release. Mỗi câu một mẫu trong tab Ngữ pháp N3. Mẹo: tìm mẫu ngữ pháp, ghép ô dính chặt với nó (và với phần đề cho sẵn) trước, rồi xếp phần còn lại.",
+  "items": [
+    {
+      "meaning": "Chỉ cần sửa được bug này là có thể release ngay.",
+      "prefix": "この",
+      "chunks": ["バグ", "さえ", "直せば", "すぐに"],
+      "suffix": "リリースできる。",
+      "star": 1,
+      "reading": "この バグ さえ なおせば すぐに リリースできる。",
+      "grammar": "〜さえ〜ば",
+      "note": "N3-27: Nさえ Vば = chỉ cần V là… この phải đi ngay với danh từ バグ; さえ đứng sau バグ; すぐに bổ nghĩa cho リリースできる nên đứng cuối."
+    },
+    {
+      "meaning": "Mỗi lần cập nhật thư viện là lại xuất hiện lỗi mới.",
+      "prefix": "ライブラリを",
+      "chunks": ["更新する", "たびに", "新しい", "エラーが"],
+      "suffix": "出る。",
+      "star": 2,
+      "reading": "ライブラリを こうしんする たびに あたらしい エラーが でる。",
+      "grammar": "〜たびに",
+      "note": "N3-07: Vるたびに = mỗi lần V thì lại… ライブラリを cần động từ ngay sau (更新する); 新しい bổ nghĩa cho エラー; エラーが là chủ ngữ của 出る."
+    },
+    {
+      "meaning": "Tôi đã sửa thiết kế màn hình đúng như khách hàng yêu cầu.",
+      "prefix": "お客様に",
+      "chunks": ["言われた", "とおりに", "画面の", "デザインを"],
+      "suffix": "修正した。",
+      "star": 0,
+      "reading": "おきゃくさまに いわれた とおりに がめんの デザインを しゅうせいした。",
+      "grammar": "〜とおり（に）／〜どおり（に）",
+      "note": "N3-05: Vたとおりに = đúng như đã V. お客様に là người nói (bị động 言われた) nên 言われた đứng ngay sau; デザインを là tân ngữ của 修正した."
+    },
+    {
+      "meaning": "Nhân tiện sửa bug, tôi cũng đã dọn dẹp luôn phần code cũ.",
+      "prefix": "バグを",
+      "chunks": ["直す", "ついでに", "古い", "コードも"],
+      "suffix": "整理しておいた。",
+      "star": 3,
+      "reading": "バグを なおす ついでに ふるい コードも せいりしておいた。",
+      "grammar": "〜ついでに",
+      "note": "N3-09: Vるついでに = nhân tiện làm V thì làm luôn việc khác. バグを → 直す; 古い → コードも; コードも là tân ngữ của 整理しておいた."
+    },
+    {
+      "meaning": "Hãy sửa bug này nhân lúc người dùng còn ít.",
+      "prefix": "ユーザーが",
+      "chunks": ["少ない", "うちに", "この", "バグを"],
+      "suffix": "直しておこう。",
+      "star": 1,
+      "reading": "ユーザーが すくない うちに この バグを なおしておこう。",
+      "grammar": "〜うちに",
+      "note": "N3-01: Aいうちに = nhân lúc còn A (sau này sẽ khó). ユーザーが cần vị ngữ 少ない; この đi với バグを; バグを đứng ngay trước 直しておこう."
+    },
+    {
+      "meaning": "Nếu chưa được review code thì không thể merge.",
+      "prefix": "コードレビューを",
+      "chunks": ["受けて", "からでないと", "マージ", "することは"],
+      "suffix": "できない。",
+      "star": 2,
+      "reading": "コードレビューを うけて からでないと マージ することは できない。",
+      "grammar": "〜てからでないと／〜てからでなければ",
+      "note": "N3-03: Vてからでないと〜ない = chưa V thì chưa thể… Thể て (受けて) đi ngay với からでないと; マージすること + は + できない."
+    },
+    {
+      "meaning": "Cho dù hạn chót có gấp đi nữa thì cũng không được bỏ qua test.",
+      "prefix": "たとえ",
+      "chunks": ["締め切りが", "近くても", "テストを", "省略しては"],
+      "suffix": "いけない。",
+      "star": 0,
+      "reading": "たとえ しめきりが ちかくても テストを しょうりゃくしては いけない。",
+      "grammar": "たとえ〜ても",
+      "note": "N3-28: たとえ〜ても = cho dù… thì vẫn. Vế ても (締め切りが近くても) đứng ngay sau たとえ; Vてはいけない ở cuối (cấm)."
+    },
+    {
+      "meaning": "Đúng lúc tôi định deploy thì server bị sập.",
+      "prefix": "デプロイ",
+      "chunks": ["しよう", "とした", "ときに", "サーバーが"],
+      "suffix": "落ちた。",
+      "star": 3,
+      "reading": "デプロイ しよう とした ときに サーバーが おちた。",
+      "grammar": "〜（よ）うとする",
+      "note": "N3-48: Vようとした時 = đúng lúc định/sắp V. デプロイ + しよう + とした + ときに; サーバーが là chủ ngữ của 落ちた nên đứng cuối."
+    },
+    {
+      "meaning": "Tốc độ hiển thị màn hình khác nhau tùy vào trình duyệt dùng.",
+      "prefix": "使う",
+      "chunks": ["ブラウザ", "によって", "画面の", "表示速度が"],
+      "suffix": "違う。",
+      "star": 1,
+      "reading": "つかう ブラウザ によって がめんの ひょうじそくどが ちがう。",
+      "grammar": "〜によって／〜によっては",
+      "note": "N3-06: Nによって違う = tùy N mà khác nhau. 使う bổ nghĩa cho ブラウザ; 画面の → 表示速度が, là chủ ngữ của 違う."
+    },
+    {
+      "meaning": "Bây giờ tôi đang điều tra nguyên nhân lỗi đây.",
+      "prefix": "今、",
+      "chunks": ["エラーの", "原因を", "調べている", "ところ"],
+      "suffix": "です。",
+      "star": 2,
+      "reading": "いま、エラーの げんいんを しらべている ところ です。",
+      "grammar": "〜ところだ",
+      "note": "N3-04: Vているところだ = đang đúng lúc làm V. エラーの → 原因を → 調べている; ところ + です ở cuối. Khác Vたところ (vừa xong, N3-58)."
+    }
+  ]
+}

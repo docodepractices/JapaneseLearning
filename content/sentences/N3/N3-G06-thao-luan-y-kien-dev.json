@@ -1,0 +1,112 @@
+{
+  "code": "N3-G06",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Hard",
+  "title": "Họp nhóm dev: thảo luận và đưa ý kiến",
+  "description": "Nêu ý kiến, phản biện nhẹ nhàng, đề xuất trong họp và code review. Dùng các mẫu N3 dễ nhầm (反面, とは限らない, わけではない, というより, くらいなら…). Trả lời đồng nghiệp/hậu bối bằng thể thường, cấp trên bằng thể lịch sự.",
+  "items": [
+    {
+      "context": "リーダー：新しいフレームワーク、使ってみてどう？",
+      "contextMeaning": "Dùng thử framework mới thấy sao?",
+      "meaning": "Phát triển nhanh hơn, nhưng mặt khác tài liệu lại ít ạ.",
+      "chunks": ["開発は", "速くなった", "反面、", "資料が", "少ないです。"],
+      "distractors": ["ために、"],
+      "reading": "かいはつは はやくなった はんめん、しりょうが すくないです。",
+      "grammar": "〜反面",
+      "note": "N3-15: A反面B = hai mặt trái ngược của cùng một sự việc (framework mới: ưu là nhanh, nhược là ít tài liệu). ために = vì/để, sai nghĩa."
+    },
+    {
+      "context": "同僚：テストが全部通ったから、もう安心だね。",
+      "contextMeaning": "Test qua hết rồi, yên tâm rồi nhỉ.",
+      "meaning": "Không đâu, test qua rồi cũng chưa chắc là không có bug.",
+      "chunks": ["いや、", "テストが", "通っても", "バグが", "ない", "とは限らないよ。"],
+      "distractors": ["わけがないよ。"],
+      "reading": "いや、テストが とおっても バグが ない とはかぎらないよ。",
+      "grammar": "〜とは限らない",
+      "note": "N3-36: 〜とは限らない = chưa chắc đã… (có ngoại lệ). ないわけがない = \"không thể nào không có\", khẳng định quá mạnh, sai ý."
+    },
+    {
+      "context": "PM：この案に反対なの？",
+      "contextMeaning": "Cậu phản đối phương án này à?",
+      "meaning": "Không phải là em phản đối, chỉ là em hơi lo về lịch trình thôi ạ.",
+      "chunks": ["反対している", "わけではありませんが、", "スケジュールが", "少し", "心配なんです。"],
+      "distractors": ["はずではありませんが、"],
+      "reading": "はんたいしている わけではありませんが、スケジュールが すこし しんぱいなんです。",
+      "grammar": "〜わけではない",
+      "note": "N3-37: 〜わけではない = không hẳn là…, dùng để phủ định nhẹ nhàng rồi nêu ý thật. はずではない không dùng theo nghĩa này."
+    },
+    {
+      "context": "後輩：このエラー、原因が全然わからないんです。",
+      "contextMeaning": "Lỗi này em hoàn toàn không biết nguyên nhân.",
+      "meaning": "Thử kiểm tra log một lần xem sao?",
+      "chunks": ["一度", "ログを", "確認して", "みたら", "どう？"],
+      "alternatives": [["ログを", "一度", "確認して", "みたら", "どう？"]],
+      "distractors": ["みても"],
+      "reading": "いちど ログを かくにんして みたら どう？",
+      "grammar": "〜たらどうか",
+      "note": "N3-46: Vたらどう？ = thử… xem sao (khuyên, thân mật với hậu bối). Với cấp trên nói 〜たらどうでしょうか. \"みてもどう\" sai ngữ pháp."
+    },
+    {
+      "context": "PM：仕様を変えるなら、どうすればいいと思う？",
+      "contextMeaning": "Nếu đổi spec thì em nghĩ nên làm thế nào?",
+      "meaning": "Em nghĩ trước khi bắt đầu sửa thì nên xác nhận với khách hàng ạ.",
+      "chunks": ["修正を", "始める前に、", "お客様に", "確認する", "べきだと", "思います。"],
+      "distractors": ["確認した"],
+      "reading": "しゅうせいを はじめるまえに、おきゃくさまに かくにんする べきだと おもいます。",
+      "grammar": "〜べきだ／〜べきではない",
+      "note": "N3-45: Vるべきだ = nên (theo lẽ phải); べきだと思います làm ý kiến mềm hơn. Trước べき luôn là thể từ điển, không dùng thể た."
+    },
+    {
+      "context": "リーダー：今回のスプリント、何を優先する？",
+      "contextMeaning": "Sprint này ưu tiên gì?",
+      "meaning": "Thay vì thêm tính năng mới, mình sửa bug trước được không ạ?",
+      "chunks": ["新しい機能を", "追加する", "かわりに、", "先に", "バグを", "直しませんか。"],
+      "alternatives": [["新しい機能を", "追加する", "かわりに、", "バグを", "先に", "直しませんか。"]],
+      "distractors": ["追加した"],
+      "reading": "あたらしい きのうを ついかする かわりに、さきに バグを なおしませんか。",
+      "grammar": "〜かわりに",
+      "note": "N3-18: Vるかわりに = thay vì V. 〜ませんか để đề xuất lịch sự. Ở nghĩa \"thay vì\" dùng thể từ điển, không dùng 追加した."
+    },
+    {
+      "context": "同僚：この関数に、もっと機能を追加しようか。",
+      "contextMeaning": "Hay thêm chức năng vào hàm này nữa nhé.",
+      "meaning": "Code càng phức tạp thì càng khó bảo trì đấy.",
+      "chunks": ["コードは", "複雑に", "なれば", "なるほど", "メンテナンスが", "大変になるよ。"],
+      "distractors": ["なったら"],
+      "reading": "コードは ふくざつに なれば なるほど メンテナンスが たいへんになるよ。",
+      "grammar": "〜ば〜ほど／〜ほど",
+      "note": "N3-08: Aば Aほど = càng A càng B; cùng một động từ lặp lại (なれば なるほど). なったら không ghép được với ほど."
+    },
+    {
+      "context": "PM：この機能、金曜日までにできる？",
+      "contextMeaning": "Tính năng này xong trước thứ Sáu được không?",
+      "meaning": "Không phải là không làm được, nhưng sẽ cần làm thêm giờ ạ.",
+      "chunks": ["できない", "ことは", "ないですが、", "残業が", "必要になります。"],
+      "distractors": ["ものは"],
+      "reading": "できない ことは ないですが、ざんぎょうが ひつようになります。",
+      "grammar": "〜ないことはない",
+      "note": "N3-38: 〜ないことはない = không phải là không… (vẫn làm được nhưng có điều kiện). Hay dùng khi muốn nhận việc mà vẫn nói rõ khó khăn."
+    },
+    {
+      "context": "部長：このバグは、テストチームのミス？",
+      "contextMeaning": "Bug này là lỗi của đội test à?",
+      "meaning": "Đó không hẳn là lỗi của đội test, mà đúng hơn là do spec chưa rõ ràng ạ.",
+      "chunks": ["テストチームの", "ミス", "というより、", "仕様が", "あいまいだった", "ためだと思います。"],
+      "distractors": ["によって、"],
+      "reading": "テストチームの ミス というより、しようが あいまいだった ためだと おもいます。",
+      "grammar": "〜というより",
+      "note": "N3-17: AというよりB = nói là B thì đúng hơn A. Câu sau dùng ためだ (N3-19, nguyên nhân). によって ở đây không tạo được nghĩa so sánh."
+    },
+    {
+      "context": "同僚：古いコード、少しずつ直していく？",
+      "contextMeaning": "Code cũ thì mình sửa dần từng chút nhé?",
+      "meaning": "Nếu phải sửa từng chút thì thà viết lại từ đầu còn hơn.",
+      "chunks": ["少しずつ", "直す", "くらいなら、", "最初から", "書き直した", "ほうがいいよ。"],
+      "distractors": ["直した"],
+      "reading": "すこしずつ なおす くらいなら、さいしょから かきなおした ほうがいいよ。",
+      "grammar": "〜くらいなら／〜ぐらいなら",
+      "note": "N3-12: Vるくらいなら = nếu phải V (điều không muốn) thì thà… còn hơn; vế sau thường là ほうがいい. Trước くらいなら dùng thể từ điển."
+    }
+  ]
+}

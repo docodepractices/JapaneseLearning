@@ -1,0 +1,113 @@
+{
+  "code": "N3-G05",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Medium",
+  "title": "Developer báo cáo và xin phép cấp trên",
+  "description": "Báo cáo sửa bug, sự cố, lịch release, xin nghỉ với リーダー・課長・PM bằng thể lịch sự. Mỗi câu dùng một mẫu trong tab Ngữ pháp N3 (mã ghi trong phần giải thích).",
+  "items": [
+    {
+      "context": "リーダー：バグの修正、終わった？",
+      "contextMeaning": "Sửa bug xong chưa?",
+      "meaning": "Vâng, em vừa sửa xong ngay lúc này ạ.",
+      "chunks": ["はい、", "ちょうど", "直した", "ところです。"],
+      "distractors": ["直している"],
+      "reading": "はい、ちょうど なおした ところです。",
+      "grammar": "〜たところ",
+      "note": "N3-58: Vたところ = vừa mới xong (ngay lúc đó), hay đi với ちょうど・今. 直しているところ là \"đang sửa\", sai nghĩa. Khác N3-57 たばかり (cảm nhận là mới, có thể đã lâu)."
+    },
+    {
+      "context": "課長：お客さんから何か連絡あった？",
+      "contextMeaning": "Khách hàng có liên lạc gì không?",
+      "meaning": "Dạ, khách nói là muốn dời buổi họp sang thứ Sáu ạ.",
+      "chunks": ["はい、", "打ち合わせを", "金曜日に", "変更したい", "とのことです。"],
+      "alternatives": [["はい、", "金曜日に", "打ち合わせを", "変更したい", "とのことです。"]],
+      "distractors": ["ことです。"],
+      "reading": "はい、うちあわせを きんようびに へんこうしたい とのことです。",
+      "grammar": "〜ということだ／〜とのことだ",
+      "note": "N3-30: 〜とのことです = truyền đạt lại lời người khác, rất hay dùng khi báo cáo cấp trên. \"変更したいことです\" sai ngữ pháp."
+    },
+    {
+      "context": "PM：どうしてテストが止まったの？",
+      "contextMeaning": "Sao test lại bị dừng vậy?",
+      "meaning": "Do sự cố server nên test bị dừng mất ạ.",
+      "chunks": ["サーバー障害の", "せいで", "テストが", "止まってしまったんです。"],
+      "alternatives": [["テストが", "サーバー障害の", "せいで", "止まってしまったんです。"]],
+      "distractors": ["おかげで"],
+      "reading": "サーバーしょうがいの せいで テストが とまってしまったんです。",
+      "grammar": "〜せいで／〜せいだ",
+      "note": "N3-23: Nのせいで = tại N (kết quả xấu). おかげで (N3-22) chỉ dùng cho kết quả tốt. 〜んです để giải thích lý do."
+    },
+    {
+      "context": "課長：相談があるって聞いたけど、何？",
+      "contextMeaning": "Nghe nói cậu có chuyện muốn bàn, chuyện gì vậy?",
+      "meaning": "Em muốn xin phép được nghỉ vào thứ Tư tuần sau ạ.",
+      "chunks": ["来週の", "水曜日に", "休ませて", "いただきたいんですが。"],
+      "distractors": ["休んで"],
+      "reading": "らいしゅうの すいようびに やすませて いただきたいんですが。",
+      "grammar": "〜（さ）せてもらいたい／〜（さ）せていただきたい／〜（さ）せてほしい",
+      "note": "N3-41: Vさせていただきたい = xin cho phép tôi được V. 休んでいただきたい lại thành \"muốn sếp nghỉ\" (N3-40), sai nghĩa."
+    },
+    {
+      "context": "PM：この機能、今日リリースできる？",
+      "contextMeaning": "Tính năng này hôm nay release được không?",
+      "meaning": "Phải test xong đã, không thì chưa release được ạ.",
+      "chunks": ["テストが", "終わって", "からでないと", "リリースできません。"],
+      "distractors": ["からでも"],
+      "reading": "テストが おわって からでないと リリースできません。",
+      "grammar": "〜てからでないと／〜てからでなければ",
+      "note": "N3-03: Vてからでないと〜ない = chưa làm A thì chưa thể B. 終わってからでも = \"kể cả sau khi xong\", sai nghĩa."
+    },
+    {
+      "context": "リーダー：修正版、もうお客さんに届いてる？",
+      "contextMeaning": "Bản sửa đã đến tay khách chưa?",
+      "meaning": "Sáng nay em gửi rồi nên chắc chắn khách đã nhận được ạ.",
+      "chunks": ["今朝", "送ったので、", "もう", "届いている", "はずです。"],
+      "distractors": ["わけです。"],
+      "reading": "けさ おくったので、もう とどいている はずです。",
+      "grammar": "〜はずだ",
+      "note": "N3-59: 〜はずだ = chắc chắn là (có căn cứ: đã gửi sáng nay). わけだ (N3-60) = \"thảo nào\", dùng khi lý giải điều đã biết, không hợp ở đây."
+    },
+    {
+      "context": "課長：最近、報告が遅いね。",
+      "contextMeaning": "Dạo này báo cáo chậm nhỉ.",
+      "meaning": "Em xin lỗi. Từ nay em sẽ cố gắng báo cáo mỗi ngày ạ.",
+      "chunks": ["すみません。", "これからは", "毎日", "報告する", "ようにします。"],
+      "distractors": ["報告した"],
+      "reading": "すみません。これからは まいにち ほうこくする ようにします。",
+      "grammar": "〜ようにする／〜ようにしている",
+      "note": "N3-47: Vるようにする = cố gắng tạo thói quen V. Trước ようにする dùng thể từ điển/ない, không dùng thể た."
+    },
+    {
+      "context": "先輩：来月からどのプロジェクトに入るの？",
+      "contextMeaning": "Từ tháng sau em vào dự án nào?",
+      "meaning": "Em được phân vào dự án app ngân hàng từ tháng sau ạ.",
+      "chunks": ["来月から", "銀行アプリの", "プロジェクトに", "入る", "ことになりました。"],
+      "alternatives": [["銀行アプリの", "プロジェクトに", "来月から", "入る", "ことになりました。"]],
+      "distractors": ["ことにしました。"],
+      "reading": "らいげつから ぎんこうアプリの プロジェクトに はいる ことになりました。",
+      "grammar": "〜ことになる",
+      "note": "N3-51: ことになりました = được quyết định (bởi công ty, không phải mình). ことにしました (N3-49) là tự mình quyết, sai với việc được phân công."
+    },
+    {
+      "context": "部長：明日のデモ、誰が説明するの？",
+      "contextMeaning": "Buổi demo ngày mai ai trình bày?",
+      "meaning": "Dạ, em sẽ trình bày ạ.",
+      "chunks": ["はい、", "私が", "ご説明", "いたします。"],
+      "distractors": ["なさいます。"],
+      "reading": "はい、わたしが ごせつめい いたします。",
+      "grammar": "謙譲語（khiêm nhường ngữ）",
+      "note": "N3-62: ご＋N(する)＋いたします = khiêm nhường cho hành động của mình. なさいます là tôn kính ngữ (N3-61), không dùng cho bản thân."
+    },
+    {
+      "context": "課長：今回のリリース、問題なかったね。",
+      "contextMeaning": "Lần release này không có vấn đề gì nhỉ.",
+      "meaning": "Dạ, nhờ anh Tanaka review kỹ cho nên không có bug ạ.",
+      "chunks": ["田中さんが", "しっかり", "レビューして", "くださった", "おかげで", "バグが", "出ませんでした。"],
+      "distractors": ["せいで"],
+      "reading": "たなかさんが しっかり レビューして くださった おかげで バグが でませんでした。",
+      "grammar": "〜おかげで／〜おかげだ",
+      "note": "N3-22: 〜おかげで = nhờ (kết quả tốt), thể hiện biết ơn; kèm くださった để kính trọng anh Tanaka. せいで (N3-23) chỉ dùng cho kết quả xấu."
+    }
+  ]
+}
