@@ -76,7 +76,11 @@ export function FlashcardListPage() {
                 </div>
                 <LevelBadge level={v.level} />
               </div>
-              {v.hanViet && <p className="mt-1 text-xs font-bold tracking-widest text-shu-700">{v.hanViet}</p>}
+              {v.hanViet && (
+                <p className="mt-2 inline-block rounded-lg bg-shu-50 px-2.5 py-0.5 text-base font-extrabold tracking-widest text-shu-700 ring-1 ring-shu-200">
+                  {v.hanViet}
+                </p>
+              )}
               {v.origin && <p className="mt-1 text-xs italic text-stone-500">← {formatOrigin(v.origin)}</p>}
               <p className="mt-1 text-sm">{v.meaning}</p>
               <div className="mt-3 flex items-center justify-between text-xs">

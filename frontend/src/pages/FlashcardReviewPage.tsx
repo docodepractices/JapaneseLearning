@@ -127,7 +127,12 @@ function ReviewSession({ initial, onReload }: { initial: Flashcard[]; onReload: 
                     {v.romaji && ` · ${v.romaji}`}
                   </p>
                 </div>
-                {v.hanViet && <p className="text-sm font-bold tracking-[0.2em] text-shu-700">{v.hanViet}</p>}
+                {v.hanViet && (
+                  <div className="inline-flex flex-col items-center rounded-2xl bg-shu-50 px-6 py-2 ring-1 ring-shu-200">
+                    <span className="text-[10px] font-semibold uppercase tracking-widest text-shu-600/70">Hán Việt</span>
+                    <span className="text-3xl font-extrabold tracking-[0.15em] text-shu-700">{v.hanViet}</span>
+                  </div>
+                )}
                 <p className="text-xl font-semibold">{v.meaning}</p>
               </>
             ) : (
