@@ -1,0 +1,95 @@
+{
+  "code": "N3-G13",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Medium",
+  "title": "Đến ngân hàng mở tài khoản (銀行の窓口で)",
+  "description": "Đến quầy ngân hàng và trình bày nhu cầu mở tài khoản: lời chào và câu hỏi của nhân viên (kính ngữ: ご用件・当行・お作りになる・ございます・ご利用・いただいております), câu trả lời lịch sự của khách (〜たいんですが・〜のは初めて・〜ことはできますか). Từ khoá: 口座・開く・作る・給料・受け取り・支払い・予約・申し込む.",
+  "items": [
+    {
+      "context": "客：すみません、ちょっとよろしいですか。",
+      "contextMeaning": "Xin lỗi, cho tôi hỏi một chút được không?",
+      "meaning": "Xin chào quý khách. Hôm nay tôi có thể giúp gì cho quý khách?",
+      "chunks": ["いらっしゃいませ。", "本日は", "どのような", "ご用件でしょうか。"],
+      "distractors": ["お用件でしょうか。"],
+      "reading": "いらっしゃいませ。ほんじつは どのような ごようけんでしょうか。",
+      "grammar": "ご＋漢語名詞（尊敬）/ 〜でしょうか",
+      "note": "Câu mở đầu quen thuộc ở quầy giao dịch. 本日 = 今日 (trang trọng). 用件 là từ Hán nên dùng tiền tố ご: ご用件; お用件 sai. 〜でしょうか lịch sự hơn 〜ですか."
+    },
+    {
+      "context": "行員：いらっしゃいませ。本日はどのようなご用件でしょうか。",
+      "contextMeaning": "Xin chào quý khách. Hôm nay tôi có thể giúp gì cho quý khách?",
+      "meaning": "Xin chào. Tôi muốn mở một tài khoản ngân hàng mới.",
+      "chunks": ["こんにちは。", "新しく", "口座を", "開きたいんですが。"],
+      "alternatives": [["こんにちは。", "口座を", "新しく", "開きたいんですが。"]],
+      "distractors": ["開きたがっています。"],
+      "reading": "こんにちは。あたらしく こうざを ひらきたいんですが。",
+      "grammar": "〜たいんですが",
+      "note": "口座を開く = mở tài khoản (trang trọng hơn: 口座を開設する). 〜たいんですが bỏ lửng cuối câu = nêu nhu cầu một cách mềm mỏng, chờ người kia hướng dẫn. 〜たがる chỉ dùng cho người thứ ba, không dùng cho bản thân."
+    },
+    {
+      "context": "客：こんにちは。新しく口座を開きたいんですが。",
+      "contextMeaning": "Xin chào. Tôi muốn mở một tài khoản ngân hàng mới.",
+      "meaning": "Quý khách đã từng mở tài khoản tại ngân hàng chúng tôi chưa?",
+      "chunks": ["これまでに", "当行で", "口座を", "お作りになった", "ことは", "ございますか。"],
+      "alternatives": [["当行で", "これまでに", "口座を", "お作りになった", "ことは", "ございますか。"]],
+      "distractors": ["お作りした"],
+      "reading": "これまでに とうこうで こうざを おつくりに なった ことは ございますか。",
+      "grammar": "Vたことがある / お〜になる（尊敬語）",
+      "note": "Vたことがある = đã từng. 当行 = ngân hàng chúng tôi (nhân viên tự gọi ngân hàng mình). お作りになる là tôn kính ngữ cho hành động của khách; お作りする là khiêm nhường ngữ (hành động của mình) nên sai. ございますか = ありますか lịch sự."
+    },
+    {
+      "context": "行員：これまでに当行で口座をお作りになったことはございますか。",
+      "contextMeaning": "Quý khách đã từng mở tài khoản tại ngân hàng chúng tôi chưa?",
+      "meaning": "Chưa, đây là lần đầu tiên tôi mở tài khoản tại ngân hàng này.",
+      "chunks": ["いいえ、", "こちらの銀行で", "口座を", "作るのは", "今回が", "初めてです。"],
+      "alternatives": [["いいえ、", "口座を", "こちらの銀行で", "作るのは", "今回が", "初めてです。"]],
+      "distractors": ["作ったのは"],
+      "reading": "いいえ、こちらの ぎんこうで こうざを つくるのは こんかいが はじめてです。",
+      "grammar": "Vるのは〜が初めてです",
+      "note": "Vるのは今回が初めてです = đây là lần đầu tôi làm V. Danh từ hoá bằng の với động từ thể từ điển (việc sắp/đang làm); 作ったのは初めて không tự nhiên. こちらの銀行 = ngân hàng này (lịch sự, khách nói về ngân hàng của người kia)."
+    },
+    {
+      "context": "客：いいえ、こちらの銀行で口座を作るのは今回が初めてです。",
+      "contextMeaning": "Chưa, đây là lần đầu tiên tôi mở tài khoản tại ngân hàng này.",
+      "meaning": "Quý khách muốn mở tài khoản để nhận lương hay sử dụng cho mục đích cá nhân?",
+      "chunks": ["口座は", "お給料の", "お受け取り用でしょうか、", "それとも", "個人的な", "ご利用でしょうか。"],
+      "distractors": ["お利用でしょうか。"],
+      "reading": "こうざは おきゅうりょうの おうけとりようでしょうか、それとも こじんてきな ごりようでしょうか。",
+      "grammar": "AでしょうかそれともBでしょうか",
+      "note": "〜でしょうか、それとも〜でしょうか = hỏi lựa chọn A hay B một cách lịch sự. 〜用 = dùng cho. 受け取り là từ thuần Nhật → お受け取り; 利用 là từ Hán → ご利用, nên お利用 sai."
+    },
+    {
+      "context": "行員：口座はお給料のお受け取り用でしょうか、それとも個人的なご利用でしょうか。",
+      "contextMeaning": "Quý khách muốn mở tài khoản để nhận lương hay sử dụng cho mục đích cá nhân?",
+      "meaning": "Tôi muốn dùng tài khoản để nhận lương từ công ty và cho các khoản thanh toán hằng ngày.",
+      "chunks": ["会社からの", "給料の", "受け取りと、", "毎日の", "支払いなどに", "使いたいと", "思っています。"],
+      "distractors": ["使ってほしいと"],
+      "reading": "かいしゃからの きゅうりょうの うけとりと、まいにちの しはらいなどに つかいたいと おもっています。",
+      "grammar": "〜たいと思っています / NからのN",
+      "note": "NからのN: 会社からの給料 = lương từ công ty. Aと、Bなどに使う = dùng cho A và B... 〜たいと思っています = (vẫn) dự định, mong muốn, mềm hơn 〜たいです. 〜てほしい = muốn người khác làm, sai chủ thể. Khi nói về mình, khách bỏ お: 給料, không nói お給料."
+    },
+    {
+      "context": "客：会社からの給料の受け取りと、毎日の支払いなどに使いたいと思っています。",
+      "contextMeaning": "Tôi muốn dùng tài khoản để nhận lương từ công ty và cho các khoản thanh toán hằng ngày.",
+      "meaning": "Vâng, tôi hiểu rồi. Quý khách có đặt lịch hẹn trước không ạ?",
+      "chunks": ["かしこまりました。", "本日は", "事前に", "ご予約を", "いただいて", "おりますでしょうか。"],
+      "alternatives": [["かしこまりました。", "事前に", "本日は", "ご予約を", "いただいて", "おりますでしょうか。"]],
+      "distractors": ["いたして"],
+      "reading": "かしこまりました。ほんじつは じぜんに ごよやくを いただいて おりますでしょうか。",
+      "grammar": "ご〜をいただく / 〜ておる（謙譲語）",
+      "note": "かしこまりました = わかりました (kính ngữ, dùng với khách). ご予約をいただいております: nhân viên nhận đặt lịch từ khách → いただく + おる khiêm nhường, cách nói chuẩn ở ngân hàng, khách sạn. いたす là khiêm nhường cho hành động của chính mình; việc đặt lịch là của khách nên ご予約をいたして sai."
+    },
+    {
+      "context": "行員：かしこまりました。本日は事前にご予約をいただいておりますでしょうか。",
+      "contextMeaning": "Vâng, tôi hiểu rồi. Quý khách có đặt lịch hẹn trước không ạ?",
+      "meaning": "Tôi chưa đặt lịch. Tôi có thể đăng ký trực tiếp tại đây không?",
+      "chunks": ["いいえ、", "予約は", "していないんですが、", "ここで", "直接", "申し込むことは", "できますか。"],
+      "alternatives": [["いいえ、", "予約は", "していないんですが、", "直接", "ここで", "申し込むことは", "できますか。"]],
+      "distractors": ["申し込めることは"],
+      "reading": "いいえ、よやくは していないんですが、ここで ちょくせつ もうしこむことは できますか。",
+      "grammar": "Vることができる / 〜んですが、",
+      "note": "Vることができる = có thể V; は thay が để nhấn vào điều đang hỏi (申し込むことは). 〜んですが、 nêu hoàn cảnh rồi đưa câu hỏi. 申し込める đã là thể khả năng, ghép thêm ことができる là thừa, sai."
+    }
+  ]
+}

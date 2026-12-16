@@ -1,0 +1,121 @@
+{
+  "code": "N3-G14",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Medium",
+  "title": "Ngân hàng: xác nhận giấy tờ tùy thân (本人確認)",
+  "description": "Tiếp theo bộ N3-G13: nhân viên ngân hàng kiểm tra 在留カード, địa chỉ, hộ chiếu, số điện thoại. Nhân viên dùng kính ngữ (ご提示いただけますか・ご住所・お持ちでしょうか・お伺いしても), khách trả lời lịch sự và không tự thêm お/ご cho đồ của mình. Từ khoá: 在留カード・住所・市役所・登録・パスポート・電話番号・確認.",
+  "items": [
+    {
+      "context": "客：いいえ、予約はしていないんですが、ここで直接申し込むことはできますか。",
+      "contextMeaning": "Tôi chưa đặt lịch. Tôi có thể đăng ký trực tiếp tại đây không?",
+      "meaning": "Vậy thì, quý khách vui lòng xuất trình thẻ cư trú (在留カード).",
+      "chunks": ["では、", "在留カードを", "ご提示", "いただけますか。"],
+      "distractors": ["いたしますか。"],
+      "reading": "では、ざいりゅうカードを ごていじ いただけますか。",
+      "grammar": "ご〜いただけますか",
+      "note": "ご＋漢語＋いただけますか = nhờ khách làm gì rất lịch sự (ご提示いただけますか = xin vui lòng xuất trình). いたす là khiêm nhường ngữ cho hành động của chính mình; xuất trình là việc của khách nên ご提示いたしますか sai."
+    },
+    {
+      "context": "行員：では、在留カードをご提示いただけますか。",
+      "contextMeaning": "Vậy thì, quý khách vui lòng xuất trình thẻ cư trú.",
+      "meaning": "Vâng, đây là thẻ cư trú của tôi.",
+      "chunks": ["はい、", "こちらが", "私の", "在留カードです。"],
+      "distractors": ["ご在留カードです。"],
+      "reading": "はい、こちらが わたしの ざいりゅうカードです。",
+      "grammar": "こちらがNです",
+      "note": "Khi đưa đồ cho người khác: こちらが〜です (lịch sự hơn これが). Không thêm ご/お cho đồ của chính mình, nên ご在留カード sai."
+    },
+    {
+      "context": "客：はい、こちらが私の在留カードです。",
+      "contextMeaning": "Vâng, đây là thẻ cư trú của tôi.",
+      "meaning": "Xin phép quý khách, vui lòng cho tôi biết địa chỉ hiện tại.",
+      "chunks": ["恐れ入りますが、", "現在の", "ご住所を", "教えていただけますか。"],
+      "distractors": ["お住所を"],
+      "reading": "おそれいりますが、げんざいの ごじゅうしょを おしえて いただけますか。",
+      "grammar": "恐れ入りますが、〜ていただけますか",
+      "note": "恐れ入りますが = xin phép/xin lỗi làm phiền, mở đầu lời nhờ lịch sự (trang trọng hơn すみませんが). 現在 = 今 (trang trọng). 住所 là từ Hán → ご住所; お住所 sai."
+    },
+    {
+      "context": "行員：恐れ入りますが、現在のご住所を教えていただけますか。",
+      "contextMeaning": "Xin phép quý khách, vui lòng cho tôi biết địa chỉ hiện tại.",
+      "meaning": "Hiện tại tôi đang sống tại địa chỉ được ghi trên thẻ cư trú.",
+      "chunks": ["今は", "在留カードに", "書いてある", "住所に", "住んでいます。"],
+      "distractors": ["住所で"],
+      "reading": "いまは ざいりゅうカードに かいてある じゅうしょに すんでいます。",
+      "grammar": "他動詞＋てある / Nに住む",
+      "note": "書いてある = đã được ghi sẵn (trạng thái còn lại sau hành động). 在留カードに書いてある住所 = mệnh đề bổ nghĩa cho 住所. 住む đi với に (nơi ở), không dùng で."
+    },
+    {
+      "context": "客：今は在留カードに書いてある住所に住んでいます。",
+      "contextMeaning": "Hiện tại tôi đang sống tại địa chỉ được ghi trên thẻ cư trú.",
+      "meaning": "Địa chỉ này có phải là địa chỉ đã đăng ký tại tòa thị chính không ạ?",
+      "chunks": ["こちらは", "市役所に", "登録されている", "ご住所で", "よろしいでしょうか。"],
+      "distractors": ["ご住所に"],
+      "reading": "こちらは しやくしょに とうろく されている ごじゅうしょで よろしいでしょうか。",
+      "grammar": "〜でよろしいでしょうか / 受身",
+      "note": "Nでよろしいでしょうか = xác nhận lịch sự \"có đúng là N không ạ\" (= Nでいいですか). 登録されている (bị động) = đang được đăng ký. Mẫu cố định là Nで＋よろしい, nên ご住所に sai."
+    },
+    {
+      "context": "行員：こちらは市役所に登録されているご住所でよろしいでしょうか。",
+      "contextMeaning": "Địa chỉ này có phải là địa chỉ đã đăng ký tại tòa thị chính không ạ?",
+      "meaning": "Vâng, đây là địa chỉ tôi đã đăng ký tại tòa thị chính.",
+      "chunks": ["はい、", "これが", "市役所で", "登録した", "住所です。"],
+      "distractors": ["登録して"],
+      "reading": "はい、これが しやくしょで とうろくした じゅうしょです。",
+      "grammar": "Vた＋N（連体修飾）",
+      "note": "市役所で登録した住所 = địa chỉ (tôi) đã đăng ký ở tòa thị chính: động từ thể た đứng trước bổ nghĩa cho danh từ. 市役所で (nơi diễn ra hành động) hoặc 市役所に (nơi gửi đến) đều được. Thể て không bổ nghĩa trực tiếp cho danh từ, nên 登録して住所 sai."
+    },
+    {
+      "context": "客：はい、これが市役所で登録した住所です。",
+      "contextMeaning": "Vâng, đây là địa chỉ tôi đã đăng ký tại tòa thị chính.",
+      "meaning": "Ngoài ra, hôm nay quý khách có mang theo hộ chiếu không ạ?",
+      "chunks": ["また、", "本日", "パスポートは", "お持ちでしょうか。"],
+      "alternatives": [["また、", "パスポートは", "本日", "お持ちでしょうか。"]],
+      "distractors": ["お持ちしますか。"],
+      "reading": "また、ほんじつ パスポートは おもちでしょうか。",
+      "grammar": "お〜です（尊敬語）",
+      "note": "お持ちです = 持っています ở dạng tôn kính (お＋Vます bỏ ます＋です), hỏi khách: お持ちでしょうか. お持ちする là khiêm nhường = \"tôi mang giúp\", nghĩa khác hẳn."
+    },
+    {
+      "context": "行員：また、本日パスポートはお持ちでしょうか。",
+      "contextMeaning": "Ngoài ra, hôm nay quý khách có mang theo hộ chiếu không ạ?",
+      "meaning": "Có, tôi có mang theo. Đây là hộ chiếu của tôi.",
+      "chunks": ["はい、", "持ってきました。", "こちらが", "パスポートです。"],
+      "distractors": ["持っていきました。"],
+      "reading": "はい、もってきました。こちらが パスポートです。",
+      "grammar": "〜てくる / 〜ていく",
+      "note": "持ってくる = mang đến (về phía nơi người nói đang ở: mang đến ngân hàng). 持っていく = mang đi (rời khỏi chỗ đang đứng), sai hướng khi đã ở ngân hàng."
+    },
+    {
+      "context": "客：はい、持ってきました。こちらがパスポートです。",
+      "contextMeaning": "Có, tôi có mang theo. Đây là hộ chiếu của tôi.",
+      "meaning": "Quý khách đã đăng ký số điện thoại tại Nhật Bản chưa ạ?",
+      "chunks": ["日本の", "電話番号は", "もう", "ご契約済みでしょうか。"],
+      "distractors": ["お契約済みでしょうか。"],
+      "reading": "にほんの でんわばんごうは もう ごけいやくずみでしょうか。",
+      "grammar": "〜済み",
+      "note": "N＋済み = đã xong N (契約済み = đã ký hợp đồng, 登録済み = đã đăng ký). 契約 là từ Hán → ご契約; お契約 sai."
+    },
+    {
+      "context": "行員：日本の電話番号はもうご契約済みでしょうか。",
+      "contextMeaning": "Quý khách đã đăng ký số điện thoại tại Nhật Bản chưa ạ?",
+      "meaning": "Vâng, tôi đã có số điện thoại Nhật Bản rồi.",
+      "chunks": ["はい、", "日本の", "電話番号は", "もう", "持っています。"],
+      "distractors": ["お持ちしています。"],
+      "reading": "はい、にほんの でんわばんごうは もう もっています。",
+      "grammar": "もう〜ています",
+      "note": "もう＋Vています = đã (làm xong và đang ở trạng thái đó). Khách nói về mình dùng thể lịch sự thường 持っています; お持ちする là khiêm nhường \"mang giúp\", sai nghĩa."
+    },
+    {
+      "context": "客：はい、日本の電話番号はもう持っています。",
+      "contextMeaning": "Vâng, tôi đã có số điện thoại Nhật Bản rồi.",
+      "meaning": "Để xác nhận thông tin của quý khách, cho phép tôi hỏi số điện thoại được không ạ?",
+      "chunks": ["お客様の", "情報を", "確認するため、", "お電話番号を", "お伺いしても", "よろしいでしょうか。"],
+      "distractors": ["ご電話番号を"],
+      "reading": "おきゃくさまの じょうほうを かくにんするため、おでんわばんごうを おうかがいしても よろしいでしょうか。",
+      "grammar": "Vるため（目的）/ お〜してもよろしいでしょうか",
+      "note": "Vるため = để (mục đích). 伺う = khiêm nhường của 聞く; お伺いしてもよろしいでしょうか = cho phép tôi hỏi được không (rất lịch sự). 電話 là ngoại lệ dùng お (お電話), nên ご電話番号 sai."
+    }
+  ]
+}

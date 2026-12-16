@@ -1,0 +1,174 @@
+{
+  "code": "N3-0008",
+  "title": "Ôn ngữ pháp Mirai 2",
+  "description": "Đề ngắn luyện mỗi ngày (15 câu): chọn ngữ pháp và sắp xếp câu ★, ôn các mẫu N3-02, 04, 05, 06, 09, 10, 16, 18, 19, 20, 21, 23, 25, 26, 32 trong tab Ngữ pháp.",
+  "level": "N3",
+  "durationMinutes": 20,
+  "questions": [
+    {
+      "section": "Grammar",
+      "content": "母が買い物に行っている（　　）、部屋を掃除しておいた。",
+      "explanation": "N3-02 〜間に: trong khoảng thời gian… thì làm một việc (xong trong khoảng đó). 掃除しておいた là việc làm xong trong lúc mẹ đi chợ → 間に.",
+      "options": [
+        { "content": "間", "explanation": "N3-02 間 (không に) đi với hành động kéo dài suốt cả khoảng thời gian (ずっと寝ていた)." },
+        { "content": "間に", "isCorrect": true },
+        { "content": "たびに", "explanation": "N3-07 たびに = mỗi lần; câu chỉ nói một lần." },
+        { "content": "ついでに", "explanation": "N3-09 ついでに: người làm hai việc phải là cùng một người; ở đây mẹ đi chợ, mình dọn phòng." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "A「もう晩ご飯食べた？」\nB「ううん、今から食べる（　　）。」",
+      "explanation": "N3-04 Vる＋ところだ: đúng lúc sắp làm. 今から食べるところだ = mình sắp ăn đây.",
+      "options": [
+        { "content": "ばかりだよ", "explanation": "Vるばかりだ = chỉ ngày càng… (悪くなるばかり); không hợp." },
+        { "content": "わけだよ", "explanation": "N3-60 わけだ = thảo nào; không có gì để lý giải ở đây." },
+        { "content": "ところだよ", "isCorrect": true },
+        { "content": "ついでだよ", "explanation": "N3-09 ついで = tiện thể; không có việc chính nào." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "説明書に書いてある（　　）組み立てたら、うまくできた。",
+      "explanation": "N3-05 〜とおりに: đúng như, theo như. 書いてあるとおりに = làm đúng như sách hướng dẫn ghi.",
+      "options": [
+        { "content": "とおりに", "isCorrect": true },
+        { "content": "たびに", "explanation": "N3-07 = mỗi lần; không có nghĩa \"theo đúng\"." },
+        { "content": "うちに", "explanation": "N3-01 = nhân lúc; không hợp." },
+        { "content": "かわりに", "explanation": "N3-18 = thay vì; ngược nghĩa (làm theo hướng dẫn chứ không thay)." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "国（　　）、あいさつの仕方が違う。",
+      "explanation": "N3-06 〜によって: tuỳ theo… mà khác nhau. Mẹo: vế sau có 違う／さまざまだ.",
+      "options": [
+        { "content": "に対して", "explanation": "N3-14 に対して = trái với, đối chiếu hai thứ; không đi với 違う theo nghĩa \"tuỳ\"." },
+        { "content": "のおかげで", "explanation": "N3-22 おかげで = nhờ; đất nước không phải nguyên nhân tốt." },
+        { "content": "のついでに", "explanation": "N3-09 ついでに cần một hành động; 国 không phải hành động." },
+        { "content": "によって", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "郵便局へ行く（　　）、スーパーで牛乳を買ってきた。",
+      "explanation": "N3-09 〜ついでに: nhân tiện, tiện thể. Việc chính là đi bưu điện, tiện ghé siêu thị mua sữa.",
+      "options": [
+        { "content": "間", "explanation": "N3-02 間 = suốt trong lúc; 行く là động tác ngắn, không kéo dài." },
+        { "content": "ついでに", "isCorrect": true },
+        { "content": "とおりに", "explanation": "N3-05 = đúng như; không hợp." },
+        { "content": "くらい", "explanation": "N3-10 = đến mức; không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "足が痛くて、もう一歩も歩けない（　　）だ。",
+      "explanation": "N3-10 〜くらいだ: đến mức… (nói mức độ). 一歩も歩けないくらい痛い = đau đến mức không bước nổi một bước.",
+      "options": [
+        { "content": "くらい", "isCorrect": true },
+        { "content": "ところ", "explanation": "N3-04 ところだ không đi với Vない." },
+        { "content": "ついで", "explanation": "N3-09 ついで không đi với Vない." },
+        { "content": "たび", "explanation": "N3-07 たび không đi với Vない." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "この町は観光客が増えている（　　）、住む人は減っている。",
+      "explanation": "N3-16 〜一方で: mặt khác; đồng thời (nêu hai mặt đối lập). Khách du lịch tăng, mặt khác dân cư giảm.",
+      "options": [
+        { "content": "ついでに", "explanation": "N3-09 ついでに là hành động tiện thể của một người." },
+        { "content": "とおりに", "explanation": "N3-05 = đúng như; không có nghĩa đối lập." },
+        { "content": "一方で", "isCorrect": true },
+        { "content": "うちに", "explanation": "N3-01 = nhân lúc; không có nghĩa đối lập." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "今日は母が熱を出したので、母の（　　）私が夕飯を作った。",
+      "explanation": "N3-18 Nの＋かわりに: thay cho N. Mẹ sốt nên tôi nấu thay mẹ.",
+      "options": [
+        { "content": "とおりに", "explanation": "N3-05 母のとおりに không tự nhiên; ý câu là \"thay\" chứ không phải \"giống\"." },
+        { "content": "ついでに", "explanation": "N3-09 ついでに cần một hành động (Nの là danh từ hành động: 散歩のついでに)." },
+        { "content": "たびに", "explanation": "N3-07 = mỗi lần; không hợp." },
+        { "content": "かわりに", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "大雪の（　　）、電車が止まっています。",
+      "explanation": "N3-19 〜ため（に）: vì, do (văn trang trọng, hay dùng trong thông báo). Nの＋ため.",
+      "options": [
+        { "content": "おかげで", "explanation": "N3-22 おかげで dùng cho kết quả tốt; tàu dừng là kết quả xấu." },
+        { "content": "ため", "isCorrect": true },
+        { "content": "うちに", "explanation": "N3-01 = nhân lúc; không chỉ nguyên nhân." },
+        { "content": "ついでに", "explanation": "N3-09 = tiện thể; không chỉ nguyên nhân." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "隣の部屋がうるさかった（　　）、ゆうべはよく眠れなかった。",
+      "explanation": "N3-23 〜せいで: tại, vì… (kết quả xấu, có ý trách). Phòng bên ồn → không ngủ được.",
+      "options": [
+        { "content": "せいで", "isCorrect": true },
+        { "content": "おかげで", "explanation": "N3-22 おかげで dùng cho kết quả tốt." },
+        { "content": "ついでに", "explanation": "N3-09 = tiện thể; không chỉ nguyên nhân." },
+        { "content": "とおりに", "explanation": "N3-05 = đúng như; không chỉ nguyên nhân." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "A「来週、京都へ行くんです。」\nB「京都へ行く（　　）、金閣寺を見たほうがいいですよ。」",
+      "explanation": "N3-25 〜なら: nếu (đúng là) vậy thì… Dựa vào điều người kia vừa nói để khuyên. Mẹo: vế sau là lời khuyên.",
+      "options": [
+        { "content": "ので", "explanation": "ので chỉ lý do, không dùng để đưa lời khuyên dựa trên lời người kia." },
+        { "content": "のに", "explanation": "のに = vậy mà (bất mãn); không hợp." },
+        { "content": "なら", "isCorrect": true },
+        { "content": "ても", "explanation": "ても = cho dù; không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "こんなに寒く（　　）、外で遊べない。",
+      "explanation": "N3-26 Aくて＋は: nếu… thế này thì (kết quả xấu). 寒くては遊べない = lạnh thế này thì không chơi ngoài trời được.",
+      "options": [
+        { "content": "ても", "explanation": "ても = cho dù; \"cho dù lạnh thì cũng không chơi được\" mâu thuẫn." },
+        { "content": "ないで", "explanation": "Không nối được với Aく." },
+        { "content": "させて", "explanation": "Thể sai khiến, không đi với tính từ." },
+        { "content": "ては", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\nこの寺は、＿＿＿ ＿＿＿ ★ ＿＿＿ そうだ。",
+      "explanation": "Câu đúng: この寺は、「有名な 僧に よって 建てられた」そうだ。(Nghe nói ngôi chùa này do một vị sư nổi tiếng xây.) ★ ở vị trí 3 là「よって」. Mẫu N3-20 N＋によって + bị động = do ai đó (tạo ra). 有名な bổ nghĩa cho 僧.",
+      "options": [
+        { "content": "よって", "isCorrect": true },
+        { "content": "建てられた", "explanation": "Vị trí 4, ngay trước そうだ." },
+        { "content": "有名な", "explanation": "Vị trí 1, bổ nghĩa cho 僧." },
+        { "content": "僧に", "explanation": "Vị trí 2 (僧によって)." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n富士山が ＿＿＿ ＿＿＿ ＿＿＿ ★ 「富士見町」という名前がついた。",
+      "explanation": "Câu đúng: 富士山が「よく 見える ことから この町に」「富士見町」という名前がついた。(Vì nhìn rõ núi Phú Sĩ nên thị trấn này được đặt tên là Fujimi.) ★ ở vị trí 4 là「この町に」. Mẫu N3-21 〜ことから = căn cứ vào… nên (hay dùng để giải thích tên gọi).",
+      "options": [
+        { "content": "ことから", "explanation": "Vị trí 3 (見えることから)." },
+        { "content": "この町に", "isCorrect": true },
+        { "content": "よく", "explanation": "Vị trí 1, bổ nghĩa cho 見える." },
+        { "content": "見える", "explanation": "Vị trí 2." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\nA「最近、リンさんを見ないね。」\nB「さあ…。お父さんが ＿＿＿ ＿＿＿ ★ ＿＿＿ とか。」",
+      "explanation": "Câu đúng: お父さんが「病気で 入院した ので 国へ帰った」とか。(Nghe đâu là vì bố bị ốm nhập viện nên bạn ấy về nước rồi.) ★ ở vị trí 3 là「ので」. Mẫu N3-32 普通形＋とか ở cuối câu = nghe đâu là (không chắc chắn); trước とか là câu thể thường 国へ帰った.",
+      "options": [
+        { "content": "国へ帰った", "explanation": "Vị trí 4, ngay trước とか." },
+        { "content": "入院した", "explanation": "Vị trí 2 (病気で入院した)." },
+        { "content": "ので", "isCorrect": true },
+        { "content": "病気で", "explanation": "Vị trí 1, nguyên nhân của 入院した." }
+      ]
+    }
+  ]
+}

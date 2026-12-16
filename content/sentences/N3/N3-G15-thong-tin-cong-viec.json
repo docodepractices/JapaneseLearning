@@ -1,0 +1,112 @@
+{
+  "code": "N3-G15",
+  "level": "N3",
+  "kind": "Conversation",
+  "difficulty": "Medium",
+  "title": "Ngân hàng: xác nhận thông tin công việc (勤務先の確認)",
+  "description": "Tiếp theo bộ N3-G14: nhân viên ngân hàng hỏi nơi làm việc, công việc, thời điểm bắt đầu làm ở Nhật, thông tin công ty, thu nhập. Nhân viên dùng kính ngữ (お勤め・なさる・始められる・お勤め先・ご収入), khách trả lời lịch sự, dùng khiêm nhường khi cần (お伝えします). Ngữ pháp: 〜という・〜として・〜たばかり・〜たところ・〜とおりに.",
+  "items": [
+    {
+      "context": "客：はい、090-1234-5678です。",
+      "contextMeaning": "Vâng, số của tôi là 090-1234-5678.",
+      "meaning": "Cảm ơn quý khách. Hiện tại quý khách đang làm việc tại công ty nào ạ?",
+      "chunks": ["ありがとうございます。", "現在", "どちらの会社に", "お勤めでしょうか。"],
+      "distractors": ["お勤めいたしますか。"],
+      "reading": "ありがとうございます。げんざい どちらの かいしゃに おつとめでしょうか。",
+      "grammar": "お〜です（尊敬語）/ Nに勤める",
+      "note": "勤める đi với に (làm việc cho công ty nào). お勤めです = 勤めています dạng tôn kính, hỏi khách: お勤めでしょうか. どちら = どこ lịch sự. いたす là khiêm nhường, không dùng cho hành động của khách."
+    },
+    {
+      "context": "行員：ありがとうございます。現在どちらの会社にお勤めでしょうか。",
+      "contextMeaning": "Cảm ơn quý khách. Hiện tại quý khách đang làm việc tại công ty nào ạ?",
+      "meaning": "Hiện tôi đang làm việc tại công ty FPT Japan.",
+      "chunks": ["今、", "FPTジャパンという", "会社に", "勤めています。"],
+      "distractors": ["お勤めです。"],
+      "reading": "いま、エフピーティージャパンという かいしゃに つとめています。",
+      "grammar": "N1というN2",
+      "note": "N1というN2 = N2 tên là N1, dùng khi người nghe có thể chưa biết tên đó. Khách nói về mình dùng 勤めています; お勤めです là tôn kính, không dùng cho bản thân."
+    },
+    {
+      "context": "客：今、FPTジャパンという会社に勤めています。",
+      "contextMeaning": "Hiện tôi đang làm việc tại công ty FPT Japan.",
+      "meaning": "Ở công ty, quý khách làm công việc (vị trí) gì ạ?",
+      "chunks": ["会社では", "どのような", "お仕事を", "なさっていますか。"],
+      "distractors": ["いたしていますか。"],
+      "reading": "かいしゃでは どのような おしごとを なさっていますか。",
+      "grammar": "なさる（尊敬語）",
+      "note": "なさる = する dạng tôn kính: お仕事をなさっていますか = anh/chị đang làm công việc gì. Nは nhấn \"ở công ty thì\". いたす là khiêm nhường của する, chỉ dùng cho mình."
+    },
+    {
+      "context": "行員：会社ではどのようなお仕事をなさっていますか。",
+      "contextMeaning": "Ở công ty, quý khách làm công việc (vị trí) gì ạ?",
+      "meaning": "Tôi làm việc với vị trí kỹ sư phần mềm.",
+      "chunks": ["私は", "ソフトウェアエンジニアとして", "働いています。"],
+      "distractors": ["ソフトウェアエンジニアにとって"],
+      "reading": "わたしは ソフトウェアエンジニアとして はたらいています。",
+      "grammar": "Nとして",
+      "note": "Nとして = với tư cách/vai trò là N. Dễ nhầm với Nにとって = đối với N (góc nhìn, đánh giá): エンジニアにとって大切なこと. Ở đây nói vai trò công việc nên dùng として."
+    },
+    {
+      "context": "客：私はソフトウェアエンジニアとして働いています。",
+      "contextMeaning": "Tôi làm việc với vị trí kỹ sư phần mềm.",
+      "meaning": "Quý khách bắt đầu làm việc tại Nhật Bản từ khi nào ạ?",
+      "chunks": ["日本で", "お仕事を", "始められたのは", "いつ頃でしょうか。"],
+      "alternatives": [["お仕事を", "日本で", "始められたのは", "いつ頃でしょうか。"]],
+      "distractors": ["始めさせたのは"],
+      "reading": "にほんで おしごとを はじめられたのは いつごろでしょうか。",
+      "grammar": "〜られる（尊敬語）/ 〜のはいつですか",
+      "note": "始められる ở đây là tôn kính (thể bị động dùng làm kính ngữ), không phải khả năng. 〜たのはいつ頃 = việc… là vào khoảng khi nào. 始めさせる là thể sai khiến (bắt ai đó bắt đầu), sai nghĩa."
+    },
+    {
+      "context": "行員：日本でお仕事を始められたのはいつ頃でしょうか。",
+      "contextMeaning": "Quý khách bắt đầu làm việc tại Nhật Bản từ khi nào ạ?",
+      "meaning": "Tôi vừa mới sang Nhật và mới bắt đầu làm việc ở đây.",
+      "chunks": ["日本に", "来たばかりで、", "こちらで", "働き始めた", "ところです。"],
+      "distractors": ["来るばかりで、"],
+      "reading": "にほんに きたばかりで、こちらで はたらきはじめた ところです。",
+      "grammar": "〜たばかり / 〜たところ",
+      "note": "Vたばかり = vừa mới (người nói cảm thấy chưa lâu). Vたところ = vừa xong ngay lúc đó. Vます＋始める = bắt đầu làm. Vるばかり là \"chỉ toàn…\" (nghĩa khác), sai ở đây."
+    },
+    {
+      "context": "客：日本に来たばかりで、こちらで働き始めたところです。",
+      "contextMeaning": "Tôi vừa mới sang Nhật và mới bắt đầu làm việc ở đây.",
+      "meaning": "Quý khách vui lòng cho biết địa chỉ và số điện thoại của công ty ạ.",
+      "chunks": ["お勤め先の", "ご住所と", "お電話番号を", "お願いできますか。"],
+      "distractors": ["お勤め先に"],
+      "reading": "おつとめさきの ごじゅうしょと おでんわばんごうを おねがい できますか。",
+      "grammar": "お勤め先 / 〜をお願いできますか",
+      "note": "お勤め先 = nơi làm việc của khách (cách nói lịch sự của 勤務先/会社). Nをお願いできますか = cho xin N được không (nhờ cung cấp thông tin). お勤め先 bổ nghĩa cho ご住所 nên dùng の, không phải に."
+    },
+    {
+      "context": "行員：お勤め先のご住所とお電話番号をお願いできますか。",
+      "contextMeaning": "Quý khách vui lòng cho biết địa chỉ và số điện thoại của công ty ạ.",
+      "meaning": "Vâng, tôi xin cung cấp thông tin công ty theo giấy tờ tôi đã chuẩn bị.",
+      "chunks": ["はい、", "用意してきた", "書類のとおりに", "お伝えします。"],
+      "distractors": ["お伝えになります。"],
+      "reading": "はい、よういしてきた しょるいの とおりに おつたえします。",
+      "grammar": "Nのとおりに / お〜する（謙譲語）",
+      "note": "Nのとおりに = đúng theo N. 用意してきた = đã chuẩn bị sẵn rồi mang đến. お伝えします = khiêm nhường (tôi xin báo/cung cấp). お伝えになる là tôn kính, chỉ dùng cho hành động của người khác."
+    },
+    {
+      "context": "客：はい、用意してきた書類のとおりにお伝えします。",
+      "contextMeaning": "Vâng, tôi xin cung cấp thông tin công ty theo giấy tờ tôi đã chuẩn bị.",
+      "meaning": "Nếu không phiền, thu nhập hằng tháng của quý khách khoảng bao nhiêu ạ?",
+      "chunks": ["差し支えなければ、", "毎月の", "ご収入は", "どのくらいでしょうか。"],
+      "distractors": ["お収入は"],
+      "reading": "さしつかえなければ、まいつきの ごしゅうにゅうは どのくらいでしょうか。",
+      "grammar": "差し支えなければ",
+      "note": "差し支えなければ = nếu không phiền, mở đầu khi hỏi chuyện riêng (thu nhập, tuổi…). 収入 là từ Hán → ご収入; お収入 sai. どのくらい = khoảng bao nhiêu."
+    },
+    {
+      "context": "行員：差し支えなければ、毎月のご収入はどのくらいでしょうか。",
+      "contextMeaning": "Nếu không phiền, thu nhập hằng tháng của quý khách khoảng bao nhiêu ạ?",
+      "meaning": "Thu nhập của tôi khoảng 300.000 yên mỗi tháng.",
+      "chunks": ["収入は", "月に", "だいたい", "30万円です。"],
+      "alternatives": [["収入は", "だいたい", "月に", "30万円です。"]],
+      "distractors": ["ご収入は"],
+      "reading": "しゅうにゅうは つきに だいたい さんじゅうまんえんです。",
+      "grammar": "期間＋に（頻度・割合）",
+      "note": "月に = mỗi tháng (thời gian＋に chỉ tần suất/tỷ lệ: 週に2回, 月に30万円). だいたい = khoảng. 30万 = 300.000. Nói về thu nhập của mình thì không thêm ご."
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "code": "N3-0007",
+  "title": "Ôn ngữ pháp Mirai 1",
+  "description": "Ôn 32 mẫu ngữ pháp N3 trong tab Ngữ pháp (sách VTI Mirai), dạng đề thật: chọn ngữ pháp (22 câu), sắp xếp câu ★ (6 câu), ngữ pháp trong đoạn văn (4 câu). Mỗi lời giải ghi mã mẫu (vd N3-22).",
+  "level": "N3",
+  "durationMinutes": 40,
+  "questions": [
+    {
+      "section": "Grammar",
+      "content": "若い（　　）、いろいろな国を旅行しておきたい。",
+      "explanation": "N3-01 〜うちに: nhân lúc còn… (trạng thái sẽ thay đổi). 若いうちに = nhân lúc còn trẻ. Mẹo: vế sau là việc nên làm trước khi trạng thái mất đi (〜ておきたい).",
+      "options": [
+        { "content": "たびに", "explanation": "N3-07 たびに đi với Vる/Nの (行くたびに), không đi với tính từ; nghĩa là \"mỗi lần\"." },
+        { "content": "ついでに", "explanation": "N3-09 ついでに = tiện thể khi làm việc gì, đi với Vる/Vた/Nの, không đi với tính từ." },
+        { "content": "うちに", "isCorrect": true },
+        { "content": "ところに", "explanation": "ところに = đúng lúc (có ai đến/việc gì xảy ra), không diễn tả \"nhân lúc còn\"." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "この薬は、医者に相談して（　　）飲んではいけません。",
+      "explanation": "N3-03 〜てからでないと: nếu chưa làm A thì không thể/không được làm B. 相談してからでないと飲んではいけない = chưa hỏi ý bác sĩ thì không được uống. Mẹo: vế sau mang nghĩa phủ định/cấm.",
+      "options": [
+        { "content": "からでないと", "isCorrect": true },
+        { "content": "からには", "explanation": "からには = đã… thì phải…; vế sau là quyết tâm/nghĩa vụ, không đi với cấm đoán." },
+        { "content": "ばかりで", "explanation": "Vてばかり = chỉ toàn làm…; 相談してばかりで飲んではいけない không có nghĩa." },
+        { "content": "いるうちに", "explanation": "N3-01 ているうちに = trong lúc đang… thì (tự nhiên xảy ra); không diễn tả điều kiện bắt buộc." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "この歌を聞く（　　）、高校時代を思い出す。",
+      "explanation": "N3-07 〜たびに: mỗi lần… thì (lại). 聞くたびに思い出す = mỗi lần nghe lại nhớ thời cấp ba. Mẹo: vế sau là việc lặp lại mỗi lần.",
+      "options": [
+        { "content": "ついでに", "explanation": "N3-09 ついでに = tiện thể; 思い出す không phải việc chủ động làm thêm." },
+        { "content": "とおりに", "explanation": "N3-05 とおりに = đúng như; 聞くとおりに思い出す không có nghĩa." },
+        { "content": "くらいなら", "explanation": "N3-12 くらいなら = nếu phải… thì thà…; vế sau phải là lựa chọn khác." },
+        { "content": "たびに", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "あんな会社で働く（　　）、アルバイトをしたほうがましだ。",
+      "explanation": "N3-12 〜くらいなら: nếu phải làm A (việc rất không muốn) thì thà làm B còn hơn. Mẹo: vế sau thường có 〜ほうがましだ／〜ほうがいい.",
+      "options": [
+        { "content": "たびに", "explanation": "N3-07 = mỗi lần; không đi với ほうがましだ." },
+        { "content": "くらいなら", "isCorrect": true },
+        { "content": "うちに", "explanation": "N3-01 = nhân lúc; không có nghĩa so sánh lựa chọn." },
+        { "content": "ついでに", "explanation": "N3-09 = tiện thể; không có nghĩa \"thà… còn hơn\"." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "兄が活発な（　　）、弟はおとなしい。",
+      "explanation": "N3-14 〜に対して: đối chiếu hai đối tượng khác nhau (anh ↔ em). Naな＋のに対して. Mẹo: hai chủ đề khác nhau → に対して; một chủ đề có hai mặt → 反面.",
+      "options": [
+        { "content": "のに対して", "isCorrect": true },
+        { "content": "反面", "explanation": "N3-15 反面 nói hai mặt trái ngược của cùng một sự việc/người, ở đây là hai người khác nhau." },
+        { "content": "というより", "explanation": "N3-17 というより = nói là B thì đúng hơn là A, dùng cho cùng một đối tượng." },
+        { "content": "せいで", "explanation": "N3-23 せいで chỉ nguyên nhân xấu; anh hoạt bát không phải nguyên nhân em trầm tính." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "スマートフォンは便利な（　　）、使いすぎると目が疲れる。",
+      "explanation": "N3-15 〜反面: một mặt thì…, mặt khác lại… (hai mặt trái ngược của cùng một thứ: điện thoại tiện nhưng hại mắt). Naな＋反面.",
+      "options": [
+        { "content": "のに対して", "explanation": "N3-14 に対して đối chiếu hai đối tượng khác nhau, ở đây chỉ có một (スマートフォン)." },
+        { "content": "うちに", "explanation": "N3-01 = nhân lúc; không có nghĩa đối lập." },
+        { "content": "反面", "isCorrect": true },
+        { "content": "とおりに", "explanation": "N3-05 = đúng như; không đi với Naな và không có nghĩa đối lập." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "今日は暖かい（　　）、暑いくらいだ。",
+      "explanation": "N3-17 〜というより: nói là A thì chưa đúng, nói là B mới đúng hơn. 暖かいというより暑い = không phải ấm mà phải nói là nóng.",
+      "options": [
+        { "content": "反面", "explanation": "N3-15 cần hai mặt trái ngược; ấm và nóng cùng chiều." },
+        { "content": "ほど", "explanation": "N3-08 ほど = càng/đến mức; 暖かいほど暑い không có nghĩa." },
+        { "content": "わけで", "explanation": "N3-60 わけ dùng để lý giải kết luận; không có nghĩa \"đúng hơn là\"." },
+        { "content": "というより", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "先輩が丁寧に教えてくれた（　　）、仕事にすぐ慣れることができた。",
+      "explanation": "N3-22 〜おかげで: nhờ… mà (kết quả tốt). Kết quả 慣れることができた là tốt, và có 〜てくれた thể hiện biết ơn.",
+      "options": [
+        { "content": "せいで", "explanation": "N3-23 せいで dùng cho kết quả xấu; ở đây kết quả tốt." },
+        { "content": "おかげで", "isCorrect": true },
+        { "content": "うちに", "explanation": "N3-01 = nhân lúc/trong lúc; không chỉ nguyên nhân." },
+        { "content": "かわりに", "explanation": "N3-18 かわりに = thay vì/đổi lại; không chỉ nguyên nhân." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "もう子供じゃない（　　）、自分のことは自分でしなさい。",
+      "explanation": "N3-24 〜んだから（のだから）: vì rõ ràng là… nên (đương nhiên phải). Vế sau là mệnh lệnh/yêu cầu 〜しなさい, rất hợp với のだから.",
+      "options": [
+        { "content": "ことから", "explanation": "N3-21 ことから = căn cứ vào… mà (văn viết, giải thích tên gọi/nhận định); vế sau không dùng mệnh lệnh." },
+        { "content": "おかげで", "explanation": "N3-22 おかげで + kết quả tốt đã xảy ra, không đi với mệnh lệnh." },
+        { "content": "んだから", "isCorrect": true },
+        { "content": "せいで", "explanation": "N3-23 せいで + kết quả xấu đã xảy ra, không đi với mệnh lệnh." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "この薬を飲み（　　）、すぐに治りますよ。",
+      "explanation": "N3-27 Vます＋さえすれば: chỉ cần… là… 飲みさえすれば治る = chỉ cần uống là khỏi.",
+      "options": [
+        { "content": "さえすれば", "isCorrect": true },
+        { "content": "さえしても", "explanation": "〜ても = cho dù…; \"cho dù chỉ uống thì cũng khỏi\" không hợp, mẫu này phải đi với ば." },
+        { "content": "たびに", "explanation": "N3-07 たびに đi với Vる (飲むたびに), không đi với Vます." },
+        { "content": "ついでに", "explanation": "N3-09 ついでに đi với Vる/Vた (飲むついでに), không đi với Vます." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（　　）両親に反対されても、私は留学するつもりだ。",
+      "explanation": "N3-28 たとえ〜ても: cho dù… thì vẫn… たとえ đi cặp với 〜ても.",
+      "options": [
+        { "content": "きっと", "explanation": "きっと = chắc chắn, đi với 〜だろう/〜はずだ, không đi với 〜ても." },
+        { "content": "たしか", "explanation": "たしか = hình như là (nhớ không chắc), không đi với 〜ても." },
+        { "content": "まるで", "explanation": "まるで = cứ như là, đi với 〜ようだ/〜みたいだ." },
+        { "content": "たとえ", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "もっと早く家を出（　　）、電車に間に合ったのに。",
+      "explanation": "N3-29 giả định trái thực tế: 出ていれば〜のに = giá mà đi sớm hơn thì đã kịp tàu (thực tế đã không kịp). Mẹo: cuối câu có 〜たのに.",
+      "options": [
+        { "content": "ても", "explanation": "〜ても = cho dù; \"cho dù đi sớm thì đã kịp\" mâu thuẫn." },
+        { "content": "ていれば", "isCorrect": true },
+        { "content": "るなら", "explanation": "N3-25 なら dùng cho việc sắp làm/giả định về tương lai, không dùng cho việc đã qua kèm 〜たのに." },
+        { "content": "たばかりで", "explanation": "N3-57 たばかり = vừa mới; không phải điều kiện." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（メモ）\n林さんへ\n部長から電話がありました。明日の会議は3時からに変更になった（　　）。\n山田",
+      "explanation": "N3-30 〜とのことです: nghe nói là / được biết là (truyền đạt lại lời người khác, trang trọng, hay dùng trong lời nhắn).",
+      "options": [
+        { "content": "とのことです", "isCorrect": true },
+        { "content": "ようにしています", "explanation": "N3-47 = cố gắng (giữ thói quen); không dùng để truyền lời." },
+        { "content": "ことにしています", "explanation": "N3-50 = thói quen tự đặt ra; không dùng để truyền lời." },
+        { "content": "はずがありません", "explanation": "N3-35 = không thể nào; trái với việc đang báo tin." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "あんなにまじめな田中さんが、約束を忘れる（　　）。きっと何かあったんだろう。",
+      "explanation": "N3-35 〜はずがない: không thể nào… (người nói tin chắc có căn cứ: anh Tanaka rất nghiêm túc). Câu sau \"chắc đã có chuyện gì\" xác nhận ý này.",
+      "options": [
+        { "content": "わけではない", "explanation": "N3-37 = không hẳn là; phủ định một phần, không hợp với sự tin chắc." },
+        { "content": "ことはない", "explanation": "Vることはない = không cần phải…; \"không cần quên hẹn\" vô nghĩa." },
+        { "content": "はずがない", "isCorrect": true },
+        { "content": "とは限らない", "explanation": "N3-36 = chưa chắc đã; nghĩa yếu, không hợp với きっと何かあった." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "値段が高いものが、必ずしもいいもの（　　）。",
+      "explanation": "N3-36 〜とは限らない: chưa chắc đã… 必ずしも thường đi với とは限らない. N＋だとは限らない.",
+      "options": [
+        { "content": "のはずがない", "explanation": "N3-35 = không thể nào; quá tuyệt đối, và không đi với 必ずしも." },
+        { "content": "であるわけだ", "explanation": "N3-60 わけだ = thảo nào/hoá ra là; là khẳng định, không đi với 必ずしも." },
+        { "content": "らしい", "explanation": "N3-54 = nghe nói/có vẻ; không đi với 必ずしも." },
+        { "content": "だとは限らない", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "A「刺身、食べられる？」\nB「食べられない（　　）けど、あまり好きじゃないんだ。」",
+      "explanation": "N3-38 〜ないことはない: không phải là không… (vẫn làm được, nhưng không thích lắm). Vế sau けど、あまり好きじゃない là gợi ý.",
+      "options": [
+        { "content": "わけがない", "explanation": "N3-35 わけがない = không thể nào; \"không thể nào không ăn được, nhưng không thích\" không tự nhiên và không đi với ない đằng trước như vậy." },
+        { "content": "ことはない", "isCorrect": true },
+        { "content": "はずだ", "explanation": "N3-59 = chắc là; nói về chính mình thì không dùng 〜はずだ như vậy." },
+        { "content": "ところだ", "explanation": "N3-04 ところだ đi với Vる/Vている/Vた, không đi với Vない." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（会社で）\n社員「すみません、体調が悪いので、今日は早めに（　　）のですが。」",
+      "explanation": "N3-41 〜させていただきたい: xin cho phép tôi được… (người nói tự làm, xin phép người trên). 帰らせていただきたい = xin cho tôi về sớm.",
+      "options": [
+        { "content": "帰っていただきたい", "explanation": "N3-40 〜ていただきたい = muốn người kia làm: \"muốn sếp về sớm\", sai chủ thể." },
+        { "content": "お帰りになりたい", "explanation": "N3-61 お帰りになる là tôn kính ngữ, không dùng cho hành động của mình." },
+        { "content": "帰らせていただきたい", "isCorrect": true },
+        { "content": "帰らせてあげたい", "explanation": "〜させてあげる = cho người khác làm; ở đây là người nói muốn về." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "人に迷惑をかけたら、すぐに謝る（　　）。",
+      "explanation": "N3-45 〜べきだ: nên… (theo lẽ phải, đạo lý). Làm phiền người khác thì nên xin lỗi ngay.",
+      "options": [
+        { "content": "べきだ", "isCorrect": true },
+        { "content": "わけがない", "explanation": "N3-35 = không thể nào; trái với lẽ thường của câu." },
+        { "content": "ところだ", "explanation": "N3-04 Vるところだ = sắp sửa; câu là lời khuyên chung, không phải việc sắp xảy ra." },
+        { "content": "ということだ", "explanation": "N3-30 = nghe nói; câu là lời khuyên chung, không phải truyền tin." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "会社の方針で、来月から大阪支店で働く（　　）。",
+      "explanation": "N3-51 〜ことになる: được quyết định là… (do người khác/tổ chức quyết, không phải mình). 会社の方針で là dấu hiệu.",
+      "options": [
+        { "content": "ことにしました", "explanation": "N3-49 ことにする = tự mình quyết định; mâu thuẫn với 会社の方針で." },
+        { "content": "ことになりました", "isCorrect": true },
+        { "content": "ようにしました", "explanation": "N3-47 = cố gắng (để thành thói quen); không chỉ quyết định." },
+        { "content": "ところでした", "explanation": "Vるところでした = suýt nữa thì…; không hợp." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "天気予報によると、明日は雪が降る（　　）。",
+      "explanation": "N3-55 普通形＋そうだ: nghe nói là… (truyền lại thông tin). Mẹo: 〜によると đi với 〜そうだ／〜らしい.",
+      "options": [
+        { "content": "っぽい", "explanation": "N3-56 っぽい đi với N/Vます (忘れっぽい), không đi với Vる." },
+        { "content": "ようにする", "explanation": "N3-47 = cố gắng; tuyết rơi không phải việc người nói cố gắng." },
+        { "content": "ところだ", "explanation": "N3-04 Vるところだ = sắp sửa (ngay bây giờ); không đi với 〜によると và 明日." },
+        { "content": "そうだ", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（電話で）\n山田「はい、承知しました。明日の会議の資料は、私が（　　）。」",
+      "explanation": "N3-62 khiêm nhường ngữ お＋Vます＋する: お持ちします = tôi xin mang đến. Chủ ngữ là 私 → dùng khiêm nhường.",
+      "options": [
+        { "content": "お持ちします", "isCorrect": true },
+        { "content": "お持ちになります", "explanation": "N3-61 お〜になる là tôn kính ngữ, không dùng cho hành động của mình." },
+        { "content": "持っていらっしゃいます", "explanation": "いらっしゃる là tôn kính ngữ, không dùng cho mình." },
+        { "content": "持ってくださいます", "explanation": "〜てくださる = người trên làm cho mình; ở đây là 私 làm." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（会社で）\n客「すみません、社長は何時ごろ会社に（　　）か。」",
+      "explanation": "N3-61 tôn kính ngữ: 来る → いらっしゃる. Khách hỏi về hành động của giám đốc (người được kính trọng) → dùng tôn kính ngữ.",
+      "options": [
+        { "content": "参ります", "explanation": "N3-62 参る là khiêm nhường ngữ, dùng cho mình." },
+        { "content": "おります", "explanation": "N3-62 おる là khiêm nhường ngữ của いる, và nghĩa \"ở\" chứ không phải \"đến\"." },
+        { "content": "いらっしゃいます", "isCorrect": true },
+        { "content": "伺います", "explanation": "N3-62 伺う là khiêm nhường ngữ (thăm, hỏi), dùng cho mình." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n日本語は ＿＿＿ ＿＿＿ ★ ＿＿＿ 難しくなると思う。",
+      "explanation": "Câu đúng: 日本語は「勉強 すれば する ほど」難しくなると思う。(Tôi nghĩ tiếng Nhật càng học càng khó.) ★ ở vị trí 3 là「する」. Mẫu N3-08 Vば Vる ほど = càng… càng…: lặp động từ, thể ば trước, thể từ điển sau, rồi ほど.",
+      "options": [
+        { "content": "すれば", "explanation": "Vị trí 2 (勉強すれば)." },
+        { "content": "ほど", "explanation": "Vị trí 4, ngay trước 難しくなる." },
+        { "content": "勉強", "explanation": "Vị trí 1." },
+        { "content": "する", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n疲れたときは、温かい ＿＿＿ ＿＿＿ ＿＿＿ ★。",
+      "explanation": "Câu đúng: 疲れたときは、温かい「お風呂に 入って 早く寝る に限る」。(Lúc mệt thì tắm nước nóng rồi đi ngủ sớm là nhất.) ★ ở vị trí 4 là「に限る」. Mẫu N3-13 Vる＋に限る đứng cuối câu; 温かい bổ nghĩa cho お風呂.",
+      "options": [
+        { "content": "早く寝る", "explanation": "Vị trí 3, ngay trước に限る." },
+        { "content": "に限る", "isCorrect": true },
+        { "content": "入って", "explanation": "Vị trí 2 (お風呂に入って)." },
+        { "content": "お風呂に", "explanation": "Vị trí 1, ngay sau 温かい." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n健康のために、★ ＿＿＿ ＿＿＿ ＿＿＿ います。",
+      "explanation": "Câu đúng: 健康のために、「エレベーターを 使わずに 階段を使う ようにして」います。(Vì sức khoẻ, tôi cố đi thang bộ thay vì thang máy.) ★ ở vị trí 1 là「エレベーターを」. Mẫu N3-47 Vる＋ようにしている = cố gắng giữ thói quen; ようにして phải nối với います.",
+      "options": [
+        { "content": "エレベーターを", "isCorrect": true },
+        { "content": "ようにして", "explanation": "Vị trí 4, ngay trước います." },
+        { "content": "階段を使う", "explanation": "Vị trí 3, trước ようにして." },
+        { "content": "使わずに", "explanation": "Vị trí 2 (エレベーターを使わずに)." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\nA「田中さん、10年もアメリカに住んでいたそうですよ。」\nB「そうですか。だから ★ ＿＿＿ ＿＿＿ ＿＿＿ ね。」",
+      "explanation": "Câu đúng: だから「英語の 発音が きれいな わけです」ね。(Thảo nào phát âm tiếng Anh của anh ấy hay thế.) ★ ở vị trí 1 là「英語の」. Mẫu N3-60 〜わけだ = thảo nào (lý giải từ thông tin vừa nghe); Naな＋わけだ.",
+      "options": [
+        { "content": "きれいな", "explanation": "Vị trí 3, trước わけです." },
+        { "content": "わけです", "explanation": "Vị trí 4, cuối câu trước ね." },
+        { "content": "英語の", "isCorrect": true },
+        { "content": "発音が", "explanation": "Vị trí 2 (英語の発音が)." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\nレポートは昨日 ＿＿＿ ★ ＿＿＿ ＿＿＿、まだ先生に届いていないようだ。",
+      "explanation": "Câu đúng: レポートは昨日「メールで 送った はず なのに」、まだ先生に届いていないようだ。(Báo cáo lẽ ra tôi đã gửi qua mail hôm qua rồi, vậy mà hình như thầy vẫn chưa nhận.) ★ ở vị trí 2 là「送った」. Mẫu N3-59 〜はずだ: Vた＋はず＋なのに (lẽ ra chắc chắn đã… vậy mà).",
+      "options": [
+        { "content": "メールで", "explanation": "Vị trí 1, cách thức đứng trước động từ 送った." },
+        { "content": "はず", "explanation": "Vị trí 3 (送ったはず)." },
+        { "content": "なのに", "explanation": "Vị trí 4 (はずなのに)." },
+        { "content": "送った", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n仕事のあとに ＿＿＿ ★ ＿＿＿ ＿＿＿。",
+      "explanation": "Câu đúng: 仕事のあとに「飲む ビールほど おいしいものは ない」。(Không gì ngon bằng bia uống sau giờ làm.) ★ ở vị trí 2 là「ビールほど」. Mẫu N3-11 Nほど〜はない = không gì… bằng N; 飲む bổ nghĩa cho ビール.",
+      "options": [
+        { "content": "おいしいものは", "explanation": "Vị trí 3, ngay trước ない." },
+        { "content": "ビールほど", "isCorrect": true },
+        { "content": "ない", "explanation": "Vị trí 4, cuối câu." },
+        { "content": "飲む", "explanation": "Vị trí 1, bổ nghĩa cho ビール." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "passage": "以下は、留学生の作文である。\n\n朝ごはんの大切さ　　グエン・ミン\n\n日本に来たばかりのころ、私は毎朝ぎりぎりまで寝ていて、朝ごはんを食べないで学校に行っていました。そのせいで、午前の授業中はいつもおなかがすいて、先生の話に集中できませんでした。\nある日、日本人の友達に相談すると、「朝ごはんは一日の元気のもとだよ」と言われました。そこで私は、毎朝6時半に起きて、簡単なものでもいいから朝ごはんを（27）。\n日本では昔から「早起きは三文の徳」（28）。早く起きると、いいことがあるという意味です。実際、朝ごはんを食べるようになってから、授業に集中できるようになりました。\nもちろん、毎日楽に起きられる（29）。寒い冬の朝は、今でもベッドから出るのがつらいです。それでも、続けてよかったと思っています。\nみなさんも、朝ごはんを食べる習慣を（30）。",
+      "content": "（27）に入るものはどれか。",
+      "explanation": "N3-49 〜ことにする: tự mình quyết định. Sau lời khuyên của bạn, tác giả quyết định (そこで) dậy sớm ăn sáng.",
+      "options": [
+        { "content": "食べることにしました", "isCorrect": true },
+        { "content": "食べることになりました", "explanation": "N3-51 ことになる = do người khác/hoàn cảnh quyết định; ở đây là tác giả tự quyết (そこで私は)." },
+        { "content": "食べたばかりです", "explanation": "N3-57 たばかり = vừa mới ăn; không hợp với 毎朝 (mỗi sáng)." },
+        { "content": "食べるはずです", "explanation": "N3-59 はずだ = chắc chắn là (suy đoán); không nói về quyết định của mình." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "passage": "以下は、留学生の作文である。\n\n朝ごはんの大切さ　　グエン・ミン\n\n日本に来たばかりのころ、私は毎朝ぎりぎりまで寝ていて、朝ごはんを食べないで学校に行っていました。そのせいで、午前の授業中はいつもおなかがすいて、先生の話に集中できませんでした。\nある日、日本人の友達に相談すると、「朝ごはんは一日の元気のもとだよ」と言われました。そこで私は、毎朝6時半に起きて、簡単なものでもいいから朝ごはんを（27）。\n日本では昔から「早起きは三文の徳」（28）。早く起きると、いいことがあるという意味です。実際、朝ごはんを食べるようになってから、授業に集中できるようになりました。\nもちろん、毎日楽に起きられる（29）。寒い冬の朝は、今でもベッドから出るのがつらいです。それでも、続けてよかったと思っています。\nみなさんも、朝ごはんを食べる習慣を（30）。",
+      "content": "（28）に入るものはどれか。",
+      "explanation": "N3-31 〜と言われている: người ta nói rằng… (câu tục ngữ, quan niệm chung). 昔から là dấu hiệu.",
+      "options": [
+        { "content": "とは限りません", "explanation": "N3-36 = chưa chắc đã; câu sau giải thích nghĩa câu tục ngữ chứ không phủ định nó." },
+        { "content": "というわけです", "explanation": "N3-60 わけだ = kết luận từ điều đã nói trước; ở đây câu tục ngữ mới được đưa ra." },
+        { "content": "と言われています", "isCorrect": true },
+        { "content": "ということになります", "explanation": "= rốt cuộc là/có nghĩa là (kết luận); không dùng để giới thiệu câu tục ngữ." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "passage": "以下は、留学生の作文である。\n\n朝ごはんの大切さ　　グエン・ミン\n\n日本に来たばかりのころ、私は毎朝ぎりぎりまで寝ていて、朝ごはんを食べないで学校に行っていました。そのせいで、午前の授業中はいつもおなかがすいて、先生の話に集中できませんでした。\nある日、日本人の友達に相談すると、「朝ごはんは一日の元気のもとだよ」と言われました。そこで私は、毎朝6時半に起きて、簡単なものでもいいから朝ごはんを（27）。\n日本では昔から「早起きは三文の徳」（28）。早く起きると、いいことがあるという意味です。実際、朝ごはんを食べるようになってから、授業に集中できるようになりました。\nもちろん、毎日楽に起きられる（29）。寒い冬の朝は、今でもベッドから出るのがつらいです。それでも、続けてよかったと思っています。\nみなさんも、朝ごはんを食べる習慣を（30）。",
+      "content": "（29）に入るものはどれか。",
+      "explanation": "N3-37 〜わけではない: không hẳn là… もちろん〜わけではない = tất nhiên không phải ngày nào cũng dậy dễ dàng; câu sau (sáng mùa đông vẫn khó dậy) xác nhận.",
+      "options": [
+        { "content": "はずです", "explanation": "N3-59 = chắc chắn là; mâu thuẫn với câu sau (vẫn khó dậy)." },
+        { "content": "ことにしています", "explanation": "N3-50 = thói quen tự đặt ra; 起きられる (thể khả năng) không đi với ことにしている." },
+        { "content": "ようにしています", "explanation": "N3-47 = cố gắng; nghĩa \"cố gắng có thể dậy dễ\" không nối được với câu sau." },
+        { "content": "わけではありません", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "passage": "以下は、留学生の作文である。\n\n朝ごはんの大切さ　　グエン・ミン\n\n日本に来たばかりのころ、私は毎朝ぎりぎりまで寝ていて、朝ごはんを食べないで学校に行っていました。そのせいで、午前の授業中はいつもおなかがすいて、先生の話に集中できませんでした。\nある日、日本人の友達に相談すると、「朝ごはんは一日の元気のもとだよ」と言われました。そこで私は、毎朝6時半に起きて、簡単なものでもいいから朝ごはんを（27）。\n日本では昔から「早起きは三文の徳」（28）。早く起きると、いいことがあるという意味です。実際、朝ごはんを食べるようになってから、授業に集中できるようになりました。\nもちろん、毎日楽に起きられる（29）。寒い冬の朝は、今でもベッドから出るのがつらいです。それでも、続けてよかったと思っています。\nみなさんも、朝ごはんを食べる習慣を（30）。",
+      "content": "（30）に入るものはどれか。",
+      "explanation": "N3-46 〜たらどうか: … thì sao? (khuyên). Câu kết bài văn khuyên người đọc (みなさんも) thử tạo thói quen ăn sáng.",
+      "options": [
+        { "content": "つけたところです", "explanation": "N3-58 たところ = vừa mới làm xong; không hợp với chủ ngữ みなさん." },
+        { "content": "つけてみたらどうでしょうか", "isCorrect": true },
+        { "content": "つけることになっています", "explanation": "N3-52 = theo quy định thì…; ăn sáng không phải quy định." },
+        { "content": "つけるはずがありません", "explanation": "N3-35 = không thể nào; trái với ý khuyên của cả bài." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "term": "そっくり", "reading": "そっくり", "romaji": "sokkuri",
+      "meaning": "giống hệt, y hệt; toàn bộ, nguyên vẹn", "wordType": "Tính từ đuôi な / Phó từ", "level": "N3",
+      "example": "彼女はお母さんにそっくりだ。", "exampleReading": "かのじょはおかあさんにそっくりだ。",
+      "exampleMeaning": "Cô ấy giống mẹ như đúc.",
+      "note": "AにそっくりだA = giống hệt A. Phó từ: お金をそっくり盗まれた (bị lấy trộm sạch tiền)."
+    },
+    {
+      "term": "表面", "reading": "ひょうめん", "romaji": "hyoumen", "hanViet": "BIỂU DIỆN",
+      "meaning": "bề mặt, mặt ngoài; bề ngoài", "wordType": "Danh từ", "level": "N3",
+      "example": "月の表面には多くのクレーターがある。", "exampleReading": "つきのひょうめんにはおおくのクレーターがある。",
+      "exampleMeaning": "Trên bề mặt Mặt Trăng có nhiều hố.",
+      "note": "表面的（ひょうめんてき）: hời hợt, bề ngoài."
+    },
+    {
+      "term": "逆効果", "reading": "ぎゃくこうか", "romaji": "gyakukouka", "hanViet": "NGHỊCH HIỆU QUẢ",
+      "meaning": "phản tác dụng, tác dụng ngược", "wordType": "Danh từ", "level": "N2",
+      "example": "子どもを叱りすぎるのは逆効果だ。", "exampleReading": "こどもをしかりすぎるのはぎゃくこうかだ。",
+      "exampleMeaning": "Mắng trẻ con quá nhiều sẽ phản tác dụng."
+    },
+    {
+      "term": "博物館", "reading": "はくぶつかん", "romaji": "hakubutsukan", "hanViet": "BÁC VẬT QUÁN",
+      "meaning": "viện bảo tàng", "wordType": "Danh từ", "level": "N4",
+      "example": "週末に家族で博物館へ行った。", "exampleReading": "しゅうまつにかぞくではくぶつかんへいった。",
+      "exampleMeaning": "Cuối tuần tôi cùng gia đình đi bảo tàng.",
+      "note": "美術館（びじゅつかん）: bảo tàng mỹ thuật."
+    }
+  ]
+}

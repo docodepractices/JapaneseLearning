@@ -1,0 +1,174 @@
+{
+  "code": "N3-0009",
+  "title": "Ôn ngữ pháp Mirai 3",
+  "description": "Đề ngắn luyện mỗi ngày (15 câu): chọn ngữ pháp và sắp xếp câu ★, ôn các mẫu N3-33, 34, 39, 40, 42, 43, 44, 48, 50, 52, 53, 54, 56, 57, 58 trong tab Ngữ pháp.",
+  "level": "N3",
+  "durationMinutes": 20,
+  "questions": [
+    {
+      "section": "Grammar",
+      "content": "A「山田さん、今日のパーティーに来る？」\nB「用事があるから行けない（　　）。」",
+      "explanation": "N3-33 〜って: (ai đó) bảo là… (văn nói). B truyền lại lời anh Yamada: \"Anh ấy bảo có việc nên không đi được\".",
+      "options": [
+        { "content": "って", "isCorrect": true },
+        { "content": "っぽい", "explanation": "N3-56 っぽい đi với N/Vます, không đi với Vない thể thường như vậy." },
+        { "content": "ばかり", "explanation": "ばかり = chỉ toàn; không hợp." },
+        { "content": "ところ", "explanation": "N3-04 ところ không đi với Vない." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "この池には、昔、大きな竜が住んでいた（　　）。",
+      "explanation": "N3-34 〜という: nghe nói, tương truyền (văn viết, truyền thuyết). 昔 + chuyện con rồng là dấu hiệu.",
+      "options": [
+        { "content": "ようにする", "explanation": "N3-47 = cố gắng; không hợp với chuyện xưa." },
+        { "content": "ことにする", "explanation": "N3-49 = quyết định; không đi với Vた và chuyện xưa." },
+        { "content": "という", "isCorrect": true },
+        { "content": "ばかりだ", "explanation": "Vたばかり = vừa mới; mâu thuẫn với 昔." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "この店のラーメンは、おいしい（　　）おいしいが、値段が高い。",
+      "explanation": "N3-39 A ことは A が: … thì có… đấy, nhưng… Lặp lại cùng một tính từ trước và sau ことは.",
+      "options": [
+        { "content": "ほど", "explanation": "N3-08 ほど không lặp lại tính từ như vậy (cần おいしければおいしいほど)." },
+        { "content": "ことは", "isCorrect": true },
+        { "content": "ばかり", "explanation": "Không có mẫu A ばかり A が." },
+        { "content": "ついで", "explanation": "N3-09 ついで không đi với tính từ." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（母が子供に）\n部屋の掃除くらい、自分で（　　）。",
+      "explanation": "N3-40 〜てほしい: muốn (người khác) làm cho mình. Mẹ muốn con tự dọn phòng.",
+      "options": [
+        { "content": "させてほしい", "explanation": "N3-41 させてほしい = cho phép tôi làm; ý thành \"mẹ muốn được dọn\", ngược ý." },
+        { "content": "してあげたい", "explanation": "= muốn làm cho người khác; mâu thuẫn với 自分で (con tự làm)." },
+        { "content": "させられたい", "explanation": "Thể bị sai khiến + たい, không tự nhiên và sai ý." },
+        { "content": "してほしい", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "A「最近、夜よく眠れなくて。」\nB「寝る前に温かい牛乳を飲む（　　）よ。」",
+      "explanation": "N3-42 Vる＋といい: nên… (lời khuyên). 飲むといいよ = uống thì tốt đấy.",
+      "options": [
+        { "content": "ところだ", "explanation": "N3-04 = sắp sửa (việc của mình); không phải lời khuyên." },
+        { "content": "ばかりだ", "explanation": "= chỉ ngày càng; không hợp." },
+        { "content": "といい", "isCorrect": true },
+        { "content": "っぽい", "explanation": "N3-56 っぽい không đi với Vる." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（道路の看板）\nここに車を止める（　　）。",
+      "explanation": "N3-43 Vる＋な: cấm làm… (rất mạnh, hay dùng trên biển báo). 止めるな = cấm đỗ xe.",
+      "options": [
+        { "content": "ろ", "explanation": "N3-43 thể mệnh lệnh của 止める là 止めろ, không thêm ろ sau Vる." },
+        { "content": "よう", "explanation": "Thể ý chí là 止めよう; 止めるよう không đứng một mình làm biển báo." },
+        { "content": "ばかり", "explanation": "= chỉ toàn; không phải biển báo." },
+        { "content": "な", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "（学校の注意）\n教室では、携帯電話の電源を切る（　　）。",
+      "explanation": "N3-44 Vる＋こと: phải… (quy định, ghi chú). 切ること = phải tắt nguồn điện thoại.",
+      "options": [
+        { "content": "こと", "isCorrect": true },
+        { "content": "な", "explanation": "N3-43 切るな = cấm tắt; ngược ý quy định." },
+        { "content": "ところ", "explanation": "N3-04 = sắp sửa; không phải quy định." },
+        { "content": "ばかり", "explanation": "= chỉ toàn; không phải quy định." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "家を出（　　）とき、電話がかかってきた。",
+      "explanation": "N3-48 V thể ý chí＋とする: sắp sửa / định làm. 出ようとしたとき = đúng lúc định ra khỏi nhà thì điện thoại reo.",
+      "options": [
+        { "content": "ることにした", "explanation": "N3-49 ことにした = đã quyết định; \"lúc quyết định ra khỏi nhà\" không tự nhiên." },
+        { "content": "ようとした", "isCorrect": true },
+        { "content": "たばかりで", "explanation": "N3-57 たばかりで không đứng trước とき." },
+        { "content": "るな", "explanation": "N3-43 るな là câu cấm, không đứng trước とき." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "私は健康のために、毎朝30分歩く（　　）。",
+      "explanation": "N3-50 〜ことにしている: có lệ, thói quen tự mình đặt ra. 私は + 健康のために = mình tự quyết.",
+      "options": [
+        { "content": "ことになっている", "explanation": "N3-52 = theo quy định (người khác đặt ra); ở đây là thói quen của mình." },
+        { "content": "ところだ", "explanation": "N3-04 = sắp sửa; mâu thuẫn với 毎朝 (thói quen)." },
+        { "content": "ことにしている", "isCorrect": true },
+        { "content": "といい", "explanation": "N3-42 = nên (khuyên người khác); không tự nói về thói quen của mình." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "この会社では、休むときは前の日までに上司に連絡する（　　）。",
+      "explanation": "N3-52 〜ことになっている: theo quy định thì… この会社では là dấu hiệu quy định của công ty.",
+      "options": [
+        { "content": "ことにしている", "explanation": "N3-50 = thói quen của cá nhân; ở đây là quy định công ty." },
+        { "content": "ばかりだ", "explanation": "= chỉ ngày càng; không hợp." },
+        { "content": "っぽい", "explanation": "N3-56 っぽい không đi với Vる." },
+        { "content": "ことになっている", "isCorrect": true }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "A「あの二人、毎日一緒に帰っているね。」\nB「うん、付き合っている（　　）。」",
+      "explanation": "N3-53 〜みたいだ: hình như (đoán từ điều mình thấy, văn nói). Thấy hai người ngày nào cũng về cùng → hình như đang hẹn hò.",
+      "options": [
+        { "content": "みたいだね", "isCorrect": true },
+        { "content": "ことだね", "explanation": "ことだ = nên (lời khuyên); không phải phỏng đoán." },
+        { "content": "べきだね", "explanation": "N3-45 = nên (theo lẽ phải); \"nên hẹn hò\" không hợp." },
+        { "content": "ばかりだね", "explanation": "= chỉ toàn; không phải phỏng đoán." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "最近、年のせいか忘れ（　　）なった。",
+      "explanation": "N3-56 Vます＋っぽい: hay…, dễ… (khuynh hướng, thường là xấu). 忘れっぽい = hay quên; っぽい＋なる → っぽくなる.",
+      "options": [
+        { "content": "らしく", "explanation": "N3-54 らしい không đi với Vます (忘れ)." },
+        { "content": "っぽく", "isCorrect": true },
+        { "content": "みたいに", "explanation": "N3-53 みたい cần thể thường (忘れるみたい), không đi với Vます." },
+        { "content": "ばかりに", "explanation": "ばかりに đi với thể thường, không đi với Vます." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\n兄は ＿＿＿ ★ ＿＿＿ ＿＿＿。",
+      "explanation": "Câu đúng: 兄は「男 らしくて かっこいい 人だ」。(Anh tôi là người nam tính và phong độ.) ★ ở vị trí 2 là「らしくて」. Mẫu N3-54 N＋らしい = ra dáng, đúng chất N; らしくて là thể て để nối tính từ.",
+      "options": [
+        { "content": "らしくて", "isCorrect": true },
+        { "content": "人だ", "explanation": "Vị trí 4, cuối câu." },
+        { "content": "男", "explanation": "Vị trí 1 (男らしくて)." },
+        { "content": "かっこいい", "explanation": "Vị trí 3, bổ nghĩa cho 人." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\nこの ＿＿＿ ＿＿＿ ★ ＿＿＿、もう壊れてしまった。",
+      "explanation": "Câu đúng: この「パソコンは 先週 買った ばかりなのに」、もう壊れてしまった。(Cái máy tính này mới mua tuần trước vậy mà đã hỏng rồi.) ★ ở vị trí 3 là「買った」. Mẫu N3-57 Vた＋ばかり = vừa mới; この phải đứng ngay trước danh từ パソコン.",
+      "options": [
+        { "content": "先週", "explanation": "Vị trí 2, trước 買った." },
+        { "content": "ばかりなのに", "explanation": "Vị trí 4 (買ったばかりなのに)." },
+        { "content": "買った", "isCorrect": true },
+        { "content": "パソコンは", "explanation": "Vị trí 1, ngay sau この." }
+      ]
+    },
+    {
+      "section": "Grammar",
+      "content": "次の文の ★ に入るものはどれか。\nA「もしもし、今どこ？」\nB「今、＿＿＿ ＿＿＿ ★ ＿＿＿。すぐ行くね。」",
+      "explanation": "Câu đúng: 今、「駅に 着いた ところ だよ」。(Mình vừa tới ga xong.) ★ ở vị trí 3 là「ところ」. Mẫu N3-58 Vた＋ところ = vừa mới xong (ngay lúc đó); だよ đứng cuối.",
+      "options": [
+        { "content": "だよ", "explanation": "Vị trí 4, cuối câu." },
+        { "content": "駅に", "explanation": "Vị trí 1." },
+        { "content": "着いた", "explanation": "Vị trí 2 (駅に着いた)." },
+        { "content": "ところ", "isCorrect": true }
+      ]
+    }
+  ]
+}
