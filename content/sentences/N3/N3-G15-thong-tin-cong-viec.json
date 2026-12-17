@@ -19,16 +19,16 @@
     {
       "context": "行員：ありがとうございます。現在どちらの会社にお勤めでしょうか。",
       "contextMeaning": "Cảm ơn quý khách. Hiện tại quý khách đang làm việc tại công ty nào ạ?",
-      "meaning": "Hiện tôi đang làm việc tại công ty FPT Japan.",
-      "chunks": ["今、", "FPTジャパンという", "会社に", "勤めています。"],
+      "meaning": "Hiện tôi đang làm việc tại công ty Sakura Tech.",
+      "chunks": ["今、", "サクラテックという", "会社に", "勤めています。"],
       "distractors": ["お勤めです。"],
-      "reading": "いま、エフピーティージャパンという かいしゃに つとめています。",
+      "reading": "いま、サクラテックという かいしゃに つとめています。",
       "grammar": "N1というN2",
       "note": "N1というN2 = N2 tên là N1, dùng khi người nghe có thể chưa biết tên đó. Khách nói về mình dùng 勤めています; お勤めです là tôn kính, không dùng cho bản thân."
     },
     {
-      "context": "客：今、FPTジャパンという会社に勤めています。",
-      "contextMeaning": "Hiện tôi đang làm việc tại công ty FPT Japan.",
+      "context": "客：今、サクラテックという会社に勤めています。",
+      "contextMeaning": "Hiện tôi đang làm việc tại công ty Sakura Tech.",
       "meaning": "Ở công ty, quý khách làm công việc (vị trí) gì ạ?",
       "chunks": ["会社では", "どのような", "お仕事を", "なさっていますか。"],
       "distractors": ["いたしていますか。"],
