@@ -489,3 +489,6 @@ $RECYCLE.BIN/
 # Frontend
 node_modules/
 dist/
+
+# Bộ ghép câu ôn phỏng vấn: chứa thông tin cá nhân (CV, công ty, dự án) → chỉ giữ ở máy, không đẩy lên git
+content/sentences/**/*-pv-*.json

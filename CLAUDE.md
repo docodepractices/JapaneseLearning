@@ -25,6 +25,7 @@ App học tiếng Nhật cá nhân (luyện đề JLPT + flashcard). Người d�
   - **Chơi theo bộ** (mã `Nx-Knn`, như đề thi) để không làm đi làm lại: danh sách hiện Chưa làm / Làm tiếp x/y / Xong (số câu không sai, còn sai); trong bộ: làm tiếp câu chưa chơi, ôn câu lần gần nhất còn sai, làm lại cả bộ.
   - Mỗi bộ trong danh sách có **nút xoá** (thùng rác, popup xác nhận `ConfirmDialog` trong `ui.tsx`): xoá bộ, kết quả chơi **và file JSON** trong `content/` (khôi phục bằng git).
   - Hai trọng tâm người dùng yêu cầu: **giao tiếp** (bộ G: ghép câu đáp cho câu của người kia, chú ý văn phong thân mật/lịch sự/kính ngữ) và **JLPT 文の文法2 ★** (bộ J: đúng dạng đề, 4 ô, một ô ★, nghĩa ẩn). Ngoài ra bộ M (mẫu câu) là các câu soạn trước khi chia bộ.
+  - **Bộ ôn phỏng vấn** (câu trả lời PV theo CV của người dùng, vd `N3-G16`…`N3-G29`): tên file **bắt buộc có `-pv-`** (vd `N3-G30-pv-cau-hoi-cv.json`). `.gitignore` bỏ qua `content/sentences/**/*-pv-*.json` vì chứa thông tin cá nhân — **không bao giờ commit/đẩy các file này lên git**. Các file này chỉ có ở máy, xoá bằng nút thùng rác thì **không khôi phục được bằng git**.
   - Độ khó (Dễ/Vừa/Khó) **do Claude đánh giá cho từng bộ**, không chỉ theo độ dài mà chủ yếu theo ngữ pháp dùng trong đề thi và văn phong (xem `content/README.md`). Cấp mặc định **N3**.
 - **Ngữ pháp** (`/grammar`, tab "Ngữ pháp"): tra cứu theo cấp độ, đọc thẳng từ `content/grammar/Nx.json` (không lưu DB).
   N3 gồm 62 mẫu theo thứ tự sách VTI Mirai của người dùng (`D:\docs\n3nguphap`), mã `N3-01`…`N3-62`; đã sửa lỗi của sách.

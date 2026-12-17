@@ -114,6 +114,7 @@ Tên file bắt đầu bằng mã, thư mục = `level`.
 - `distractors`: ô nhiễu (sai ngữ pháp, sai văn phong, sai nghĩa), không trùng ô đúng.
 - Khi đồng bộ: upsert bộ theo mã, câu theo nội dung; chuyển câu sang bộ khác vẫn giữ lịch sử. Câu/bộ không còn trong file nào bị xoá (kèm kết quả chơi). Sửa chữ trong câu = câu mới.
 - Xoá bộ bằng nút thùng rác trong tab Ghép câu sẽ **xoá luôn file** của bộ (khôi phục bằng `git checkout -- <file>`).
+- Bộ có `-pv-` trong tên file (ôn phỏng vấn, chứa thông tin cá nhân) bị `.gitignore` bỏ qua: chỉ lưu ở máy, không lên git, xoá rồi thì không khôi phục bằng git được.
 
 ## Ngữ pháp — `grammar/Nx.json`
 Tab **Ngữ pháp** đọc thẳng các file này (không qua DB, sửa file là thấy ngay sau khi tải lại trang). Mỗi cấp một file.
